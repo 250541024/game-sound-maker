@@ -15,6 +15,7 @@ başka kayıtla değiştirilir. Yankı sadece istenirse eklenir.
 - Önce kol ya da kilit, sonra menteşe duyulur. Hepsi tek seferde kaydedilmiş olmalı.
 - Kapı çeşitleri ayrı seslerdir: çekme kolu (dükkân, kilit ve kol sesi yok, itme ve zil var), kol (oda),
   topuz (eski ev), anahtar (kilitli kapı). Kaynakta kolun çeşidi yazmıyorsa ad uydurulmaz.
+- Kaynakta başka şey yazsa da oyuncuya ne gibi geliyorsa öyle adlandırılır.
 
 ## Onaylanan sesler
 
@@ -214,6 +215,18 @@ başka kayıtla değiştirilir. Yankı sadece istenirse eklenir.
 | S4 Anahtar bir kez dönüyor | beğenildi | |
 | C9b Kupa | karar yok | Fazla tok |
 | C13 Kahve fincanı | beğenildi | |
+
+## 3. parça, 10. tur ([liste](listeler/parca3-tur10.json))
+
+| Ses | Karar | Neden |
+|---|---|---|
+| L5x4 A2 gıcırtısı ve L1 zili | karar yok | Not yazılmadı |
+| L11, N6 Uzun gıcırtı | karar yok | Gıcırtının sonu saçmalıyor |
+| N3 Kol iniyor, kalkıyor | karar yok | Yeterince gerçekçi değil |
+| N4 Metal kol | karar yok | Döndürülen topuza benziyor |
+| N5 Eski oda kapısı | karar yok | Baya beğenildi, sadece basış sesi daha gerçekçi olmalı |
+| T4x4 Metal topuz | karar yok | Aşağı bastırılan kola benziyor |
+| S6 Anahtar ve A5 kapısı | karar yok | A5 aşağı bastırılan kola benziyor, anahtar daha gerçekçi olmalı |
 
 ## Lisans yüzünden elenenler
 

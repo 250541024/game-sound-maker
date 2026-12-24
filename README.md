@@ -3,7 +3,7 @@
 Oyun yapanlar için gerçekçi ses efekti hazırlayan bir Claude Code skill'i.
 Sonuç, oyuna hemen konabilecek WAV dosyalarıdır (48 kHz, 16 bit, mono).
 
-**Durum:** Yapım aşamasında. Onaylanan 28 ses var, skill henüz hazır değil.
+**Durum:** Yapım aşamasında. Onaylanan 25 ses var, skill henüz hazır değil.
 
 ## Kurallar
 

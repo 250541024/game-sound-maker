@@ -13,15 +13,15 @@ başka kayıtla değiştirilir. Yankı sadece istenirse eklenir.
 | Tür | Sesler | Kazanan yöntem |
 |---|---|---|
 | Düğme | D1, D2, D4, D5, D7 | Gerçek kayıt. Kodla üretim denendi, "çok alakasız" bulundu |
-| Tahta kapı, kapanma | K5a, K6, K8 | Gerçek kayıt. Yankı gerekiyorsa hafif: 1,5 sn, güç 0,35 |
-| Tahta kapı, açılma | A2, A3 | Gerçek kayıt |
-| Bardağı tabağa veya masaya koyma | B1, B2, B7 | Gerçek kayıt |
+| Tahta kapı, kapanma | K5a, K6 | Gerçek kayıt. Yankı gerekiyorsa hafif: 1,5 sn, güç 0,35 |
+| Aralık duran kapıyı açma | A2 | Gerçek kayıt. Kapalı kapı için uygun değil |
+| Bardağı tabağa veya masaya koyma | B1, B2, B7a, B7c | Gerçek kayıt |
 | Tavlada zar | Z4 | Gerçek kayıt. Aynı pakette 29 atış var, haller oradan yapılabilir |
 | Bozuk para | P1, P2, P3 | Gerçek kayıt |
 | Kasa | R1, R2, R3 | Gerçek kayıt (R3 başka eşyalarla yapılmış) |
 | Dükkân kapısı zili | L1, L2a | Gerçek kayıt |
-| Dükkân kapısı ve zil | L4 (A3 + L1), L5 (A2 + L1) | Onaylı iki kayıt arka arkaya |
-| Çay karıştırma | C2, C2a, C2b, C5 | Gerçek kayıt |
+| Dükkân kapısı ve zil | L4 (A3 + L1) | İki kayıt arka arkaya. A3 tek başına beğenilmedi, zille birlikte beğenildi |
+| Çay karıştırma | C2, C2a, C2b | Gerçek kayıt |
 
 ## 4 farklı hal: onaylanan yöntem
 
@@ -110,6 +110,21 @@ başka kayıtla değiştirilir. Yankı sadece istenirse eklenir.
 | B6 Tabak masaya konuyor | beğenilmedi | Çok alakasız |
 | B7 Cam bardak masaya konuyor | beğenildi | Küçük bir oynama istendi, 4. turda karşılaştırılacak |
 | H1-H8 4 hal denemeleri | beğenildi | |
+
+## 3. parça, 4. tur ([liste](listeler/parca3-tur4.json))
+
+| Ses | Karar | Neden |
+|---|---|---|
+| B7a Cam bardak, daha ince | beğenildi | |
+| B7c Cam bardak, başka koyuş | beğenildi | |
+| B7, B7b | karar yok | |
+| D2, D4, D5, K5a, B1, B2, C2a, P1, P2 halleri | beğenildi | En çok %6 fark |
+| R1, R2, R3, L2a, L4 halleri | beğenildi | En çok %2 fark |
+| A2 halleri | beğenildi | Aralık duran kapı için iyi. Kapalı kapıyı açma sesi de istendi |
+| A3 halleri | beğenilmedi | Daha çok kapanmaya benziyor |
+| K8 halleri | karar yok | Kapanış daha iyi olmalı |
+| C5 halleri | karar yok | Karıştırma daha belirgin olmalı |
+| L5 halleri | karar yok | A2 gibi, kapalı kapı açılıyor gibi değil |
 
 ## Lisans yüzünden elenenler
 

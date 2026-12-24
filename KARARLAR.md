@@ -21,6 +21,7 @@ başka kayıtla değiştirilir. Yankı sadece istenirse eklenir.
 ## Kaynaklar
 
 - **Kullanılıyor:** Freesound, OpenGameArt, Kenney. Sadece CC0 olanlar.
+- Bir ses onaylanınca lisansı sayfasında kontrol edilir ve [KAYNAKLAR.md](KAYNAKLAR.md) dosyasına eklenir.
 - **BigSoundBank:** CC0. Yapay zeka araçlarının ses indirmesini istemiyor ([kural](https://bigsoundbank.com/ai.txt)).
   Sesler sayfasından seçilir, kullanıcı ücretsiz hesapla favorilerini tek zip olarak indirir.
 

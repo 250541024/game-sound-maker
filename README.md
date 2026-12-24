@@ -31,6 +31,7 @@ Bir oyunda iki setin sesleri karıştırılmaz.
 9. İsteğe bağlı: ağızla taklit
 
 Kararlar ve nedenleri [KARARLAR.md](KARARLAR.md) dosyasında.
+Kayıtları yapanlar ve lisansları [KAYNAKLAR.md](KAYNAKLAR.md) dosyasında.
 
 ## Testler
 

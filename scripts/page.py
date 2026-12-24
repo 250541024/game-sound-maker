@@ -10,10 +10,14 @@ import sys
 from html import escape
 from pathlib import Path
 
+import numpy as np
+
 from check import brightness, find_problems, is_clipped
-from clip import load_any, make_clip
+from clip import load_any, make_variants
 from loudness import loudness
 from wav import RATE, write_wav
+
+GAP = np.zeros(int(0.4 * RATE))  # haller arka arkaya çalarken aradaki sessizlik
 
 PAGE = """<!DOCTYPE html>
 <html lang="tr">
@@ -123,7 +127,8 @@ def build_page(sound_list, folder):
     for group in sound_list["groups"]:
         parts = [f"<h2>{escape(group['name'])}</h2>\n<p>{escape(group['question'])}</p>"]
         for item in group["items"]:
-            samples, reached = make_clip(item, group["loudness"])
+            variants, reached = make_variants(item, group["loudness"])
+            samples = np.concatenate([part for sound in variants for part in (sound, GAP)][:-1])
             path = folder / f"{item['id']}.wav"
             write_wav(path, samples)
 
@@ -131,7 +136,7 @@ def build_page(sound_list, folder):
                      f"düzey {loudness(samples):.1f} LUFS"]
             if not reached:
                 facts.append("diğerlerinden kısık: sınıra takıldı")
-            facts += find_problems(samples)
+            facts += sorted({problem for sound in variants for problem in find_problems(sound)})
             # 48 kHz'e çevirmek düz tepeleri bozup patlamayı gizler, o yüzden asıl kayda da bak.
             if any("file" in part and is_clipped(load_any(part["file"], part.get("channel") or 0, rate=None))
                    for part in item.get("parts", [item])):

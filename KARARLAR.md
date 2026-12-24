@@ -15,13 +15,19 @@ başka kayıtla değiştirilir. Yankı sadece istenirse eklenir.
 | Düğme | D1, D2, D4, D5, D7 | Gerçek kayıt. Kodla üretim denendi, "çok alakasız" bulundu |
 | Tahta kapı, kapanma | K5a, K6, K8 | Gerçek kayıt. Yankı gerekiyorsa hafif: 1,5 sn, güç 0,35 |
 | Tahta kapı, açılma | A2, A3 | Gerçek kayıt |
-| Bardağı tabağa koyma | B1, B2 | Gerçek kayıt |
+| Bardağı tabağa veya masaya koyma | B1, B2, B7 | Gerçek kayıt |
 | Tavlada zar | Z4 | Gerçek kayıt. Aynı pakette 29 atış var, haller oradan yapılabilir |
 | Bozuk para | P1, P2, P3 | Gerçek kayıt |
 | Kasa | R1, R2, R3 | Gerçek kayıt (R3 başka eşyalarla yapılmış) |
 | Dükkân kapısı zili | L1, L2a | Gerçek kayıt |
 | Dükkân kapısı ve zil | L4 (A3 + L1), L5 (A2 + L1) | Onaylı iki kayıt arka arkaya |
 | Çay karıştırma | C2, C2a, C2b, C5 | Gerçek kayıt |
+
+## 4 farklı hal: onaylanan yöntem
+
+- Kayıtta gerçek tekrar varsa o kullanılır: H1 (D1), H2 (Z4), H3 (P3), H4 (L1).
+- Tek kayıt varsa hız farkı: H5 ve H7 en çok %2, H6 ve H8 en çok %6. Dördü de beğenildi.
+- Seçim: vuruşlarda %6 (daha çok çeşit), notası belli olan zil ve kasada %2.
 
 ## 2. parça, 1. tur ([liste](listeler/parca2-tur1.json))
 
@@ -94,6 +100,16 @@ başka kayıtla değiştirilir. Yankı sadece istenirse eklenir.
 | B3, B3a Kısa tıkırtı | karar yok | Yankı istenmemişti. Sesin kendisi değişmeli |
 | L2a Kısaltılmış zil | beğenildi | |
 | L4, L5 Kapı ve zil | beğenildi | |
+
+## 3. parça, 3. tur ([liste](listeler/parca3-tur3.json))
+
+| Ses | Karar | Neden |
+|---|---|---|
+| B4 Fincan tabağa konuyor | beğenilmedi | |
+| B5 Aynı fincan, başka koyuş | karar yok | Fena değil |
+| B6 Tabak masaya konuyor | beğenilmedi | Çok alakasız |
+| B7 Cam bardak masaya konuyor | beğenildi | Küçük bir oynama istendi, 4. turda karşılaştırılacak |
+| H1-H8 4 hal denemeleri | beğenildi | |
 
 ## Lisans yüzünden elenenler
 

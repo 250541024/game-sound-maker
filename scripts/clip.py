@@ -84,3 +84,13 @@ def make_clip(item, target):
     if "reverb" in item:
         samples = add_reverb(samples, **item["reverb"])
     return match_loudness(samples, target)
+
+
+def make_variants(item, target):
+    """Sesin bütün hallerini hazırlar, (sesler, hepsi hedef düzeye ulaştı mı) döndürür.
+
+    Her hal, ana ayarın üstüne yazılan küçük değişikliklerdir. quieter: kaç dB daha kısık.
+    """
+    results = [make_clip({**item, **change}, target - change.get("quieter", 0))
+               for change in item.get("variants", [{}])]
+    return [samples for samples, _ in results], all(reached for _, reached in results)

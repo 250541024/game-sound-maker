@@ -8,7 +8,7 @@ import numpy as np
 from test_basics import TempFolder, beep
 
 from check import brightness, find_problems
-from clip import add_reverb, load_any, make_clip
+from clip import add_reverb, load_any, make_clip, make_variants
 from loudness import loudness
 from page import build_page
 from wav import RATE, read_wav, write_wav
@@ -58,6 +58,14 @@ class ClipTests(TempFolder):
         self.assertAlmostEqual(len(normal) / len(fast), 1.05, places=3)
         self.assertAlmostEqual(brightness(fast) / brightness(normal), 1.05, places=2)
         self.assertEqual(find_problems(fast), [])
+
+    def test_variants_change_only_what_is_asked(self):
+        item = {**self.part(0.2, 0.5), "variants": [{}, {"speed": 0.94, "quieter": 1}]}
+        (first, second), reached = make_variants(item, -20)
+        self.assertTrue(reached)
+        np.testing.assert_array_equal(first, make_clip(self.part(0.2, 0.5), -20)[0])
+        self.assertAlmostEqual(len(second) / len(first), 1 / 0.94, places=3)
+        self.assertAlmostEqual(loudness(first) - loudness(second), 1, places=1)
 
     def test_parts_play_one_after_another(self):
         part = {**self.part(0.2, 0.4), "loudness": -20}

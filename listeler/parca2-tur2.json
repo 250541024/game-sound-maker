@@ -6,8 +6,8 @@
       "question": {"tr": "D7 ve D5'i beğenmiştin. Kodla yapılanlar onların yanında iyi duruyor mu?", "en": "You liked D7 and D5. Do the ones made with code sound good next to them?"},
       "loudness": -28,
       "items": [
-        {"id": "D7", "name": {"tr": "Beğendiğin tok düğme (hedef)", "en": "The dull button you liked (target)"}, "file": "yerel/kaynak/oga_Click_Clips/click71.wav", "start": 0.01, "author": "OwlishMedia", "license": "CC0", "link": "https://opengameart.org/content/87-clickety-clips"},
-        {"id": "S1", "name": {"tr": "Tok düğme, kodla yapıldı", "en": "Dull button, made with code"}, "synth": {"tones": [[170, 0.7, 18], [420, 1, 14], [950, 0.6, 8]], "noise": 0.6, "noise_ms": 1.5}, "author": "GameSoundMaker", "license": {"tr": "kodla üretildi", "en": "made with code"}},
+        {"id": "D7", "name": {"tr": "Beğendiğin tok düğme (hedef)", "en": "The deep button you liked (target)"}, "file": "yerel/kaynak/oga_Click_Clips/click71.wav", "start": 0.01, "author": "OwlishMedia", "license": "CC0", "link": "https://opengameart.org/content/87-clickety-clips"},
+        {"id": "S1", "name": {"tr": "Tok düğme, kodla yapıldı", "en": "Deep button, made with code"}, "synth": {"tones": [[170, 0.7, 18], [420, 1, 14], [950, 0.6, 8]], "noise": 0.6, "noise_ms": 1.5}, "author": "GameSoundMaker", "license": {"tr": "kodla üretildi", "en": "made with code"}},
         {"id": "D5", "name": {"tr": "Beğendiğin parlak düğme (hedef)", "en": "The bright button you liked (target)"}, "file": "yerel/kaynak/oga_kenney_51/switch16.wav", "start": 0.12, "author": "Kenney", "license": "CC0", "link": "https://opengameart.org/content/51-ui-sound-effects-buttons-switches-and-clicks"},
         {"id": "S2", "name": {"tr": "Parlak düğme, kodla yapıldı", "en": "Bright button, made with code"}, "synth": {"tones": [[500, 0.5, 15], [1400, 0.3, 9], [3100, 0.6, 6], [5200, 0.7, 5], [8000, 0.4, 4]], "noise": 1.2, "noise_ms": 2}, "author": "GameSoundMaker", "license": {"tr": "kodla üretildi", "en": "made with code"}}
       ]
@@ -37,7 +37,7 @@
       "loudness": -23.5,
       "items": [
         {"id": "K9", "name": {"tr": "Tahta çarpma 1", "en": "Wooden slam 1"}, "file": "yerel/kaynak/oga_100-CC0-wood-metal-SFX/wood_slam_02.ogg", "author": "rubberduck", "license": "CC0", "link": "https://opengameart.org/content/100-cc0-metal-and-wood-sfx"},
-        {"id": "K10", "name": {"tr": "Tahta çarpma 2, daha tok", "en": "Wooden slam 2, duller"}, "file": "yerel/kaynak/oga_100-CC0-wood-metal-SFX/wood_slam_04.ogg", "author": "rubberduck", "license": "CC0", "link": "https://opengameart.org/content/100-cc0-metal-and-wood-sfx"},
+        {"id": "K10", "name": {"tr": "Tahta çarpma 2, daha tok", "en": "Wooden slam 2, deeper"}, "file": "yerel/kaynak/oga_100-CC0-wood-metal-SFX/wood_slam_04.ogg", "author": "rubberduck", "license": "CC0", "link": "https://opengameart.org/content/100-cc0-metal-and-wood-sfx"},
         {"id": "K11", "name": {"tr": "Kapı kapanması", "en": "Door closing"}, "file": "yerel/kaynak/oga_qubodup-DoorSet/qubodup-DoorSet/flac/qubodup-DoorClose01.flac", "end": 0.8, "author": "qubodup", "license": "CC0", "link": "https://opengameart.org/content/door-open-door-close-set"}
       ]
     }

@@ -8,7 +8,7 @@
       "items": [
         {"id": "T1", "name": {"tr": "Tahtaya tek zar atma", "en": "One die thrown on wood"}, "file": "yerel/kaynak/freesound/558204.mp3", "start": 0.26, "end": 1.34, "author": "jakubp.jp", "license": "CC0", "link": "https://freesound.org/people/jakubp.jp/sounds/558204/"},
         {"id": "T2", "name": {"tr": "Tahta masada yuvarlanan zar", "en": "Dice rolling on a wooden table"}, "file": "yerel/kaynak/freesound/485950.mp3", "start": 0.38, "end": 2.5, "author": "aunrea", "license": "CC0", "link": "https://freesound.org/people/aunrea/sounds/485950/"},
-        {"id": "T3", "name": {"tr": "Karton üstünde zar, daha tok ve kısa", "en": "Dice on cardboard, duller and shorter"}, "file": "yerel/kaynak/freesound/347807.mp3", "start": 7.6, "end": 8.2, "author": "andresix", "license": "CC0", "link": "https://freesound.org/people/andresix/sounds/347807/"}
+        {"id": "T3", "name": {"tr": "Karton üstünde zar, daha tok ve kısa", "en": "Dice on cardboard, deeper and shorter"}, "file": "yerel/kaynak/freesound/347807.mp3", "start": 7.6, "end": 8.2, "author": "andresix", "license": "CC0", "link": "https://freesound.org/people/andresix/sounds/347807/"}
       ]
     },
     {
@@ -20,7 +20,7 @@
         {"id": "C2a", "name": {"tr": "C2'nin son kısmı: az karıştırma ve kaşık", "en": "The end of C2: a little stirring and the spoon"}, "file": "yerel/kaynak/freesound/181256.mp3", "start": 9.2, "end": 10.95, "author": "tembelkaptan", "license": "CC0", "link": "https://freesound.org/people/tembelkaptan/sounds/181256/"},
         {"id": "C2b", "name": {"tr": "Aynı son kısım, küçük oda yankısıyla", "en": "Same ending, with a small room echo"}, "file": "yerel/kaynak/freesound/181256.mp3", "start": 9.2, "end": 10.95, "reverb": {"seconds": 0.5, "amount": 0.25}, "author": "tembelkaptan", "license": "CC0", "link": "https://freesound.org/people/tembelkaptan/sounds/181256/"},
         {"id": "C4", "name": {"tr": "Başka kayıt: karıştır, kenara iki kez tıklat", "en": "Another recording: stir, then tap the rim twice"}, "file": "yerel/kaynak/freesound/384393.mp3", "start": 3.5, "end": 6.6, "author": "vgraham1", "license": "CC0", "link": "https://freesound.org/people/vgraham1/sounds/384393/"},
-        {"id": "C5", "name": {"tr": "Başka kayıt: daha sakin karıştırma", "en": "Another recording: calmer stirring"}, "file": "yerel/kaynak/freesound/322393.mp3", "start": 2.15, "end": 5.8, "author": "Glitchedtones", "license": "CC0", "link": "https://freesound.org/people/Glitchedtones/sounds/322393/"}
+        {"id": "C5", "name": {"tr": "Başka kayıt: daha sakin karıştırma", "en": "Another recording: gentler stirring"}, "file": "yerel/kaynak/freesound/322393.mp3", "start": 2.15, "end": 5.8, "author": "Glitchedtones", "license": "CC0", "link": "https://freesound.org/people/Glitchedtones/sounds/322393/"}
       ]
     },
     {

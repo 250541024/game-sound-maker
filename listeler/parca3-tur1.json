@@ -18,7 +18,7 @@
       "items": [
         {"id": "B1", "name": {"tr": "Fincan ve tabak tıkırtısı", "en": "Cup and saucer clinking"}, "file": "yerel/kaynak/freesound/206171.mp3", "start": 0.02, "end": 1.0, "author": "ahill86", "license": "CC0", "link": "https://freesound.org/people/ahill86/sounds/206171/"},
         {"id": "B2", "name": {"tr": "Küçük fincan tabağa konuyor", "en": "Small cup put on a saucer"}, "file": "yerel/kaynak/freesound/568758.mp3", "start": 0.1, "end": 0.7, "author": "bowlingballout", "license": "CC0", "link": "https://freesound.org/people/bowlingballout/sounds/568758/"},
-        {"id": "B3", "name": {"tr": "Kısa ve tiz tıkırtı", "en": "Short, high clink"}, "file": "yerel/kaynak/freesound/11580.mp3", "start": 0.2, "end": 0.77, "author": "samplecat", "license": "CC0", "link": "https://freesound.org/people/samplecat/sounds/11580/"}
+        {"id": "B3", "name": {"tr": "Kısa ve tiz tıkırtı", "en": "Short, high-pitched clink"}, "file": "yerel/kaynak/freesound/11580.mp3", "start": 0.2, "end": 0.77, "author": "samplecat", "license": "CC0", "link": "https://freesound.org/people/samplecat/sounds/11580/"}
       ]
     },
     {

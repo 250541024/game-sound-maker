@@ -26,7 +26,7 @@
     },
     {
       "name": {"tr": "Anahtar olabilecekler", "en": "Could be a key"},
-      "question": {"tr": "Aynı paketten, daha tiz olanlar. Anahtar gibi mi?", "en": "From the same pack, the higher ones. Do they sound like a key?"},
+      "question": {"tr": "Aynı paketten, daha tiz olanlar. Anahtar gibi mi?", "en": "From the same pack, the higher-pitched ones. Do they sound like a key?"},
       "loudness": -27,
       "items": [
         {"id": "X01", "name": {"tr": "Kayıt 1", "en": "Recording 1"}, "file": "yerel/kaynak/oga_202_more/Keys, Locks, Door/Key_Lock_Door_01.wav", "author": "OwlishMedia", "license": "CC0", "link": "https://opengameart.org/content/202-more-sound-effects"},

@@ -1,5 +1,5 @@
 {
-  "title": {"tr": "3. parça, 12. tur: kapıların son dinlemesi", "en": "Part 3, round 12: last listening for the doors"},
+  "title": {"tr": "3. parça, 12. tur: kapıların son dinlemesi", "en": "Part 3, round 12: last listening round for the doors"},
   "groups": [
     {
       "name": {"tr": "Dükkân kapısı: gıcırtının başı", "en": "Shop door: the start of the creak"},
@@ -8,20 +8,20 @@
       "items": [
         {"id": "L11a", "name": {"tr": "Önceki hali", "en": "Previous version"}, "parts": [{"at": 0, "file": "yerel/kaynak/freesound/557198.mp3", "start": 0.42, "end": 2.0, "fade_out": 0.3, "loudness": -26}, {"at": 0.5, "file": "yerel/kaynak/freesound/494565.mp3", "start": 0.25, "end": 1.35, "loudness": -22}], "author": "ValentinPetiteau, 775noise", "license": "CC0", "link": "https://freesound.org/people/ValentinPetiteau/sounds/557198/ , https://freesound.org/people/775noise/sounds/494565/"},
         {"id": "L12", "name": {"tr": "Başı yumuşak giriyor", "en": "Soft start"}, "parts": [{"at": 0, "file": "yerel/kaynak/freesound/557198.mp3", "start": 0.42, "end": 2.0, "fade_out": 0.3, "loudness": -26, "fade_in": 0.3}, {"at": 0.5, "file": "yerel/kaynak/freesound/494565.mp3", "start": 0.25, "end": 1.35, "loudness": -22}], "author": "ValentinPetiteau, 775noise", "license": "CC0", "link": "https://freesound.org/people/ValentinPetiteau/sounds/557198/ , https://freesound.org/people/775noise/sounds/494565/"},
-        {"id": "L13", "name": {"tr": "Aynı kapı, daha dolgun başka bir gıcırtı", "en": "Same door, another fuller creak"}, "parts": [{"at": 0, "file": "yerel/kaynak/freesound/557198.mp3", "start": 30.6, "end": 32.2, "fade_out": 0.3, "loudness": -26, "fade_in": 0.1}, {"at": 0.5, "file": "yerel/kaynak/freesound/494565.mp3", "start": 0.25, "end": 1.35, "loudness": -22}], "author": "ValentinPetiteau, 775noise", "license": "CC0", "link": "https://freesound.org/people/ValentinPetiteau/sounds/557198/ , https://freesound.org/people/775noise/sounds/494565/"}
+        {"id": "L13", "name": {"tr": "Aynı kapı, daha dolgun başka bir gıcırtı", "en": "Same door, a different and fuller creak"}, "parts": [{"at": 0, "file": "yerel/kaynak/freesound/557198.mp3", "start": 30.6, "end": 32.2, "fade_out": 0.3, "loudness": -26, "fade_in": 0.1}, {"at": 0.5, "file": "yerel/kaynak/freesound/494565.mp3", "start": 0.25, "end": 1.35, "loudness": -22}], "author": "ValentinPetiteau, 775noise", "license": "CC0", "link": "https://freesound.org/people/ValentinPetiteau/sounds/557198/ , https://freesound.org/people/775noise/sounds/494565/"}
       ]
     },
     {
-      "name": {"tr": "Aralık oda kapısı", "en": "Bedroom door left ajar"},
+      "name": {"tr": "Aralık oda kapısı", "en": "Interior door left ajar"},
       "question": {"tr": "Aynı gıcırtılar, zilsiz.", "en": "The same creaks, without the bell."},
       "loudness": -28,
       "items": [
         {"id": "N6b", "name": {"tr": "Başı yumuşak giriyor", "en": "Soft start"}, "file": "yerel/kaynak/freesound/557198.mp3", "start": 0.42, "end": 2.0, "fade_in": 0.3, "fade_out": 0.3, "author": "ValentinPetiteau", "license": "CC0", "link": "https://freesound.org/people/ValentinPetiteau/sounds/557198/"},
-        {"id": "N6c", "name": {"tr": "Daha dolgun başka bir gıcırtı", "en": "Another fuller creak"}, "file": "yerel/kaynak/freesound/557198.mp3", "start": 30.6, "end": 32.2, "fade_in": 0.1, "fade_out": 0.3, "author": "ValentinPetiteau", "license": "CC0", "link": "https://freesound.org/people/ValentinPetiteau/sounds/557198/"}
+        {"id": "N6c", "name": {"tr": "Daha dolgun başka bir gıcırtı", "en": "A different and fuller creak"}, "file": "yerel/kaynak/freesound/557198.mp3", "start": 30.6, "end": 32.2, "fade_in": 0.1, "fade_out": 0.3, "author": "ValentinPetiteau", "license": "CC0", "link": "https://freesound.org/people/ValentinPetiteau/sounds/557198/"}
       ]
     },
     {
-      "name": {"tr": "Aşağı bastırılan kol", "en": "Handle pressed down"},
+      "name": {"tr": "Aşağı bastırılan kol", "en": "Lever handle"},
       "question": {"tr": "N5 kapısı. Basış ve bırakış bu sefer aynı hareketten, hiçbir ek yok. Uyumlu mu?", "en": "The N5 door. This time the press and the release are from the same movement, nothing is joined. Do they match?"},
       "loudness": -27,
       "items": [

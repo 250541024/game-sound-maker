@@ -3,13 +3,13 @@
   "groups": [
     {
       "name": {"tr": "Cam bardak (B7): küçük oynamalar", "en": "Glass (B7): small changes"},
-      "question": {"tr": "Yankı yok, sadece incelik değişti ya da başka bir koyuş. Hangisi en iyisi?", "en": "No echo, only the pitch changed or it is put down another time. Which one is the best?"},
+      "question": {"tr": "Yankı yok, sadece incelik değişti ya da başka bir koyuş. Hangisi en iyisi?", "en": "No echo. Either only the pitch changed, or it is another take. Which one is the best?"},
       "loudness": -26,
       "items": [
         {"id": "B7", "name": {"tr": "Önceki hali", "en": "Previous version"}, "file": "yerel/kaynak/freesound/382668.mp3", "start": 6.69, "end": 7.15, "author": "bbrocer", "license": "CC0", "link": "https://freesound.org/people/bbrocer/sounds/382668/"},
-        {"id": "B7a", "name": {"tr": "Biraz daha ince ve kısa", "en": "A bit higher and shorter"}, "file": "yerel/kaynak/freesound/382668.mp3", "start": 6.69, "end": 7.15, "author": "bbrocer", "license": "CC0", "link": "https://freesound.org/people/bbrocer/sounds/382668/", "speed": 1.1},
-        {"id": "B7b", "name": {"tr": "Biraz daha tok", "en": "A bit duller"}, "file": "yerel/kaynak/freesound/382668.mp3", "start": 6.69, "end": 7.15, "author": "bbrocer", "license": "CC0", "link": "https://freesound.org/people/bbrocer/sounds/382668/", "speed": 0.92},
-        {"id": "B7c", "name": {"tr": "Aynı bardak, başka bir koyuş", "en": "Same glass, put down another time"}, "file": "yerel/kaynak/freesound/382668.mp3", "start": 15.28, "end": 15.75, "author": "bbrocer", "license": "CC0", "link": "https://freesound.org/people/bbrocer/sounds/382668/"}
+        {"id": "B7a", "name": {"tr": "Biraz daha ince ve kısa", "en": "A bit higher-pitched and shorter"}, "file": "yerel/kaynak/freesound/382668.mp3", "start": 6.69, "end": 7.15, "author": "bbrocer", "license": "CC0", "link": "https://freesound.org/people/bbrocer/sounds/382668/", "speed": 1.1},
+        {"id": "B7b", "name": {"tr": "Biraz daha tok", "en": "A bit deeper"}, "file": "yerel/kaynak/freesound/382668.mp3", "start": 6.69, "end": 7.15, "author": "bbrocer", "license": "CC0", "link": "https://freesound.org/people/bbrocer/sounds/382668/", "speed": 0.92},
+        {"id": "B7c", "name": {"tr": "Aynı bardak, başka bir koyuş", "en": "Same glass, another take"}, "file": "yerel/kaynak/freesound/382668.mp3", "start": 15.28, "end": 15.75, "author": "bbrocer", "license": "CC0", "link": "https://freesound.org/people/bbrocer/sounds/382668/"}
       ]
     },
     {
@@ -31,10 +31,10 @@
       "question": {"tr": "Her biri 4 hali arka arkaya çalar. Bozuk ya da yapay duran var mı?", "en": "Each one plays 4 variants in a row. Does any of them sound broken or artificial?"},
       "loudness": -28,
       "items": [
-        {"id": "B1x4", "name": {"tr": "Fincan ve tabak, 2 gerçek koyuş", "en": "Cup and saucer, put down 2 real times"}, "file": "yerel/kaynak/freesound/206171.mp3", "start": 0.02, "end": 1.0, "author": "ahill86", "license": "CC0", "link": "https://freesound.org/people/ahill86/sounds/206171/", "variants": [{}, {"start": 1.27, "end": 2.1}, {"speed": 0.95, "quieter": 1}, {"start": 1.27, "end": 2.1, "speed": 1.05, "quieter": 0.5}]},
+        {"id": "B1x4", "name": {"tr": "Fincan ve tabak, 2 gerçek koyuş", "en": "Cup and saucer, 2 real repeats"}, "file": "yerel/kaynak/freesound/206171.mp3", "start": 0.02, "end": 1.0, "author": "ahill86", "license": "CC0", "link": "https://freesound.org/people/ahill86/sounds/206171/", "variants": [{}, {"start": 1.27, "end": 2.1}, {"speed": 0.95, "quieter": 1}, {"start": 1.27, "end": 2.1, "speed": 1.05, "quieter": 0.5}]},
         {"id": "B2x4", "name": {"tr": "Küçük fincan", "en": "Small cup"}, "file": "yerel/kaynak/freesound/568758.mp3", "start": 0.1, "end": 0.7, "author": "bowlingballout", "license": "CC0", "link": "https://freesound.org/people/bowlingballout/sounds/568758/", "variants": [{}, {"speed": 0.94, "quieter": 1}, {"speed": 1.06}, {"speed": 0.97, "quieter": 0.5}]},
         {"id": "C2ax4", "name": {"tr": "Çay karıştırma ve kaşık", "en": "Stirring tea and the spoon"}, "file": "yerel/kaynak/freesound/181256.mp3", "start": 9.2, "end": 10.95, "author": "tembelkaptan", "license": "CC0", "link": "https://freesound.org/people/tembelkaptan/sounds/181256/", "variants": [{}, {"speed": 0.94, "quieter": 1}, {"speed": 1.06}, {"speed": 0.97, "quieter": 0.5}]},
-        {"id": "C5x4", "name": {"tr": "Sakin çay karıştırma", "en": "Stirring tea calmly"}, "file": "yerel/kaynak/freesound/322393.mp3", "start": 2.15, "end": 5.8, "author": "Glitchedtones", "license": "CC0", "link": "https://freesound.org/people/Glitchedtones/sounds/322393/", "variants": [{}, {"speed": 0.94, "quieter": 1}, {"speed": 1.06}, {"speed": 0.97, "quieter": 0.5}]},
+        {"id": "C5x4", "name": {"tr": "Sakin çay karıştırma", "en": "Stirring tea gently"}, "file": "yerel/kaynak/freesound/322393.mp3", "start": 2.15, "end": 5.8, "author": "Glitchedtones", "license": "CC0", "link": "https://freesound.org/people/Glitchedtones/sounds/322393/", "variants": [{}, {"speed": 0.94, "quieter": 1}, {"speed": 1.06}, {"speed": 0.97, "quieter": 0.5}]},
         {"id": "P1x4", "name": {"tr": "Bozukları bırakma", "en": "Putting down coins"}, "file": "yerel/kaynak/freesound/243517.mp3", "start": 1.1, "end": 3.42, "author": "rightpurdy", "license": "CC0", "link": "https://freesound.org/people/rightpurdy/sounds/243517/", "variants": [{}, {"speed": 0.94, "quieter": 1}, {"speed": 1.06}, {"speed": 0.97, "quieter": 0.5}]},
         {"id": "P2x4", "name": {"tr": "Düşen paralar", "en": "Falling coins"}, "file": "yerel/kaynak/freesound/842173.mp3", "start": 0.3, "end": 0.97, "author": "AardsReal", "license": "CC0", "link": "https://freesound.org/people/AardsReal/sounds/842173/", "variants": [{}, {"speed": 0.94, "quieter": 1}, {"speed": 1.06}, {"speed": 0.97, "quieter": 0.5}]}
       ]

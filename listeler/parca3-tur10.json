@@ -11,13 +11,13 @@
       ]
     },
     {
-      "name": {"tr": "Kapı kolu (aşağı bastırılan)", "en": "Door handle (pressed down)"},
+      "name": {"tr": "Kapı kolu (aşağı bastırılan)", "en": "Door handle (lever)"},
       "question": {"tr": "Üçünün de kaynağında kapı kolu yazıyor. Gerçekçi mi?", "en": "The sources of all three say door handle. Are they realistic?"},
       "loudness": -27,
       "items": [
         {"id": "N3", "name": {"tr": "Kol iniyor, sonra kalkıyor", "en": "Handle goes down, then up"}, "file": "yerel/kaynak/freesound/613456.mp3", "start": 0.05, "end": 1.45, "fade_out": 0.1, "author": "DBS_Sounds", "license": "CC0", "link": "https://freesound.org/people/DBS_Sounds/sounds/613456/"},
-        {"id": "N4", "name": {"tr": "Oda kapısının metal kolu, 4 gerçek çevirme", "en": "Metal handle of a bedroom door, 4 real turns"}, "parts": [{"at": 0.0, "file": "yerel/kaynak/freesound/801838.mp3", "start": 0.15, "end": 1.15, "fade_out": 0.08, "loudness": -27}, {"at": 1.4, "file": "yerel/kaynak/freesound/801838.mp3", "start": 1.37, "end": 2.35, "fade_out": 0.08, "loudness": -27}, {"at": 2.8, "file": "yerel/kaynak/freesound/801838.mp3", "start": 2.45, "end": 3.4, "fade_out": 0.08, "loudness": -27}, {"at": 4.199999999999999, "file": "yerel/kaynak/freesound/801838.mp3", "start": 3.7, "end": 4.85, "fade_out": 0.08, "loudness": -27}], "author": "Sadiquecat", "license": "CC0", "link": "https://freesound.org/people/Sadiquecat/sounds/801838/"},
-        {"id": "N5", "name": {"tr": "Eski oda kapısı: kol, tık, hafif gıcırtı", "en": "Old bedroom door: handle, click, light creak"}, "file": "yerel/kaynak/freesound/717884.mp3", "start": 0.85, "end": 2.95, "fade_out": 0.15, "author": "TRP", "license": "CC0", "link": "https://freesound.org/people/TRP/sounds/717884/"}
+        {"id": "N4", "name": {"tr": "Oda kapısının metal kolu, 4 gerçek çevirme", "en": "Metal handle of an interior door, 4 real turns"}, "parts": [{"at": 0.0, "file": "yerel/kaynak/freesound/801838.mp3", "start": 0.15, "end": 1.15, "fade_out": 0.08, "loudness": -27}, {"at": 1.4, "file": "yerel/kaynak/freesound/801838.mp3", "start": 1.37, "end": 2.35, "fade_out": 0.08, "loudness": -27}, {"at": 2.8, "file": "yerel/kaynak/freesound/801838.mp3", "start": 2.45, "end": 3.4, "fade_out": 0.08, "loudness": -27}, {"at": 4.199999999999999, "file": "yerel/kaynak/freesound/801838.mp3", "start": 3.7, "end": 4.85, "fade_out": 0.08, "loudness": -27}], "author": "Sadiquecat", "license": "CC0", "link": "https://freesound.org/people/Sadiquecat/sounds/801838/"},
+        {"id": "N5", "name": {"tr": "Eski oda kapısı: kol, tık, hafif gıcırtı", "en": "Old interior door: handle, click, light creak"}, "file": "yerel/kaynak/freesound/717884.mp3", "start": 0.85, "end": 2.95, "fade_out": 0.15, "author": "TRP", "license": "CC0", "link": "https://freesound.org/people/TRP/sounds/717884/"}
       ]
     },
     {
@@ -26,7 +26,7 @@
       "loudness": -27,
       "items": [
         {"id": "T4x4", "name": {"tr": "4 hal: topuzlu büyük kapı", "en": "4 variants: big door with a knob"}, "file": "yerel/kaynak/freesound/15419.mp3", "start": 0.4, "end": 1.5, "fade_out": 0.1, "author": "pagancow", "license": "CC0", "link": "https://freesound.org/people/pagancow/sounds/15419/", "variants": [{}, {"speed": 0.94, "quieter": 1}, {"speed": 1.06}, {"speed": 0.97, "quieter": 0.5}]},
-        {"id": "N6", "name": {"tr": "Aralık oda kapısı gıcırdayarak açılıyor", "en": "Bedroom door left ajar, creaks open"}, "file": "yerel/kaynak/freesound/557198.mp3", "start": 0.42, "end": 2.95, "fade_out": 0.2, "author": "ValentinPetiteau", "license": "CC0", "link": "https://freesound.org/people/ValentinPetiteau/sounds/557198/"},
+        {"id": "N6", "name": {"tr": "Aralık oda kapısı gıcırdayarak açılıyor", "en": "Interior door left ajar, creaks open"}, "file": "yerel/kaynak/freesound/557198.mp3", "start": 0.42, "end": 2.95, "fade_out": 0.2, "author": "ValentinPetiteau", "license": "CC0", "link": "https://freesound.org/people/ValentinPetiteau/sounds/557198/"},
         {"id": "S6", "name": {"tr": "Anahtar dönüyor (S4), sonra kapı açılıyor (A5)", "en": "Key turns (S4), then the door opens (A5)"}, "parts": [{"at": 0, "file": "yerel/kaynak/freesound/418846.mp3", "start": 0.2, "end": 0.62, "fade_out": 0.05, "loudness": -29}, {"at": 0.65, "file": "yerel/kaynak/freesound/321086.mp3", "start": 0.05, "end": 1.76, "fade_out": 0.1, "loudness": -27}], "author": "KieranKeegan, BenjaminNelan", "license": "CC0", "link": "https://freesound.org/people/KieranKeegan/sounds/418846/ , https://freesound.org/people/BenjaminNelan/sounds/321086/"}
       ]
     }

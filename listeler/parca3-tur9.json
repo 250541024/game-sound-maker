@@ -13,12 +13,12 @@
       ]
     },
     {
-      "name": {"tr": "Kollu kapı (oda kapısı)", "en": "Door with a handle (bedroom door)"},
-      "question": {"tr": "Aşağı bastırılan kol. Kapı kolu gibi duyuluyor mu, açıldığı anlaşılıyor mu?", "en": "A handle you press down. Does it sound like a door handle, and can you tell that the door opens?"},
+      "name": {"tr": "Kollu kapı (oda kapısı)", "en": "Door with a lever handle (interior door)"},
+      "question": {"tr": "Aşağı bastırılan kol. Kapı kolu gibi duyuluyor mu, açıldığı anlaşılıyor mu?", "en": "The kind of handle you press down. Does it sound like a door handle, and can you tell that the door opens?"},
       "loudness": -27,
       "items": [
         {"id": "N1", "name": {"tr": "Sadece kol: bastırıp bırakma", "en": "Only the handle: press and release"}, "file": "yerel/kaynak/freesound/445802.mp3", "start": 0.03, "end": 1.05, "fade_out": 0.05, "author": "Sudd", "license": "CC0", "link": "https://freesound.org/people/Sudd/sounds/445802/"},
-        {"id": "N2", "name": {"tr": "Hafif oda kapısı açılıyor (kaynakta kol çeşidi yazmıyor)", "en": "Light bedroom door opening (the source does not say what kind of handle)"}, "file": "yerel/kaynak/freesound/153558.mp3", "start": 0, "end": 1.75, "fade_out": 0.2, "author": "SpliceSound", "license": "CC0", "link": "https://freesound.org/people/SpliceSound/sounds/153558/"}
+        {"id": "N2", "name": {"tr": "Hafif oda kapısı açılıyor (kaynakta kol çeşidi yazmıyor)", "en": "Light interior door opening (the source does not say what kind of handle)"}, "file": "yerel/kaynak/freesound/153558.mp3", "start": 0, "end": 1.75, "fade_out": 0.2, "author": "SpliceSound", "license": "CC0", "link": "https://freesound.org/people/SpliceSound/sounds/153558/"}
       ]
     },
     {
@@ -33,7 +33,7 @@
     },
     {
       "name": {"tr": "Eski, gıcırtılı kapı", "en": "Old, creaking door"},
-      "question": {"tr": "Kapının ayrılması ve gıcırtısı tek kayıtta. Kapının açıldığı anlaşılıyor mu?", "en": "The door coming loose and its creak are in one recording. Can you tell that the door opens?"},
+      "question": {"tr": "Kapının ayrılması ve gıcırtısı tek kayıtta. Kapının açıldığı anlaşılıyor mu?", "en": "The door leaving its frame and its creak are in one recording. Can you tell that the door opens?"},
       "loudness": -27,
       "items": [
         {"id": "E1", "name": {"tr": "Olduğu gibi", "en": "As it is"}, "file": "yerel/kaynak/freesound/216881.mp3", "start": 0.35, "end": 2.3, "fade_out": 0.2, "author": "CastIronCarousel", "license": "CC0", "link": "https://freesound.org/people/CastIronCarousel/sounds/216881/"},

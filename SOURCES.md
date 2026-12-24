@@ -17,7 +17,7 @@ The recordings were cut, their loudness was adjusted and some were joined.
 | D2 | Fuse switch | [Fuze Switch Flick](https://freesound.org/people/LordForklift/sounds/448394/) | LordForklift |
 | D4 | Push button | [Push Toggle Switch 3](https://freesound.org/people/cookies+policy/sounds/556632/) | cookies+policy |
 | D5 | Bright button | [51 UI sound effects (buttons, switches and clicks)](https://opengameart.org/content/51-ui-sound-effects-buttons-switches-and-clicks) | Kenney |
-| D7 | Dull button | [87 Clickety Clips](https://opengameart.org/content/87-clickety-clips) | OwlishMedia |
+| D7 | Deep button | [87 Clickety Clips](https://opengameart.org/content/87-clickety-clips) | OwlishMedia |
 
 ## Doors
 
@@ -26,12 +26,12 @@ The recordings were cut, their loudness was adjusted and some were joined.
 | K5a | Big old door closing | [Opening and closing a big old door.wav](https://freesound.org/people/lazymonk/sounds/214307/) | lazymonk |
 | K6 | House door closing | [Door open, door close](https://opengameart.org/content/door-open-door-close) | qubodup |
 | K11 | Door closing with a creak | [Squeaky_Door_Close.wav](https://freesound.org/people/N-RAZM/sounds/400328/) | N-RAZM |
-| K13 | Bedroom door closing | [Bedroom Door Close](https://freesound.org/people/swiftoid/sounds/184307/) | swiftoid |
-| A5, L9 | Closed door opening | [Open Door #1](https://freesound.org/people/BenjaminNelan/sounds/321086/) | BenjaminNelan |
-| A2 | Door left ajar opening | [short creaks creek creaky door open close.wav](https://freesound.org/people/HowardV/sounds/393800/) | HowardV |
+| K13 | Interior door closing | [Bedroom Door Close](https://freesound.org/people/swiftoid/sounds/184307/) | swiftoid |
+| A5, L9 | Opening a closed door | [Open Door #1](https://freesound.org/people/BenjaminNelan/sounds/321086/) | BenjaminNelan |
+| A2 | Opening a door left ajar | [short creaks creek creaky door open close.wav](https://freesound.org/people/HowardV/sounds/393800/) | HowardV |
 | S4 | Key turning | [Key Twist in lock](https://freesound.org/people/KieranKeegan/sounds/418846/) | KieranKeegan |
-| L4 | Shop door opening | [50 RPG sound effects](https://opengameart.org/content/50-rpg-sound-effects) | Kenney |
-| L11a | Shop door with a pull handle opening | [Squeaky interior wooden door 1.WAV](https://freesound.org/people/ValentinPetiteau/sounds/557198/) | ValentinPetiteau |
+| L4 | Opening a shop door | [50 RPG sound effects](https://opengameart.org/content/50-rpg-sound-effects) | Kenney |
+| L11a | Opening a shop door with a pull handle | [Squeaky interior wooden door 1.WAV](https://freesound.org/people/ValentinPetiteau/sounds/557198/) | ValentinPetiteau |
 | L1, L4, L9, L11a | Shop door bell | [Shop door bell.wav](https://freesound.org/people/775noise/sounds/494565/) | 775noise |
 | L2a | Shop door bell | [shop_door_bell.wav](https://freesound.org/people/3bagbrew/sounds/57743/) | 3bagbrew |
 
@@ -42,12 +42,12 @@ The recordings were cut, their loudness was adjusted and some were joined.
 | B1 | Cup and saucer | [TeaCup44.wav](https://freesound.org/people/ahill86/sounds/206171/) | ahill86 |
 | B2 | Cup put on a saucer | [Cup and Saucer 2.wav](https://freesound.org/people/bowlingballout/sounds/568758/) | bowlingballout |
 | B7a, B7c | Glass put down | [Glass Cup Set Down.wav](https://freesound.org/people/bbrocer/sounds/382668/) | bbrocer |
-| C2, C2a, C2b | Stirring a tea glass | [tea stir.flac](https://freesound.org/people/tembelkaptan/sounds/181256/) | tembelkaptan |
-| C6 | Stirring a mug slowly | [Tea_Stir.wav](https://freesound.org/people/sidequesting/sounds/494083/) | sidequesting |
-| C9 | Stirring a mug fast | [Stir mug](https://freesound.org/people/D4XX/sounds/541606/) | D4XX |
-| C10 | Stirring a glass fast | [Coffee Mug](https://freesound.org/people/AntoineRomo/sounds/587044/) | AntoineRomo |
-| C11 | Stirring a glass fast | [Spoon on a cup.wav](https://freesound.org/people/DanaGarcia/sounds/560226/) | DanaGarcia |
-| C13 | Stirring a cup fast | [stiring coffee.wav](https://freesound.org/people/squashy555/sounds/239006/) | squashy555 |
+| C2, C2a, C2b | Stirring tea in a small glass | [tea stir.flac](https://freesound.org/people/tembelkaptan/sounds/181256/) | tembelkaptan |
+| C6 | Slow stirring in a mug | [Tea_Stir.wav](https://freesound.org/people/sidequesting/sounds/494083/) | sidequesting |
+| C9 | Fast stirring in a mug | [Stir mug](https://freesound.org/people/D4XX/sounds/541606/) | D4XX |
+| C10 | Fast stirring in a glass | [Coffee Mug](https://freesound.org/people/AntoineRomo/sounds/587044/) | AntoineRomo |
+| C11 | Fast stirring in a glass | [Spoon on a cup.wav](https://freesound.org/people/DanaGarcia/sounds/560226/) | DanaGarcia |
+| C13 | Fast stirring in a cup | [stiring coffee.wav](https://freesound.org/people/squashy555/sounds/239006/) | squashy555 |
 
 ## Backgammon, coins, cash register
 

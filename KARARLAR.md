@@ -183,6 +183,18 @@ başka kayıtla değiştirilir. Yankı sadece istenirse eklenir.
 | C9, C10, C11 Hızlı karıştırma | beğenildi | |
 | C12 Sakin karıştırma | karar yok | Tam beğenilmedi, C2 ve C6 yeterli |
 
+## 3. parça, 8. tur ([liste](listeler/parca3-tur8.json))
+
+| Ses | Karar | Neden |
+|---|---|---|
+| A5x4, A5x4b | karar yok | Hangi kol kastedildiği anlaşılmadı |
+| S1x4 Anahtar dönüyor | karar yok | Tam beğenilmedi, başka kayıtla değişecek |
+| S2x4 Anahtar ve açılma | karar yok | Anahtar kısmı fena değil, kapının açılması duyulmuyor |
+| L9, L9b | karar yok | |
+| L9a | karar yok | Kol belli oluyor, kapının açılması duyulmuyor |
+| C9x4 Kupa | karar yok | Biraz daha geliştirilebilir |
+| C10x4, C11x4 | karar yok | Kaynakta kahve kupası ve kahve fincanı yazıyor, cam bardak gibi duyuluyor |
+
 ## Lisans yüzünden elenenler
 
 | Kayıt | Neden |

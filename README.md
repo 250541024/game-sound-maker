@@ -5,7 +5,7 @@
 A Claude Code skill that prepares realistic sound effects for people who make games.
 The result is WAV files you can put straight into a game (48 kHz, 16-bit, mono).
 
-**Status:** Work in progress. There are 38 approved sounds, the skill is not ready yet.
+**Status:** Work in progress. There are 44 approved sounds, the skill is not ready yet.
 
 ## Rules
 

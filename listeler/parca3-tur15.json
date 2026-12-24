@@ -1,0 +1,37 @@
+{
+  "title": {"tr": "3. parça, 15. tur: kilitleme ve kalan haller", "en": "Part 3, round 15: locking and the remaining variants"},
+  "groups": [
+    {
+      "name": {"tr": "Kapıyı kilitleme: yeni kayıtlar", "en": "Locking a door: new recordings"},
+      "question": {"tr": "Y4'ün yerine üç başka kapı. Hangisi kapı kilitleniyor gibi?", "en": "Three other doors instead of Y4. Which one sounds like a door being locked?"},
+      "loudness": -27,
+      "items": [
+        {"id": "Y5", "name": {"tr": "Kapı içeriden kilitleniyor", "en": "Door locked from the inside"}, "file": "yerel/kaynak/freesound/494129.mp3", "start": 0.13, "end": 0.97, "fade_out": 0.05, "author": "wlabarron", "license": "CC0", "link": "https://freesound.org/people/wlabarron/sounds/494129/"},
+        {"id": "Y6", "name": {"tr": "Kapı anahtarla kilitleniyor", "en": "Door locked with a key"}, "file": "yerel/kaynak/freesound/737284.mp3", "start": 0, "end": 0.79, "fade_out": 0.1, "author": "qubodup", "license": "CC0", "link": "https://freesound.org/people/qubodup/sounds/737284/"},
+        {"id": "Y7", "name": {"tr": "Tahta kapı kilitleniyor", "en": "Wooden door locked"}, "file": "yerel/kaynak/freesound/662861.mp3", "start": 2.8, "end": 3.3, "fade_out": 0.1, "author": "Solar01", "license": "CC0", "link": "https://freesound.org/people/Solar01/sounds/662861/"}
+      ]
+    },
+    {
+      "name": {"tr": "Dükkân kapısı: son hali", "en": "Shop door: final version"},
+      "question": {"tr": "L15'e 'fena değil' dedin, gıcırtıyı biraz uzattım. Onayladığın L11a'dan daha iyi mi?", "en": "You said L15 was not bad, so I made the creak a bit longer. Is it better than L11a, which you approved?"},
+      "loudness": -28,
+      "items": [
+        {"id": "L11a", "name": {"tr": "Önceki hali", "en": "Previous version"}, "parts": [{"at": 0, "file": "yerel/kaynak/freesound/557198.mp3", "start": 0.42, "end": 2.0, "fade_out": 0.3, "loudness": -26}, {"at": 0.5, "file": "yerel/kaynak/freesound/494565.mp3", "start": 0.25, "end": 1.35, "loudness": -22}], "author": "ValentinPetiteau, 775noise", "license": "CC0", "link": "https://freesound.org/people/ValentinPetiteau/sounds/557198/ , https://freesound.org/people/775noise/sounds/494565/"},
+        {"id": "L16", "name": {"tr": "Yeni gıcırtı, L15'ten biraz uzun", "en": "New creak, a bit longer than L15"}, "parts": [{"at": 0, "file": "yerel/kaynak/freesound/557198.mp3", "start": 30.6, "end": 31.95, "fade_out": 0.3, "loudness": -26, "fade_in": 0.1, "speed": 0.96}, {"at": 0.5, "file": "yerel/kaynak/freesound/494565.mp3", "start": 0.25, "end": 1.35, "loudness": -22}], "author": "ValentinPetiteau, 775noise", "license": "CC0", "link": "https://freesound.org/people/ValentinPetiteau/sounds/557198/ , https://freesound.org/people/775noise/sounds/494565/"}
+      ]
+    },
+    {
+      "name": {"tr": "4 hal: yeni onayladıkların", "en": "4 variants: the ones you just approved"},
+      "question": {"tr": "Her biri 4 hali arka arkaya çalar. Bozuk ya da yapay duran var mı?", "en": "Each one plays 4 variants in a row. Does any of them sound broken or artificial?"},
+      "loudness": -27,
+      "items": [
+        {"id": "N5x4", "name": {"tr": "4 hal: kol, tık, hafif gıcırtı", "en": "4 variants: handle, click, light creak"}, "file": "yerel/kaynak/freesound/717884.mp3", "start": 0.85, "end": 2.95, "fade_out": 0.15, "variants": [{}, {"speed": 0.94, "quieter": 1}, {"speed": 1.06}, {"speed": 0.97, "quieter": 0.5}], "author": "TRP", "license": "CC0", "link": "https://freesound.org/people/TRP/sounds/717884/"},
+        {"id": "N7x4", "name": {"tr": "4 hal: kolu bastırıp bırakma", "en": "4 variants: press and release the handle"}, "file": "yerel/kaynak/freesound/717884.mp3", "start": 37.25, "end": 38.3, "fade_out": 0.1, "variants": [{}, {"speed": 0.94, "quieter": 1}, {"speed": 1.06}, {"speed": 0.97, "quieter": 0.5}], "author": "TRP", "license": "CC0", "link": "https://freesound.org/people/TRP/sounds/717884/"},
+        {"id": "T10x4", "name": {"tr": "4 hal: topuz, 4 gerçek çevirme", "en": "4 variants: knob, 4 real turns"}, "file": "yerel/kaynak/freesound/451858.mp3", "start": 7.88, "end": 8.85, "fade_out": 0.1, "variants": [{}, {"start": 5.6, "end": 6.3}, {"start": 9.35, "end": 10.0}, {"start": 1.72, "end": 2.35}], "author": "kyles", "license": "CC0", "link": "https://freesound.org/people/kyles/sounds/451858/"},
+        {"id": "T11x4", "name": {"tr": "4 hal: topuz çevriliyor, sonra bırakılıyor", "en": "4 variants: knob turned, then released"}, "file": "yerel/kaynak/freesound/451858.mp3", "start": 2.55, "end": 3.85, "fade_out": 0.1, "variants": [{}, {"speed": 0.94, "quieter": 1}, {"speed": 1.06}, {"speed": 0.97, "quieter": 0.5}], "author": "kyles", "license": "CC0", "link": "https://freesound.org/people/kyles/sounds/451858/"},
+        {"id": "X38ax4", "name": {"tr": "4 hal: anahtarı masaya bırakma", "en": "4 variants: putting keys down on a table"}, "file": "yerel/kaynak/oga_202_more/Keys, Locks, Door/Key_Lock_Door_38.wav", "variants": [{}, {"speed": 0.94, "quieter": 1}, {"speed": 1.06}, {"speed": 0.97, "quieter": 0.5}], "author": "OwlishMedia", "license": "CC0", "link": "https://opengameart.org/content/202-more-sound-effects"},
+        {"id": "X48ax4", "name": {"tr": "4 hal: çelik kapı kapanıyor", "en": "4 variants: steel door closing"}, "file": "yerel/kaynak/oga_202_more/Keys, Locks, Door/Key_Lock_Door_48.wav", "variants": [{}, {"speed": 0.94, "quieter": 1}, {"speed": 1.06}, {"speed": 0.97, "quieter": 0.5}], "author": "OwlishMedia", "license": "CC0", "link": "https://opengameart.org/content/202-more-sound-effects"}
+      ]
+    }
+  ]
+}

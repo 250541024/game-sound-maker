@@ -32,6 +32,10 @@ The recordings were cut, their loudness was adjusted and some were joined.
 | S4 | Key turning | [Key Twist in lock](https://freesound.org/people/KieranKeegan/sounds/418846/) | KieranKeegan |
 | Y1 | Unlocking | [Door Lock Sounds](https://opengameart.org/content/door-lock-sounds) | Cough-E |
 | Y3 | Trying the handle of a locked door | [Door Lock Sounds](https://opengameart.org/content/door-lock-sounds) | Cough-E |
+| N5, N7 | Lever handle | [230810 Door opening closing, handle, squeaks creaks, inside old wood door, R-07 VideoNTG, Stratford](https://freesound.org/people/TRP/sounds/717884/) | TRP |
+| T10, T11 | Turning a knob | [doorknob handle old apartment spring lock turn various.flac](https://freesound.org/people/kyles/sounds/451858/) | kyles |
+| X38a | Putting keys down on a table | [202 More Sound Effects](https://opengameart.org/content/202-more-sound-effects) | OwlishMedia |
+| X48a | Steel door closing | [202 More Sound Effects](https://opengameart.org/content/202-more-sound-effects) | OwlishMedia |
 | L4 | Opening a shop door | [50 RPG sound effects](https://opengameart.org/content/50-rpg-sound-effects) | Kenney |
 | L11a | Opening a shop door with a pull handle | [Squeaky interior wooden door 1.WAV](https://freesound.org/people/ValentinPetiteau/sounds/557198/) | ValentinPetiteau |
 | L1, L4, L9, L11a | Shop door bell | [Shop door bell.wav](https://freesound.org/people/775noise/sounds/494565/) | 775noise |

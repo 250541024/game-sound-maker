@@ -32,6 +32,10 @@ Kayıtlar kesildi, ses düzeyleri ayarlandı, bazıları birleştirildi.
 | S4 | Anahtar dönüyor | [Key Twist in lock](https://freesound.org/people/KieranKeegan/sounds/418846/) | KieranKeegan |
 | Y1 | Kilit açılıyor | [Door Lock Sounds](https://opengameart.org/content/door-lock-sounds) | Cough-E |
 | Y3 | Kilitli kapının kolu zorlanıyor | [Door Lock Sounds](https://opengameart.org/content/door-lock-sounds) | Cough-E |
+| N5, N7 | Kapı kolu | [230810 Door opening closing, handle, squeaks creaks, inside old wood door, R-07 VideoNTG, Stratford](https://freesound.org/people/TRP/sounds/717884/) | TRP |
+| T10, T11 | Topuz çevriliyor | [doorknob handle old apartment spring lock turn various.flac](https://freesound.org/people/kyles/sounds/451858/) | kyles |
+| X38a | Anahtar masaya bırakılıyor | [202 More Sound Effects](https://opengameart.org/content/202-more-sound-effects) | OwlishMedia |
+| X48a | Çelik kapı kapanıyor | [202 More Sound Effects](https://opengameart.org/content/202-more-sound-effects) | OwlishMedia |
 | L4 | Dükkân kapısı açılıyor | [50 RPG sound effects](https://opengameart.org/content/50-rpg-sound-effects) | Kenney |
 | L11a | Çekme kollu dükkân kapısı açılıyor | [Squeaky interior wooden door 1.WAV](https://freesound.org/people/ValentinPetiteau/sounds/557198/) | ValentinPetiteau |
 | L1, L4, L9, L11a | Dükkân kapısının zili | [Shop door bell.wav](https://freesound.org/people/775noise/sounds/494565/) | 775noise |

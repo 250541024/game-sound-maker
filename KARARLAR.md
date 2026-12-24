@@ -32,9 +32,13 @@ başka kayıtla değiştirilir. Yankı sadece istenirse eklenir.
 | Tür | Sesler | Kazanan yöntem |
 |---|---|---|
 | Düğme | D1, D2, D4, D5, D7 | Gerçek kayıt. Kodla üretim denendi, "çok alakasız" bulundu |
+| Çelik kapı, kapanma | X48a | Gerçek kayıt |
 | Tahta kapı, kapanma | K5a, K6, K11, K13 | Gerçek kayıt. Yankı gerekiyorsa hafif: 1,5 sn, güç 0,35 |
 | Kapalı kapıyı açma | A5 | Tek seferde kaydedilmiş gerçek kapı: kol, kilit, açılma |
+| Kapı kolu (aşağı bastırılan) | N5 (kol ve açılma), N7 (sadece kol) | Gerçek kayıt. Basış ve bırakış aynı hareketten |
+| Topuz çevirme | T10, T11 | Gerçek kayıt |
 | Anahtar çevirme | S4 | Gerçek kayıt |
+| Anahtarı masaya bırakma | X38a | Gerçek kayıt |
 | Kilit açma | Y1 | Gerçek kayıt |
 | Kilitli kapının kolunu zorlama | Y3 | Gerçek kayıt |
 | Aralık duran kapıyı açma | A2 | Gerçek kayıt. Kapalı kapı için uygun değil |
@@ -283,6 +287,23 @@ başka kayıtla değiştirilir. Yankı sadece istenirse eklenir.
 | X01 | karar yok | Çevirme sesi fena değil, anahtarın takıldığı anlaşılmıyor |
 | X15 | karar yok | Kapı sesi yok, sadece anahtar sesi |
 | X38 | karar yok | Anahtarı masaya bırakma gibi |
+
+## 3. parça, 14. tur ([liste](listeler/parca3-tur14.json))
+
+| Ses | Karar | Neden |
+|---|---|---|
+| L14 Kısa gıcırtı | karar yok | Çok kısa, L15 daha iyi |
+| L15 Orta uzunlukta gıcırtı | karar yok | Fena değil |
+| N5 Kol, tık, hafif gıcırtı | beğenildi | |
+| N7 Bas ve bırak | beğenildi | |
+| T10, T11 Topuz | beğenildi | |
+| S11 Metal sürgü | karar yok | Sürgü sesine pek benzemiyor. Sürgü 3 denemeden sonra bırakıldı |
+| S12 Hafif metal sürgü | karar yok | Ne olduğu anlaşılmıyor |
+| Y1x4, Y3x4 | beğenildi | |
+| Y4 Kapı kilitleniyor | karar yok | Pek beğenilmedi, başka kayıtla değişecek |
+| X15a Anahtar şıngırtısı | karar yok | Fena değil |
+| X38a Anahtarı masaya bırakma | beğenildi | |
+| X48a Çelik kapı kapanıyor | beğenildi | |
 
 ## Lisans yüzünden elenenler
 

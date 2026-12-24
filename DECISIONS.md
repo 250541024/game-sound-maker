@@ -32,9 +32,13 @@ decorated with effects, it is replaced with another recording. Echo is added onl
 | Kind | Sounds | Winning method |
 |---|---|---|
 | Button | D1, D2, D4, D5, D7 | Real recording. Making it with code was tried and found "way off" |
+| Steel door, closing | X48a | Real recording |
 | Wooden door, closing | K5a, K6, K11, K13 | Real recording. If echo is needed, keep it light: 1.5 s, amount 0.35 |
 | Opening a closed door | A5 | A real door recorded in one take: handle, lock, opening |
+| Lever handle | N5 (handle and opening), N7 (only the handle) | Real recording. The press and the release are from the same movement |
+| Turning a knob | T10, T11 | Real recording |
 | Turning a key | S4 | Real recording |
+| Putting keys down on a table | X38a | Real recording |
 | Unlocking | Y1 | Real recording |
 | Trying the handle of a locked door | Y3 | Real recording |
 | Opening a door left ajar | A2 | Real recording. Not suitable for a closed door |
@@ -283,6 +287,23 @@ decorated with effects, it is replaced with another recording. Echo is added onl
 | X01 | no decision | The turning is not bad, cannot tell that the key goes in |
 | X15 | no decision | No door sound, only keys |
 | X38 | no decision | Sounds like keys put down on a table |
+
+## Part 3, round 14 ([list](listeler/parca3-tur14.json))
+
+| Sound | Decision | Reason |
+|---|---|---|
+| L14 Short creak | no decision | Too short, L15 is better |
+| L15 Medium creak | no decision | Not bad |
+| N5 Handle, click, light creak | liked | |
+| N7 Press and release | liked | |
+| T10, T11 Knob | liked | |
+| S11 Metal deadbolt | no decision | Does not sound much like a deadbolt. The deadbolt was dropped after 3 tries |
+| S12 Light metal deadbolt | no decision | Could not tell what it is |
+| Y1x4, Y3x4 | liked | |
+| Y4 Door gets locked | no decision | Not liked much, it will be replaced with another recording |
+| X15a Keys jingling | no decision | Not bad |
+| X38a Putting keys down on a table | liked | |
+| X48a Steel door closing | liked | |
 
 ## Rejected because of the license
 

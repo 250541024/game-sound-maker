@@ -49,6 +49,7 @@ def find_problems(samples):
 
 
 if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")  # Türkçe harfler her bilgisayarda doğru çıksın
     for path in sys.argv[1:]:
         samples, rate = read_wav(path)
         level = f"{loudness(samples):.1f} LUFS" if rate == RATE else f"ölçülmedi ({rate} Hz)"

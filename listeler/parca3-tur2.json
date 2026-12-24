@@ -1,45 +1,45 @@
 {
-  "title": "3. parça, 2. tur: kıraathane ve dükkân",
+  "title": {"tr": "3. parça, 2. tur: kıraathane ve dükkân", "en": "Part 3, round 2: teahouse and shop"},
   "groups": [
     {
-      "name": "Tavlada zar",
-      "question": "Zarlar bilye gibi gelmişti. Bunlar gerçek zar gibi mi?",
+      "name": {"tr": "Tavlada zar", "en": "Dice in backgammon"},
+      "question": {"tr": "Zarlar bilye gibi gelmişti. Bunlar gerçek zar gibi mi?", "en": "The dice sounded like marbles. Do these sound like real dice?"},
       "loudness": -29.5,
       "items": [
-        {"id": "T1", "name": "Tahtaya tek zar atma", "file": "yerel/kaynak/freesound/558204.mp3", "start": 0.26, "end": 1.34, "author": "jakubp.jp", "license": "CC0", "link": "https://freesound.org/people/jakubp.jp/sounds/558204/"},
-        {"id": "T2", "name": "Tahta masada yuvarlanan zar", "file": "yerel/kaynak/freesound/485950.mp3", "start": 0.38, "end": 2.5, "author": "aunrea", "license": "CC0", "link": "https://freesound.org/people/aunrea/sounds/485950/"},
-        {"id": "T3", "name": "Karton üstünde zar, daha tok ve kısa", "file": "yerel/kaynak/freesound/347807.mp3", "start": 7.6, "end": 8.2, "author": "andresix", "license": "CC0", "link": "https://freesound.org/people/andresix/sounds/347807/"}
+        {"id": "T1", "name": {"tr": "Tahtaya tek zar atma", "en": "One die thrown on wood"}, "file": "yerel/kaynak/freesound/558204.mp3", "start": 0.26, "end": 1.34, "author": "jakubp.jp", "license": "CC0", "link": "https://freesound.org/people/jakubp.jp/sounds/558204/"},
+        {"id": "T2", "name": {"tr": "Tahta masada yuvarlanan zar", "en": "Dice rolling on a wooden table"}, "file": "yerel/kaynak/freesound/485950.mp3", "start": 0.38, "end": 2.5, "author": "aunrea", "license": "CC0", "link": "https://freesound.org/people/aunrea/sounds/485950/"},
+        {"id": "T3", "name": {"tr": "Karton üstünde zar, daha tok ve kısa", "en": "Dice on cardboard, duller and shorter"}, "file": "yerel/kaynak/freesound/347807.mp3", "start": 7.6, "end": 8.2, "author": "andresix", "license": "CC0", "link": "https://freesound.org/people/andresix/sounds/347807/"}
       ]
     },
     {
-      "name": "Çay karıştırma",
-      "question": "C2'nin sonundaki kaşık bırakma hoşuna gitmişti. Hangisi en iyisi?",
+      "name": {"tr": "Çay karıştırma", "en": "Stirring tea"},
+      "question": {"tr": "C2'nin sonundaki kaşık bırakma hoşuna gitmişti. Hangisi en iyisi?", "en": "You liked the spoon being put down at the end of C2. Which one is the best?"},
       "loudness": -24,
       "items": [
-        {"id": "C2", "name": "Önceki hali", "file": "yerel/kaynak/freesound/181256.mp3", "start": 8.15, "end": 10.95, "author": "tembelkaptan", "license": "CC0", "link": "https://freesound.org/people/tembelkaptan/sounds/181256/"},
-        {"id": "C2a", "name": "C2'nin son kısmı: az karıştırma ve kaşık", "file": "yerel/kaynak/freesound/181256.mp3", "start": 9.2, "end": 10.95, "author": "tembelkaptan", "license": "CC0", "link": "https://freesound.org/people/tembelkaptan/sounds/181256/"},
-        {"id": "C2b", "name": "Aynı son kısım, küçük oda yankısıyla", "file": "yerel/kaynak/freesound/181256.mp3", "start": 9.2, "end": 10.95, "reverb": {"seconds": 0.5, "amount": 0.25}, "author": "tembelkaptan", "license": "CC0", "link": "https://freesound.org/people/tembelkaptan/sounds/181256/"},
-        {"id": "C4", "name": "Başka kayıt: karıştır, kenara iki kez tıklat", "file": "yerel/kaynak/freesound/384393.mp3", "start": 3.5, "end": 6.6, "author": "vgraham1", "license": "CC0", "link": "https://freesound.org/people/vgraham1/sounds/384393/"},
-        {"id": "C5", "name": "Başka kayıt: daha sakin karıştırma", "file": "yerel/kaynak/freesound/322393.mp3", "start": 2.15, "end": 5.8, "author": "Glitchedtones", "license": "CC0", "link": "https://freesound.org/people/Glitchedtones/sounds/322393/"}
+        {"id": "C2", "name": {"tr": "Önceki hali", "en": "Previous version"}, "file": "yerel/kaynak/freesound/181256.mp3", "start": 8.15, "end": 10.95, "author": "tembelkaptan", "license": "CC0", "link": "https://freesound.org/people/tembelkaptan/sounds/181256/"},
+        {"id": "C2a", "name": {"tr": "C2'nin son kısmı: az karıştırma ve kaşık", "en": "The end of C2: a little stirring and the spoon"}, "file": "yerel/kaynak/freesound/181256.mp3", "start": 9.2, "end": 10.95, "author": "tembelkaptan", "license": "CC0", "link": "https://freesound.org/people/tembelkaptan/sounds/181256/"},
+        {"id": "C2b", "name": {"tr": "Aynı son kısım, küçük oda yankısıyla", "en": "Same ending, with a small room echo"}, "file": "yerel/kaynak/freesound/181256.mp3", "start": 9.2, "end": 10.95, "reverb": {"seconds": 0.5, "amount": 0.25}, "author": "tembelkaptan", "license": "CC0", "link": "https://freesound.org/people/tembelkaptan/sounds/181256/"},
+        {"id": "C4", "name": {"tr": "Başka kayıt: karıştır, kenara iki kez tıklat", "en": "Another recording: stir, then tap the rim twice"}, "file": "yerel/kaynak/freesound/384393.mp3", "start": 3.5, "end": 6.6, "author": "vgraham1", "license": "CC0", "link": "https://freesound.org/people/vgraham1/sounds/384393/"},
+        {"id": "C5", "name": {"tr": "Başka kayıt: daha sakin karıştırma", "en": "Another recording: calmer stirring"}, "file": "yerel/kaynak/freesound/322393.mp3", "start": 2.15, "end": 5.8, "author": "Glitchedtones", "license": "CC0", "link": "https://freesound.org/people/Glitchedtones/sounds/322393/"}
       ]
     },
     {
-      "name": "Bardağı tabağa koyma",
-      "question": "B3'te kararsız kalmıştın. Küçük oda yankısı ekledim, düzeldi mi?",
+      "name": {"tr": "Bardağı tabağa koyma", "en": "Putting a glass on a saucer"},
+      "question": {"tr": "B3'te kararsız kalmıştın. Küçük oda yankısı ekledim, düzeldi mi?", "en": "You were unsure about B3. I added a small room echo, is it better now?"},
       "loudness": -24,
       "items": [
-        {"id": "B3", "name": "Önceki hali", "file": "yerel/kaynak/freesound/11580.mp3", "start": 0.2, "end": 0.77, "author": "samplecat", "license": "CC0", "link": "https://freesound.org/people/samplecat/sounds/11580/"},
-        {"id": "B3a", "name": "Küçük oda yankısıyla", "file": "yerel/kaynak/freesound/11580.mp3", "start": 0.2, "end": 0.77, "reverb": {"seconds": 0.5, "amount": 0.25}, "author": "samplecat", "license": "CC0", "link": "https://freesound.org/people/samplecat/sounds/11580/"}
+        {"id": "B3", "name": {"tr": "Önceki hali", "en": "Previous version"}, "file": "yerel/kaynak/freesound/11580.mp3", "start": 0.2, "end": 0.77, "author": "samplecat", "license": "CC0", "link": "https://freesound.org/people/samplecat/sounds/11580/"},
+        {"id": "B3a", "name": {"tr": "Küçük oda yankısıyla", "en": "With a small room echo"}, "file": "yerel/kaynak/freesound/11580.mp3", "start": 0.2, "end": 0.77, "reverb": {"seconds": 0.5, "amount": 0.25}, "author": "samplecat", "license": "CC0", "link": "https://freesound.org/people/samplecat/sounds/11580/"}
       ]
     },
     {
-      "name": "Dükkân kapısı ve zil",
-      "question": "L3'ün kapısı zayıftı, L2 uzundu. Yeni halleri nasıl?",
+      "name": {"tr": "Dükkân kapısı ve zil", "en": "Shop door and bell"},
+      "question": {"tr": "L3'ün kapısı zayıftı, L2 uzundu. Yeni halleri nasıl?", "en": "The door in L3 was weak and L2 was too long. How are the new versions?"},
       "loudness": -22,
       "items": [
-        {"id": "L2a", "name": "L2'nin kısası, yavaşça sönüyor", "file": "yerel/kaynak/freesound/57743.mp3", "start": 0, "end": 2.0, "fade_out": 1.2, "author": "3bagbrew", "license": "CC0", "link": "https://freesound.org/people/3bagbrew/sounds/57743/"},
-        {"id": "L4", "name": "Onayladığın kapı (A3) + onayladığın zil (L1)", "parts": [{"file": "yerel/kaynak/oga_kenney_50/OGG/doorOpen_1.ogg", "loudness": -22, "at": 0}, {"file": "yerel/kaynak/freesound/494565.mp3", "start": 0.25, "end": 1.35, "loudness": -22, "at": 0.45}], "author": "Kenney ve 775noise", "license": "CC0", "link": "parca2-tur1 A3, parca3-tur1 L1"},
-        {"id": "L5", "name": "Gıcırtılı kapı (A2) + zil (L1)", "parts": [{"file": "yerel/kaynak/freesound/393800__howardv__short-creaks-creek-creaky-door-open-close.wav", "start": 4.76, "end": 6.0, "loudness": -25, "at": 0}, {"file": "yerel/kaynak/freesound/494565.mp3", "start": 0.25, "end": 1.35, "loudness": -22, "at": 0.7}], "author": "HowardV ve 775noise", "license": "CC0", "link": "parca2-tur1 A2, parca3-tur1 L1"}
+        {"id": "L2a", "name": {"tr": "L2'nin kısası, yavaşça sönüyor", "en": "Shorter L2, fading out slowly"}, "file": "yerel/kaynak/freesound/57743.mp3", "start": 0, "end": 2.0, "fade_out": 1.2, "author": "3bagbrew", "license": "CC0", "link": "https://freesound.org/people/3bagbrew/sounds/57743/"},
+        {"id": "L4", "name": {"tr": "Onayladığın kapı (A3) + onayladığın zil (L1)", "en": "The door you approved (A3) + the bell you approved (L1)"}, "parts": [{"file": "yerel/kaynak/oga_kenney_50/OGG/doorOpen_1.ogg", "loudness": -22, "at": 0}, {"file": "yerel/kaynak/freesound/494565.mp3", "start": 0.25, "end": 1.35, "loudness": -22, "at": 0.45}], "author": "Kenney, 775noise", "license": "CC0", "link": "parca2-tur1 A3, parca3-tur1 L1"},
+        {"id": "L5", "name": {"tr": "Gıcırtılı kapı (A2) + zil (L1)", "en": "Creaking door (A2) + bell (L1)"}, "parts": [{"file": "yerel/kaynak/freesound/393800__howardv__short-creaks-creek-creaky-door-open-close.wav", "start": 4.76, "end": 6.0, "loudness": -25, "at": 0}, {"file": "yerel/kaynak/freesound/494565.mp3", "start": 0.25, "end": 1.35, "loudness": -22, "at": 0.7}], "author": "HowardV, 775noise", "license": "CC0", "link": "parca2-tur1 A2, parca3-tur1 L1"}
       ]
     }
   ]

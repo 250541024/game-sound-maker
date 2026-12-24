@@ -1,7 +1,9 @@
 import base64
+import json
 import re
 import unittest
 import wave
+from pathlib import Path
 
 import numpy as np
 
@@ -91,19 +93,27 @@ class ClipTests(TempFolder):
             f.setnchannels(2)
             f.setsampwidth(2)
             f.setframerate(RATE)
-            f.writeframes(np.column_stack([left, -left]).tobytes())  # sağ, solun tersi
-        self.assertEqual(np.max(np.abs(load_any(self.path))), 0)  # ortalama: birbirini siler
+            f.writeframes(np.column_stack([left, -left]).tobytes())  # sağ, solun tersi / right is the opposite of left
+        self.assertEqual(np.max(np.abs(load_any(self.path))), 0)  # ortalama: birbirini siler / they cancel out
         np.testing.assert_array_equal(load_any(self.path, channel=0), 0.25)
         np.testing.assert_array_equal(load_any(self.path, channel=1), -0.25)
 
 
+def same(text):
+    return {"tr": text, "en": text}
+
+
 class PageTests(TempFolder):
+    def build(self, name):
+        item = {"id": "D1", "name": name, "file": str(self.path), "author": "Ben", "license": "CC0"}
+        return build_page({"title": same("Deneme"), "groups": [
+            {"name": same("Düğme"), "question": same("?"), "loudness": -20, "items": [item]}]},
+            self.path.parent / "sayfa")
+
     def test_page_holds_the_same_audio_and_safe_text(self):
         write_wav(self.path, beep())
-        item = {"id": "D1", "name": "<b>Tık</b>", "file": str(self.path), "author": "Ben", "license": "CC0"}
         folder = self.path.parent / "sayfa"
-        html = build_page({"title": "Deneme", "groups": [
-            {"name": "Düğme", "question": "?", "loudness": -20, "items": [item]}]}, folder)
+        html = self.build(same("<b>Tık</b>"))
 
         audio = base64.b64decode(re.search(r"base64,([^\"]+)", html).group(1))
         self.assertEqual(audio, (folder / "D1.wav").read_bytes())
@@ -113,10 +123,24 @@ class PageTests(TempFolder):
 
     def test_page_warns_about_clipped_recording(self):
         write_wav(self.path, np.clip(beep(level=2), -1, 1))
-        item = {"id": "D1", "name": "Tık", "file": str(self.path), "author": "Ben", "license": "CC0"}
-        html = build_page({"title": "Deneme", "groups": [
-            {"name": "Düğme", "question": "?", "loudness": -20, "items": [item]}]}, self.path.parent / "sayfa")
+        html = self.build(same("Tık"))
         self.assertIn("asıl kayıtta patlama var", html)
+        self.assertIn("the original recording is clipped", html)
+
+    def test_page_has_both_languages(self):
+        write_wav(self.path, beep())
+        html = self.build({"tr": "Tık", "en": "Click"})
+        self.assertIn('<span lang="tr">Tık</span><span lang="en">Click</span>', html)
+
+    def test_every_list_has_both_languages(self):
+        for path in (Path(__file__).parent.parent / "listeler").glob("*.json"):
+            sound_list = json.loads(path.read_text(encoding="utf-8"))
+            texts = [sound_list["title"]]
+            for group in sound_list["groups"]:
+                texts += [group["name"], group["question"]] + [item["name"] for item in group["items"]]
+            for text in texts:
+                with self.subTest(path.name, text=text):
+                    self.assertTrue(text["tr"] and text["en"])
 
 
 class BrightnessTests(unittest.TestCase):

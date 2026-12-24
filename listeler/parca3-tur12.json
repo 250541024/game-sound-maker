@@ -1,51 +1,51 @@
 {
-  "title": "3. parça, 12. tur: kapıların son dinlemesi",
+  "title": {"tr": "3. parça, 12. tur: kapıların son dinlemesi", "en": "Part 3, round 12: last listening for the doors"},
   "groups": [
     {
-      "name": "Dükkân kapısı: gıcırtının başı",
-      "question": "Onayladığın L11a. Sadece gıcırtının başlangıcı değişti. Hangisi en iyi başlıyor?",
+      "name": {"tr": "Dükkân kapısı: gıcırtının başı", "en": "Shop door: the start of the creak"},
+      "question": {"tr": "Onayladığın L11a. Sadece gıcırtının başlangıcı değişti. Hangisi en iyi başlıyor?", "en": "L11a, which you approved. Only the start of the creak changed. Which one starts the best?"},
       "loudness": -28,
       "items": [
-        {"id": "L11a", "name": "Önceki hali", "parts": [{"at": 0, "file": "yerel/kaynak/freesound/557198.mp3", "start": 0.42, "end": 2.0, "fade_out": 0.3, "loudness": -26}, {"at": 0.5, "file": "yerel/kaynak/freesound/494565.mp3", "start": 0.25, "end": 1.35, "loudness": -22}], "author": "ValentinPetiteau ve 775noise", "license": "CC0", "link": "https://freesound.org/people/ValentinPetiteau/sounds/557198/ , https://freesound.org/people/775noise/sounds/494565/"},
-        {"id": "L12", "name": "Başı yumuşak giriyor", "parts": [{"at": 0, "file": "yerel/kaynak/freesound/557198.mp3", "start": 0.42, "end": 2.0, "fade_out": 0.3, "loudness": -26, "fade_in": 0.3}, {"at": 0.5, "file": "yerel/kaynak/freesound/494565.mp3", "start": 0.25, "end": 1.35, "loudness": -22}], "author": "ValentinPetiteau ve 775noise", "license": "CC0", "link": "https://freesound.org/people/ValentinPetiteau/sounds/557198/ , https://freesound.org/people/775noise/sounds/494565/"},
-        {"id": "L13", "name": "Aynı kapı, daha dolgun başka bir gıcırtı", "parts": [{"at": 0, "file": "yerel/kaynak/freesound/557198.mp3", "start": 30.6, "end": 32.2, "fade_out": 0.3, "loudness": -26, "fade_in": 0.1}, {"at": 0.5, "file": "yerel/kaynak/freesound/494565.mp3", "start": 0.25, "end": 1.35, "loudness": -22}], "author": "ValentinPetiteau ve 775noise", "license": "CC0", "link": "https://freesound.org/people/ValentinPetiteau/sounds/557198/ , https://freesound.org/people/775noise/sounds/494565/"}
+        {"id": "L11a", "name": {"tr": "Önceki hali", "en": "Previous version"}, "parts": [{"at": 0, "file": "yerel/kaynak/freesound/557198.mp3", "start": 0.42, "end": 2.0, "fade_out": 0.3, "loudness": -26}, {"at": 0.5, "file": "yerel/kaynak/freesound/494565.mp3", "start": 0.25, "end": 1.35, "loudness": -22}], "author": "ValentinPetiteau, 775noise", "license": "CC0", "link": "https://freesound.org/people/ValentinPetiteau/sounds/557198/ , https://freesound.org/people/775noise/sounds/494565/"},
+        {"id": "L12", "name": {"tr": "Başı yumuşak giriyor", "en": "Soft start"}, "parts": [{"at": 0, "file": "yerel/kaynak/freesound/557198.mp3", "start": 0.42, "end": 2.0, "fade_out": 0.3, "loudness": -26, "fade_in": 0.3}, {"at": 0.5, "file": "yerel/kaynak/freesound/494565.mp3", "start": 0.25, "end": 1.35, "loudness": -22}], "author": "ValentinPetiteau, 775noise", "license": "CC0", "link": "https://freesound.org/people/ValentinPetiteau/sounds/557198/ , https://freesound.org/people/775noise/sounds/494565/"},
+        {"id": "L13", "name": {"tr": "Aynı kapı, daha dolgun başka bir gıcırtı", "en": "Same door, another fuller creak"}, "parts": [{"at": 0, "file": "yerel/kaynak/freesound/557198.mp3", "start": 30.6, "end": 32.2, "fade_out": 0.3, "loudness": -26, "fade_in": 0.1}, {"at": 0.5, "file": "yerel/kaynak/freesound/494565.mp3", "start": 0.25, "end": 1.35, "loudness": -22}], "author": "ValentinPetiteau, 775noise", "license": "CC0", "link": "https://freesound.org/people/ValentinPetiteau/sounds/557198/ , https://freesound.org/people/775noise/sounds/494565/"}
       ]
     },
     {
-      "name": "Aralık oda kapısı",
-      "question": "Aynı gıcırtılar, zilsiz.",
+      "name": {"tr": "Aralık oda kapısı", "en": "Bedroom door left ajar"},
+      "question": {"tr": "Aynı gıcırtılar, zilsiz.", "en": "The same creaks, without the bell."},
       "loudness": -28,
       "items": [
-        {"id": "N6b", "name": "Başı yumuşak giriyor", "file": "yerel/kaynak/freesound/557198.mp3", "start": 0.42, "end": 2.0, "fade_in": 0.3, "fade_out": 0.3, "author": "ValentinPetiteau", "license": "CC0", "link": "https://freesound.org/people/ValentinPetiteau/sounds/557198/"},
-        {"id": "N6c", "name": "Daha dolgun başka bir gıcırtı", "file": "yerel/kaynak/freesound/557198.mp3", "start": 30.6, "end": 32.2, "fade_in": 0.1, "fade_out": 0.3, "author": "ValentinPetiteau", "license": "CC0", "link": "https://freesound.org/people/ValentinPetiteau/sounds/557198/"}
+        {"id": "N6b", "name": {"tr": "Başı yumuşak giriyor", "en": "Soft start"}, "file": "yerel/kaynak/freesound/557198.mp3", "start": 0.42, "end": 2.0, "fade_in": 0.3, "fade_out": 0.3, "author": "ValentinPetiteau", "license": "CC0", "link": "https://freesound.org/people/ValentinPetiteau/sounds/557198/"},
+        {"id": "N6c", "name": {"tr": "Daha dolgun başka bir gıcırtı", "en": "Another fuller creak"}, "file": "yerel/kaynak/freesound/557198.mp3", "start": 30.6, "end": 32.2, "fade_in": 0.1, "fade_out": 0.3, "author": "ValentinPetiteau", "license": "CC0", "link": "https://freesound.org/people/ValentinPetiteau/sounds/557198/"}
       ]
     },
     {
-      "name": "Aşağı bastırılan kol",
-      "question": "N5 kapısı. Basış ve bırakış bu sefer aynı hareketten, hiçbir ek yok. Uyumlu mu?",
+      "name": {"tr": "Aşağı bastırılan kol", "en": "Handle pressed down"},
+      "question": {"tr": "N5 kapısı. Basış ve bırakış bu sefer aynı hareketten, hiçbir ek yok. Uyumlu mu?", "en": "The N5 door. This time the press and the release are from the same movement, nothing is joined. Do they match?"},
       "loudness": -27,
       "items": [
-        {"id": "N7", "name": "Bas ve bırak, birinci", "file": "yerel/kaynak/freesound/717884.mp3", "start": 37.25, "end": 38.3, "fade_out": 0.1, "author": "TRP", "license": "CC0", "link": "https://freesound.org/people/TRP/sounds/717884/"},
-        {"id": "N8", "name": "Bas ve bırak, ikinci", "file": "yerel/kaynak/freesound/717884.mp3", "start": 73.1, "end": 74.0, "fade_out": 0.1, "author": "TRP", "license": "CC0", "link": "https://freesound.org/people/TRP/sounds/717884/"}
+        {"id": "N7", "name": {"tr": "Bas ve bırak, birinci", "en": "Press and release, first"}, "file": "yerel/kaynak/freesound/717884.mp3", "start": 37.25, "end": 38.3, "fade_out": 0.1, "author": "TRP", "license": "CC0", "link": "https://freesound.org/people/TRP/sounds/717884/"},
+        {"id": "N8", "name": {"tr": "Bas ve bırak, ikinci", "en": "Press and release, second"}, "file": "yerel/kaynak/freesound/717884.mp3", "start": 73.1, "end": 74.0, "fade_out": 0.1, "author": "TRP", "license": "CC0", "link": "https://freesound.org/people/TRP/sounds/717884/"}
       ]
     },
     {
-      "name": "Topuz çevirme",
-      "question": "Üçünün de kaynağında topuz yazıyor. Hangisi en gerçekçi?",
+      "name": {"tr": "Topuz çevirme", "en": "Turning a knob"},
+      "question": {"tr": "Üçünün de kaynağında topuz yazıyor. Hangisi en gerçekçi?", "en": "The sources of all three say knob. Which one is the most realistic?"},
       "loudness": -27,
       "items": [
-        {"id": "T7", "name": "Topuz çevriliyor", "file": "yerel/kaynak/freesound/322638.mp3", "start": 0.08, "end": 0.95, "fade_out": 0.1, "author": "kamilesantos", "license": "CC0", "link": "https://freesound.org/people/kamilesantos/sounds/322638/"},
-        {"id": "T8", "name": "Topuz çevriliyor, çok kısa", "file": "yerel/kaynak/freesound/489473.mp3", "start": 0.35, "end": 0.75, "fade_out": 0.05, "author": "SoundDragon18", "license": "CC0", "link": "https://freesound.org/people/SoundDragon18/sounds/489473/"},
-        {"id": "T9", "name": "Eski topuz, ağır tahta kapı, yaylı", "file": "yerel/kaynak/freesound/468937.mp3", "start": 0.05, "end": 1.35, "fade_out": 0.1, "author": "timothyd4y", "license": "CC0", "link": "https://freesound.org/people/timothyd4y/sounds/468937/"}
+        {"id": "T7", "name": {"tr": "Topuz çevriliyor", "en": "Knob turns"}, "file": "yerel/kaynak/freesound/322638.mp3", "start": 0.08, "end": 0.95, "fade_out": 0.1, "author": "kamilesantos", "license": "CC0", "link": "https://freesound.org/people/kamilesantos/sounds/322638/"},
+        {"id": "T8", "name": {"tr": "Topuz çevriliyor, çok kısa", "en": "Knob turns, very short"}, "file": "yerel/kaynak/freesound/489473.mp3", "start": 0.35, "end": 0.75, "fade_out": 0.05, "author": "SoundDragon18", "license": "CC0", "link": "https://freesound.org/people/SoundDragon18/sounds/489473/"},
+        {"id": "T9", "name": {"tr": "Eski topuz, ağır tahta kapı, yaylı", "en": "Old knob, heavy wooden door, with a spring"}, "file": "yerel/kaynak/freesound/468937.mp3", "start": 0.05, "end": 1.35, "fade_out": 0.1, "author": "timothyd4y", "license": "CC0", "link": "https://freesound.org/people/timothyd4y/sounds/468937/"}
       ]
     },
     {
-      "name": "Anahtar çevirme",
-      "question": "S8'in yerine iki yeni kayıt.",
+      "name": {"tr": "Anahtar çevirme", "en": "Turning a key"},
+      "question": {"tr": "S8'in yerine iki yeni kayıt.", "en": "Two new recordings instead of S8."},
       "loudness": -27,
       "items": [
-        {"id": "S9", "name": "Anahtarla kilit açma", "file": "yerel/kaynak/freesound/491111.mp3", "start": 0.2, "end": 2.45, "fade_out": 0.05, "author": "Brickhario", "license": "CC0", "link": "https://freesound.org/people/Brickhario/sounds/491111/"},
-        {"id": "S10", "name": "Sürgülü kilit açılıyor", "file": "yerel/kaynak/freesound/333250.mp3", "start": 4.85, "end": 6.1, "fade_out": 0.05, "author": "Barnface", "license": "CC0", "link": "https://freesound.org/people/Barnface/sounds/333250/"}
+        {"id": "S9", "name": {"tr": "Anahtarla kilit açma", "en": "Unlocking with a key"}, "file": "yerel/kaynak/freesound/491111.mp3", "start": 0.2, "end": 2.45, "fade_out": 0.05, "author": "Brickhario", "license": "CC0", "link": "https://freesound.org/people/Brickhario/sounds/491111/"},
+        {"id": "S10", "name": {"tr": "Sürgülü kilit açılıyor", "en": "Deadbolt opens"}, "file": "yerel/kaynak/freesound/333250.mp3", "start": 4.85, "end": 6.1, "fade_out": 0.05, "author": "Barnface", "license": "CC0", "link": "https://freesound.org/people/Barnface/sounds/333250/"}
       ]
     }
   ]

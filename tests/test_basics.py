@@ -16,14 +16,14 @@ from wav import RATE, read_wav, write_wav
 
 
 def beep(freq=440, seconds=0.5, level=0.5):
-    """Yumuşak başlayıp yumuşak biten temiz bir bip."""
+    """Yumuşak başlayıp yumuşak biten temiz bir bip. / A clean beep that starts and ends softly."""
     t = np.arange(int(seconds * RATE)) / RATE
     fade = np.minimum(1, np.minimum(t, t[::-1]) / 0.01)
     return level * fade * np.sin(2 * np.pi * freq * t)
 
 
 def thud(seconds=0.15):
-    """Vuruşa benzeyen, hızla sönen gürültü."""
+    """Vuruşa benzeyen, hızla sönen gürültü. / Fast fading noise, like a hit."""
     t = np.arange(int(seconds * RATE)) / RATE
     noise = np.random.default_rng(1).uniform(-0.5, 0.5, len(t))
     return noise * np.exp(-t / 0.02) * np.minimum(1, t / 0.001)
@@ -38,7 +38,7 @@ class TempFolder(unittest.TestCase):
 
 class WavTests(TempFolder):
     def test_write_then_read_gives_same_numbers(self):
-        numbers = np.arange(-32768, 32768)  # 16 bitin alabileceği bütün değerler
+        numbers = np.arange(-32768, 32768)  # 16 bitin bütün değerleri / every 16-bit value
         write_wav(self.path, numbers / 32768)
         samples, rate = read_wav(self.path)
         self.assertEqual(rate, RATE)
@@ -92,7 +92,7 @@ class LoudnessTests(TempFolder):
 class CheckTests(TempFolder):
     def problems_in_file(self, samples):
         write_wav(self.path, samples)
-        return " ".join(find_problems(read_wav(self.path)[0]))
+        return " ".join(problem["tr"] for problem in find_problems(read_wav(self.path)[0]))
 
     def test_clean_sounds_pass(self):
         sounds = [beep(freq, level=level) for freq in (30, 60, 440, 5000) for level in (0.01, 0.3, 1)]

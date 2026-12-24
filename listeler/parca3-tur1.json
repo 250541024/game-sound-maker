@@ -1,65 +1,65 @@
 {
-  "title": "3. parça, 1. tur: kıraathane ve dükkân",
+  "title": {"tr": "3. parça, 1. tur: kıraathane ve dükkân", "en": "Part 3, round 1: teahouse and shop"},
   "groups": [
     {
-      "name": "Çay karıştırma",
-      "question": "İnce belli bardakta çay karıştırılıyor gibi mi?",
+      "name": {"tr": "Çay karıştırma", "en": "Stirring tea"},
+      "question": {"tr": "İnce belli bardakta çay karıştırılıyor gibi mi?", "en": "Does it sound like tea being stirred in a small tulip-shaped glass?"},
       "loudness": -24,
       "items": [
-        {"id": "C1", "name": "Çay bardağı ve metal kaşık", "file": "yerel/kaynak/freesound/181256.mp3", "start": 0.15, "end": 3.34, "author": "tembelkaptan", "license": "CC0", "link": "https://freesound.org/people/tembelkaptan/sounds/181256/"},
-        {"id": "C2", "name": "Aynı bardak, sonunda kaşık bırakılıyor", "file": "yerel/kaynak/freesound/181256.mp3", "start": 8.15, "end": 10.95, "author": "tembelkaptan", "license": "CC0", "link": "https://freesound.org/people/tembelkaptan/sounds/181256/"},
-        {"id": "C3", "name": "Cam bardak, daha yavaş ve hafif", "file": "yerel/kaynak/freesound/665189.mp3", "start": 4.97, "end": 7.55, "author": "Solar01", "license": "CC0", "link": "https://freesound.org/people/Solar01/sounds/665189/"}
+        {"id": "C1", "name": {"tr": "Çay bardağı ve metal kaşık", "en": "Tea glass and metal spoon"}, "file": "yerel/kaynak/freesound/181256.mp3", "start": 0.15, "end": 3.34, "author": "tembelkaptan", "license": "CC0", "link": "https://freesound.org/people/tembelkaptan/sounds/181256/"},
+        {"id": "C2", "name": {"tr": "Aynı bardak, sonunda kaşık bırakılıyor", "en": "Same glass, the spoon is put down at the end"}, "file": "yerel/kaynak/freesound/181256.mp3", "start": 8.15, "end": 10.95, "author": "tembelkaptan", "license": "CC0", "link": "https://freesound.org/people/tembelkaptan/sounds/181256/"},
+        {"id": "C3", "name": {"tr": "Cam bardak, daha yavaş ve hafif", "en": "Glass, slower and softer"}, "file": "yerel/kaynak/freesound/665189.mp3", "start": 4.97, "end": 7.55, "author": "Solar01", "license": "CC0", "link": "https://freesound.org/people/Solar01/sounds/665189/"}
       ]
     },
     {
-      "name": "Bardağı tabağa koyma",
-      "question": "Garson çayı masaya bırakıyor. Gerçekçi mi?",
+      "name": {"tr": "Bardağı tabağa koyma", "en": "Putting a glass on a saucer"},
+      "question": {"tr": "Garson çayı masaya bırakıyor. Gerçekçi mi?", "en": "The waiter puts the tea on the table. Is it realistic?"},
       "loudness": -24,
       "items": [
-        {"id": "B1", "name": "Fincan ve tabak tıkırtısı", "file": "yerel/kaynak/freesound/206171.mp3", "start": 0.02, "end": 1.0, "author": "ahill86", "license": "CC0", "link": "https://freesound.org/people/ahill86/sounds/206171/"},
-        {"id": "B2", "name": "Küçük fincan tabağa konuyor", "file": "yerel/kaynak/freesound/568758.mp3", "start": 0.1, "end": 0.7, "author": "bowlingballout", "license": "CC0", "link": "https://freesound.org/people/bowlingballout/sounds/568758/"},
-        {"id": "B3", "name": "Kısa ve tiz tıkırtı", "file": "yerel/kaynak/freesound/11580.mp3", "start": 0.2, "end": 0.77, "author": "samplecat", "license": "CC0", "link": "https://freesound.org/people/samplecat/sounds/11580/"}
+        {"id": "B1", "name": {"tr": "Fincan ve tabak tıkırtısı", "en": "Cup and saucer clinking"}, "file": "yerel/kaynak/freesound/206171.mp3", "start": 0.02, "end": 1.0, "author": "ahill86", "license": "CC0", "link": "https://freesound.org/people/ahill86/sounds/206171/"},
+        {"id": "B2", "name": {"tr": "Küçük fincan tabağa konuyor", "en": "Small cup put on a saucer"}, "file": "yerel/kaynak/freesound/568758.mp3", "start": 0.1, "end": 0.7, "author": "bowlingballout", "license": "CC0", "link": "https://freesound.org/people/bowlingballout/sounds/568758/"},
+        {"id": "B3", "name": {"tr": "Kısa ve tiz tıkırtı", "en": "Short, high clink"}, "file": "yerel/kaynak/freesound/11580.mp3", "start": 0.2, "end": 0.77, "author": "samplecat", "license": "CC0", "link": "https://freesound.org/people/samplecat/sounds/11580/"}
       ]
     },
     {
-      "name": "Tavlada zar atma",
-      "question": "Bunu duyunca aklına tavla geliyor mu?",
+      "name": {"tr": "Tavlada zar atma", "en": "Rolling dice in backgammon"},
+      "question": {"tr": "Bunu duyunca aklına tavla geliyor mu?", "en": "Does this make you think of backgammon?"},
       "loudness": -26,
       "items": [
-        {"id": "Z1", "name": "Gerçek tavla: salla ve at", "file": "yerel/kaynak/freesound/167566.mp3", "start": 1.3, "end": 3.85, "author": "ChineseWhite", "license": "CC0", "link": "https://freesound.org/people/ChineseWhite/sounds/167566/"},
-        {"id": "Z2", "name": "Gerçek tavla: ikinci atış", "file": "yerel/kaynak/freesound/167566.mp3", "start": 21.5, "end": 24.0, "author": "ChineseWhite", "license": "CC0", "link": "https://freesound.org/people/ChineseWhite/sounds/167566/"},
-        {"id": "Z3", "name": "Tahta zar, tahta masada", "file": "yerel/kaynak/oga_wooden-dice-on-wodden-table-roll/Holzw%C3%BCrfel_auf_Holztisch_3.flac", "author": "Wuzzy", "license": "CC0", "link": "https://opengameart.org/content/wooden-dice-on-wodden-table-roll"},
-        {"id": "Z4", "name": "İki zar yuvarlanıyor", "file": "yerel/kaynak/oga_2-dice-roll-29-throws/dice-2.wav", "author": "rpg", "license": "CC0", "link": "https://opengameart.org/content/2-dice-roll-29-throws"}
+        {"id": "Z1", "name": {"tr": "Gerçek tavla: salla ve at", "en": "Real backgammon: shake and roll"}, "file": "yerel/kaynak/freesound/167566.mp3", "start": 1.3, "end": 3.85, "author": "ChineseWhite", "license": "CC0", "link": "https://freesound.org/people/ChineseWhite/sounds/167566/"},
+        {"id": "Z2", "name": {"tr": "Gerçek tavla: ikinci atış", "en": "Real backgammon: second roll"}, "file": "yerel/kaynak/freesound/167566.mp3", "start": 21.5, "end": 24.0, "author": "ChineseWhite", "license": "CC0", "link": "https://freesound.org/people/ChineseWhite/sounds/167566/"},
+        {"id": "Z3", "name": {"tr": "Tahta zar, tahta masada", "en": "Wooden dice on a wooden table"}, "file": "yerel/kaynak/oga_wooden-dice-on-wodden-table-roll/Holzw%C3%BCrfel_auf_Holztisch_3.flac", "author": "Wuzzy", "license": "CC0", "link": "https://opengameart.org/content/wooden-dice-on-wodden-table-roll"},
+        {"id": "Z4", "name": {"tr": "İki zar yuvarlanıyor", "en": "Two dice rolling"}, "file": "yerel/kaynak/oga_2-dice-roll-29-throws/dice-2.wav", "author": "rpg", "license": "CC0", "link": "https://opengameart.org/content/2-dice-roll-29-throws"}
       ]
     },
     {
-      "name": "Bozuk para",
-      "question": "Müşteri parayı tezgâha bırakıyor. Gerçekçi mi?",
+      "name": {"tr": "Bozuk para", "en": "Coins"},
+      "question": {"tr": "Müşteri parayı tezgâha bırakıyor. Gerçekçi mi?", "en": "A customer leaves money on the counter. Is it realistic?"},
       "loudness": -22,
       "items": [
-        {"id": "P1", "name": "Elindeki bozukları masaya bırakma", "file": "yerel/kaynak/freesound/243517.mp3", "start": 1.1, "end": 3.42, "author": "rightpurdy", "license": "CC0", "link": "https://freesound.org/people/rightpurdy/sounds/243517/"},
-        {"id": "P2", "name": "Birkaç para masaya düşüyor", "file": "yerel/kaynak/freesound/842173.mp3", "start": 0.3, "end": 0.97, "author": "AardsReal", "license": "CC0", "link": "https://freesound.org/people/AardsReal/sounds/842173/"},
-        {"id": "P3", "name": "Ödeme: paralar düşüyor", "file": "yerel/kaynak/freesound/561359.mp3", "start": 0.35, "end": 1.1, "author": "moogleoftheages", "license": "CC0", "link": "https://freesound.org/people/moogleoftheages/sounds/561359/"}
+        {"id": "P1", "name": {"tr": "Elindeki bozukları masaya bırakma", "en": "Putting a handful of coins on a table"}, "file": "yerel/kaynak/freesound/243517.mp3", "start": 1.1, "end": 3.42, "author": "rightpurdy", "license": "CC0", "link": "https://freesound.org/people/rightpurdy/sounds/243517/"},
+        {"id": "P2", "name": {"tr": "Birkaç para masaya düşüyor", "en": "A few coins falling on a table"}, "file": "yerel/kaynak/freesound/842173.mp3", "start": 0.3, "end": 0.97, "author": "AardsReal", "license": "CC0", "link": "https://freesound.org/people/AardsReal/sounds/842173/"},
+        {"id": "P3", "name": {"tr": "Ödeme: paralar düşüyor", "en": "Payment: coins falling"}, "file": "yerel/kaynak/freesound/561359.mp3", "start": 0.35, "end": 1.1, "author": "moogleoftheages", "license": "CC0", "link": "https://freesound.org/people/moogleoftheages/sounds/561359/"}
       ]
     },
     {
-      "name": "Kasa",
-      "question": "Dükkânda para çekmecesi açılıyor. Hangisi kasa gibi?",
+      "name": {"tr": "Kasa", "en": "Cash register"},
+      "question": {"tr": "Dükkânda para çekmecesi açılıyor. Hangisi kasa gibi?", "en": "The cash drawer opens in a shop. Which one sounds like a cash register?"},
       "loudness": -22,
       "items": [
-        {"id": "R1", "name": "Eski kasa açılıyor, zilli", "file": "yerel/kaynak/freesound/584168.mp3", "start": 1.45, "end": 4.95, "author": "clubmydia+", "license": "CC0", "link": "https://freesound.org/people/clubmydia+/sounds/584168/"},
-        {"id": "R2", "name": "Kasa çekmecesi ve fiş yazdırma", "file": "yerel/kaynak/freesound/202531.mp3", "start": 0, "end": 2.3, "author": "kalisemorrison", "license": "CC0", "link": "https://freesound.org/people/kalisemorrison/sounds/202531/"},
-        {"id": "R3", "name": "Kasa taklidi, başka eşyalarla yapılmış", "file": "yerel/kaynak/freesound/184438.mp3", "start": 0.05, "end": 1.6, "author": "CapsLok", "license": "CC0", "link": "https://freesound.org/people/CapsLok/sounds/184438/"}
+        {"id": "R1", "name": {"tr": "Eski kasa açılıyor, zilli", "en": "Old cash register opening, with bell"}, "file": "yerel/kaynak/freesound/584168.mp3", "start": 1.45, "end": 4.95, "author": "clubmydia+", "license": "CC0", "link": "https://freesound.org/people/clubmydia+/sounds/584168/"},
+        {"id": "R2", "name": {"tr": "Kasa çekmecesi ve fiş yazdırma", "en": "Cash drawer and receipt printing"}, "file": "yerel/kaynak/freesound/202531.mp3", "start": 0, "end": 2.3, "author": "kalisemorrison", "license": "CC0", "link": "https://freesound.org/people/kalisemorrison/sounds/202531/"},
+        {"id": "R3", "name": {"tr": "Kasa taklidi, başka eşyalarla yapılmış", "en": "Imitation cash register, made with other objects"}, "file": "yerel/kaynak/freesound/184438.mp3", "start": 0.05, "end": 1.6, "author": "CapsLok", "license": "CC0", "link": "https://freesound.org/people/CapsLok/sounds/184438/"}
       ]
     },
     {
-      "name": "Dükkân kapısının zili",
-      "question": "Müşteri içeri giriyor. Hangisi kulağını yormaz?",
+      "name": {"tr": "Dükkân kapısının zili", "en": "Shop door bell"},
+      "question": {"tr": "Müşteri içeri giriyor. Hangisi kulağını yormaz?", "en": "A customer comes in. Which one does not tire your ears?"},
       "loudness": -20,
       "items": [
-        {"id": "L1", "name": "Kısa zil", "file": "yerel/kaynak/freesound/494565.mp3", "start": 0.25, "end": 1.35, "author": "775noise", "license": "CC0", "link": "https://freesound.org/people/775noise/sounds/494565/"},
-        {"id": "L2", "name": "Uzun, parlak zil", "file": "yerel/kaynak/freesound/57743.mp3", "start": 0, "end": 4.0, "author": "3bagbrew", "license": "CC0", "link": "https://freesound.org/people/3bagbrew/sounds/57743/"},
-        {"id": "L3", "name": "Kapı açılıyor ve zil çalıyor", "file": "yerel/kaynak/freesound/726253.mp3", "start": 0.5, "end": 3.55, "author": "bigspamtonfan69", "license": "CC0", "link": "https://freesound.org/people/bigspamtonfan69/sounds/726253/"}
+        {"id": "L1", "name": {"tr": "Kısa zil", "en": "Short bell"}, "file": "yerel/kaynak/freesound/494565.mp3", "start": 0.25, "end": 1.35, "author": "775noise", "license": "CC0", "link": "https://freesound.org/people/775noise/sounds/494565/"},
+        {"id": "L2", "name": {"tr": "Uzun, parlak zil", "en": "Long, bright bell"}, "file": "yerel/kaynak/freesound/57743.mp3", "start": 0, "end": 4.0, "author": "3bagbrew", "license": "CC0", "link": "https://freesound.org/people/3bagbrew/sounds/57743/"},
+        {"id": "L3", "name": {"tr": "Kapı açılıyor ve zil çalıyor", "en": "Door opens and bell rings"}, "file": "yerel/kaynak/freesound/726253.mp3", "start": 0.5, "end": 3.55, "author": "bigspamtonfan69", "license": "CC0", "link": "https://freesound.org/people/bigspamtonfan69/sounds/726253/"}
       ]
     }
   ]

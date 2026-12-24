@@ -1,5 +1,7 @@
 # Ses kararları
 
+[English](DECISIONS.md) | **Türkçe**
+
 Kulakla verilen kararlar. "Karar yok" olan ses de skill'e girmez.
 Kaynak, yapan ve linkler ilgili liste dosyasında.
 

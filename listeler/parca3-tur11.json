@@ -1,42 +1,42 @@
 {
-  "title": "3. parça, 11. tur: kol, topuz ve anahtar",
+  "title": {"tr": "3. parça, 11. tur: kol, topuz ve anahtar", "en": "Part 3, round 11: handle, knob and key"},
   "groups": [
     {
-      "name": "Aşağı bastırılan kol: N5",
-      "question": "Sevdiğin N5. Sadece basış sesi değişti, basışlar da aynı kapıdan. Hangisi en gerçekçi?",
+      "name": {"tr": "Aşağı bastırılan kol: N5", "en": "Handle pressed down: N5"},
+      "question": {"tr": "Sevdiğin N5. Sadece basış sesi değişti, basışlar da aynı kapıdan. Hangisi en gerçekçi?", "en": "N5, which you like. Only the press sound changed, and the presses are from the same door. Which one is the most realistic?"},
       "loudness": -27,
       "items": [
-        {"id": "N5", "name": "Önceki hali", "file": "yerel/kaynak/freesound/717884.mp3", "start": 0.85, "end": 2.95, "fade_out": 0.15, "author": "TRP", "license": "CC0", "link": "https://freesound.org/people/TRP/sounds/717884/"},
-        {"id": "N5a", "name": "Daha tok basış, birinci deneme", "parts": [{"at": 0, "file": "yerel/kaynak/freesound/717884.mp3", "start": 98.85, "end": 99.12, "fade_out": 0.05, "loudness": -34.3}, {"at": 0.4, "file": "yerel/kaynak/freesound/717884.mp3", "start": 1.33, "end": 2.95, "fade_out": 0.15, "loudness": -27}], "author": "TRP", "license": "CC0", "link": "https://freesound.org/people/TRP/sounds/717884/"},
-        {"id": "N5b", "name": "Daha tok basış, ikinci deneme", "parts": [{"at": 0, "file": "yerel/kaynak/freesound/717884.mp3", "start": 103.45, "end": 103.7, "fade_out": 0.05, "loudness": -33.1}, {"at": 0.4, "file": "yerel/kaynak/freesound/717884.mp3", "start": 1.33, "end": 2.95, "fade_out": 0.15, "loudness": -27}], "author": "TRP", "license": "CC0", "link": "https://freesound.org/people/TRP/sounds/717884/"},
-        {"id": "N5c", "name": "Aynı kapının baştan sona başka bir açılışı", "file": "yerel/kaynak/freesound/717884.mp3", "start": 79.15, "end": 80.2, "fade_out": 0.1, "author": "TRP", "license": "CC0", "link": "https://freesound.org/people/TRP/sounds/717884/"}
+        {"id": "N5", "name": {"tr": "Önceki hali", "en": "Previous version"}, "file": "yerel/kaynak/freesound/717884.mp3", "start": 0.85, "end": 2.95, "fade_out": 0.15, "author": "TRP", "license": "CC0", "link": "https://freesound.org/people/TRP/sounds/717884/"},
+        {"id": "N5a", "name": {"tr": "Daha tok basış, birinci deneme", "en": "Duller press, first try"}, "parts": [{"at": 0, "file": "yerel/kaynak/freesound/717884.mp3", "start": 98.85, "end": 99.12, "fade_out": 0.05, "loudness": -34.3}, {"at": 0.4, "file": "yerel/kaynak/freesound/717884.mp3", "start": 1.33, "end": 2.95, "fade_out": 0.15, "loudness": -27}], "author": "TRP", "license": "CC0", "link": "https://freesound.org/people/TRP/sounds/717884/"},
+        {"id": "N5b", "name": {"tr": "Daha tok basış, ikinci deneme", "en": "Duller press, second try"}, "parts": [{"at": 0, "file": "yerel/kaynak/freesound/717884.mp3", "start": 103.45, "end": 103.7, "fade_out": 0.05, "loudness": -33.1}, {"at": 0.4, "file": "yerel/kaynak/freesound/717884.mp3", "start": 1.33, "end": 2.95, "fade_out": 0.15, "loudness": -27}], "author": "TRP", "license": "CC0", "link": "https://freesound.org/people/TRP/sounds/717884/"},
+        {"id": "N5c", "name": {"tr": "Aynı kapının baştan sona başka bir açılışı", "en": "Another full opening of the same door"}, "file": "yerel/kaynak/freesound/717884.mp3", "start": 79.15, "end": 80.2, "fade_out": 0.1, "author": "TRP", "license": "CC0", "link": "https://freesound.org/people/TRP/sounds/717884/"}
       ]
     },
     {
-      "name": "Yer değiştiren iki kapı",
-      "question": "T4 bastırılan kola, N4 topuza benziyor demiştin. Yeni adlarıyla oldu mu?",
+      "name": {"tr": "Yer değiştiren iki kapı", "en": "Two doors that swapped places"},
+      "question": {"tr": "T4 bastırılan kola, N4 topuza benziyor demiştin. Yeni adlarıyla oldu mu?", "en": "You said T4 sounds like a handle you press down and N4 like a knob. Do they fit their new names?"},
       "loudness": -27,
       "items": [
-        {"id": "T4x4", "name": "Aşağı bastırılan kollu büyük kapı, 4 hal", "file": "yerel/kaynak/freesound/15419.mp3", "start": 0.4, "end": 1.5, "fade_out": 0.1, "author": "pagancow", "license": "CC0", "link": "https://freesound.org/people/pagancow/sounds/15419/", "variants": [{}, {"speed": 0.94, "quieter": 1}, {"speed": 1.06}, {"speed": 0.97, "quieter": 0.5}]},
-        {"id": "N4", "name": "Topuz çevirme, 4 hal", "parts": [{"at": 0.0, "file": "yerel/kaynak/freesound/801838.mp3", "start": 0.15, "end": 1.15, "fade_out": 0.08, "loudness": -27}, {"at": 1.4, "file": "yerel/kaynak/freesound/801838.mp3", "start": 1.37, "end": 2.35, "fade_out": 0.08, "loudness": -27}, {"at": 2.8, "file": "yerel/kaynak/freesound/801838.mp3", "start": 2.45, "end": 3.4, "fade_out": 0.08, "loudness": -27}, {"at": 4.199999999999999, "file": "yerel/kaynak/freesound/801838.mp3", "start": 3.7, "end": 4.85, "fade_out": 0.08, "loudness": -27}], "author": "Sadiquecat", "license": "CC0", "link": "https://freesound.org/people/Sadiquecat/sounds/801838/"}
+        {"id": "T4x4", "name": {"tr": "Aşağı bastırılan kollu büyük kapı, 4 hal", "en": "Big door with a handle you press down, 4 variants"}, "file": "yerel/kaynak/freesound/15419.mp3", "start": 0.4, "end": 1.5, "fade_out": 0.1, "author": "pagancow", "license": "CC0", "link": "https://freesound.org/people/pagancow/sounds/15419/", "variants": [{}, {"speed": 0.94, "quieter": 1}, {"speed": 1.06}, {"speed": 0.97, "quieter": 0.5}]},
+        {"id": "N4", "name": {"tr": "Topuz çevirme, 4 hal", "en": "Turning a knob, 4 variants"}, "parts": [{"at": 0.0, "file": "yerel/kaynak/freesound/801838.mp3", "start": 0.15, "end": 1.15, "fade_out": 0.08, "loudness": -27}, {"at": 1.4, "file": "yerel/kaynak/freesound/801838.mp3", "start": 1.37, "end": 2.35, "fade_out": 0.08, "loudness": -27}, {"at": 2.8, "file": "yerel/kaynak/freesound/801838.mp3", "start": 2.45, "end": 3.4, "fade_out": 0.08, "loudness": -27}, {"at": 4.199999999999999, "file": "yerel/kaynak/freesound/801838.mp3", "start": 3.7, "end": 4.85, "fade_out": 0.08, "loudness": -27}], "author": "Sadiquecat", "license": "CC0", "link": "https://freesound.org/people/Sadiquecat/sounds/801838/"}
       ]
     },
     {
-      "name": "Gıcırtının sonu kesildi",
-      "question": "Sonlara doğru bozulan kısmı çıkardım. Şimdi temiz bitiyor mu?",
+      "name": {"tr": "Gıcırtının sonu kesildi", "en": "The end of the creak is cut"},
+      "question": {"tr": "Sonlara doğru bozulan kısmı çıkardım. Şimdi temiz bitiyor mu?", "en": "I removed the part that broke near the end. Does it end cleanly now?"},
       "loudness": -28,
       "items": [
-        {"id": "L11a", "name": "L11 kısaltıldı: gıcırtı bozulmadan bitiyor", "parts": [{"at": 0, "file": "yerel/kaynak/freesound/557198.mp3", "start": 0.42, "end": 2.0, "fade_out": 0.3, "loudness": -26}, {"at": 0.5, "file": "yerel/kaynak/freesound/494565.mp3", "start": 0.25, "end": 1.35, "loudness": -22}], "author": "ValentinPetiteau ve 775noise", "license": "CC0", "link": "https://freesound.org/people/ValentinPetiteau/sounds/557198/ , https://freesound.org/people/775noise/sounds/494565/"},
-        {"id": "N6a", "name": "N6 kısaltıldı: aralık oda kapısı", "file": "yerel/kaynak/freesound/557198.mp3", "start": 0.42, "end": 2.0, "fade_out": 0.3, "author": "ValentinPetiteau", "license": "CC0", "link": "https://freesound.org/people/ValentinPetiteau/sounds/557198/"}
+        {"id": "L11a", "name": {"tr": "L11 kısaltıldı: gıcırtı bozulmadan bitiyor", "en": "Shorter L11: the creak ends before it breaks"}, "parts": [{"at": 0, "file": "yerel/kaynak/freesound/557198.mp3", "start": 0.42, "end": 2.0, "fade_out": 0.3, "loudness": -26}, {"at": 0.5, "file": "yerel/kaynak/freesound/494565.mp3", "start": 0.25, "end": 1.35, "loudness": -22}], "author": "ValentinPetiteau, 775noise", "license": "CC0", "link": "https://freesound.org/people/ValentinPetiteau/sounds/557198/ , https://freesound.org/people/775noise/sounds/494565/"},
+        {"id": "N6a", "name": {"tr": "N6 kısaltıldı: aralık oda kapısı", "en": "Shorter N6: bedroom door left ajar"}, "file": "yerel/kaynak/freesound/557198.mp3", "start": 0.42, "end": 2.0, "fade_out": 0.3, "author": "ValentinPetiteau", "license": "CC0", "link": "https://freesound.org/people/ValentinPetiteau/sounds/557198/"}
       ]
     },
     {
-      "name": "Anahtar çevirme",
-      "question": "S4'ten daha gerçekçi olması için iki yeni kayıt.",
+      "name": {"tr": "Anahtar çevirme", "en": "Turning a key"},
+      "question": {"tr": "S4'ten daha gerçekçi olması için iki yeni kayıt.", "en": "Two new recordings, to be more realistic than S4."},
       "loudness": -27,
       "items": [
-        {"id": "S7", "name": "Anahtar kilide giriyor ve dönüyor", "file": "yerel/kaynak/freesound/390328.mp3", "start": 1.8, "end": 3.8, "fade_out": 0.05, "author": "Lightnessko", "license": "CC0", "link": "https://freesound.org/people/Lightnessko/sounds/390328/"},
-        {"id": "S8", "name": "Anahtar ağır bir kilitte dönüyor", "file": "yerel/kaynak/freesound/147347.mp3", "start": 1.05, "end": 2.3, "fade_out": 0.05, "author": "fuzzpapi", "license": "CC0", "link": "https://freesound.org/people/fuzzpapi/sounds/147347/"}
+        {"id": "S7", "name": {"tr": "Anahtar kilide giriyor ve dönüyor", "en": "Key goes into the lock and turns"}, "file": "yerel/kaynak/freesound/390328.mp3", "start": 1.8, "end": 3.8, "fade_out": 0.05, "author": "Lightnessko", "license": "CC0", "link": "https://freesound.org/people/Lightnessko/sounds/390328/"},
+        {"id": "S8", "name": {"tr": "Anahtar ağır bir kilitte dönüyor", "en": "Key turns in a heavy lock"}, "file": "yerel/kaynak/freesound/147347.mp3", "start": 1.05, "end": 2.3, "fade_out": 0.05, "author": "fuzzpapi", "license": "CC0", "link": "https://freesound.org/people/fuzzpapi/sounds/147347/"}
       ]
     }
   ]

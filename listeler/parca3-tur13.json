@@ -1,37 +1,37 @@
 {
-  "title": "3. parça, 13. tur: başka kaynaklardan kapı ve kilit",
+  "title": {"tr": "3. parça, 13. tur: başka kaynaklardan kapı ve kilit", "en": "Part 3, round 13: doors and locks from other sources"},
   "groups": [
     {
-      "name": "Kilitli kapı paketi",
-      "question": "Adları kaynağından. Adına uygun duyuluyor mu?",
+      "name": {"tr": "Kilitli kapı paketi", "en": "Locked door pack"},
+      "question": {"tr": "Adları kaynağından. Adına uygun duyuluyor mu?", "en": "The names are from the source. Do the sounds match their names?"},
       "loudness": -27,
       "items": [
-        {"id": "Y1", "name": "Kilit açılıyor", "file": "yerel/kaynak/oga_door_lock/DoorLockSounds/UnlockDoor.wav", "author": "Cough-E", "license": "CC0", "link": "https://opengameart.org/content/door-lock-sounds"},
-        {"id": "Y2", "name": "Kapı açılıyor, kısa", "file": "yerel/kaynak/oga_door_lock/DoorLockSounds/DoorOpen.wav", "author": "Cough-E", "license": "CC0", "link": "https://opengameart.org/content/door-lock-sounds"},
-        {"id": "Y3", "name": "Kilitli kapının kolunu zorlama", "file": "yerel/kaynak/oga_door_lock/DoorLockSounds/LockedDoorHandleJiggle.wav", "author": "Cough-E", "license": "CC0", "link": "https://opengameart.org/content/door-lock-sounds"}
+        {"id": "Y1", "name": {"tr": "Kilit açılıyor", "en": "Lock opens"}, "file": "yerel/kaynak/oga_door_lock/DoorLockSounds/UnlockDoor.wav", "author": "Cough-E", "license": "CC0", "link": "https://opengameart.org/content/door-lock-sounds"},
+        {"id": "Y2", "name": {"tr": "Kapı açılıyor, kısa", "en": "Door opens, short"}, "file": "yerel/kaynak/oga_door_lock/DoorLockSounds/DoorOpen.wav", "author": "Cough-E", "license": "CC0", "link": "https://opengameart.org/content/door-lock-sounds"},
+        {"id": "Y3", "name": {"tr": "Kilitli kapının kolunu zorlama", "en": "Trying the handle of a locked door"}, "file": "yerel/kaynak/oga_door_lock/DoorLockSounds/LockedDoorHandleJiggle.wav", "author": "Cough-E", "license": "CC0", "link": "https://opengameart.org/content/door-lock-sounds"}
       ]
     },
     {
-      "name": "Kapı ve kol olabilecekler",
-      "question": "Bu pakette dosyalar sadece numaralı: anahtar, kilit ve kapı karışık. Nota ne gibi duyduğunu yaz: kol, topuz, kilit, kapı?",
+      "name": {"tr": "Kapı ve kol olabilecekler", "en": "Could be a door or a handle"},
+      "question": {"tr": "Bu pakette dosyalar sadece numaralı: anahtar, kilit ve kapı karışık. Nota ne gibi duyduğunu yaz: kol, topuz, kilit, kapı?", "en": "The files in this pack only have numbers: keys, locks and doors are mixed. Write what you hear in the note: handle, knob, lock, door?"},
       "loudness": -27,
       "items": [
-        {"id": "X03", "name": "Kayıt 3", "file": "yerel/kaynak/oga_202_more/Keys, Locks, Door/Key_Lock_Door_03.wav", "author": "OwlishMedia", "license": "CC0", "link": "https://opengameart.org/content/202-more-sound-effects"},
-        {"id": "X26", "name": "Kayıt 26", "file": "yerel/kaynak/oga_202_more/Keys, Locks, Door/Key_Lock_Door_26.wav", "author": "OwlishMedia", "license": "CC0", "link": "https://opengameart.org/content/202-more-sound-effects"},
-        {"id": "X28", "name": "Kayıt 28", "file": "yerel/kaynak/oga_202_more/Keys, Locks, Door/Key_Lock_Door_28.wav", "author": "OwlishMedia", "license": "CC0", "link": "https://opengameart.org/content/202-more-sound-effects"},
-        {"id": "X42", "name": "Kayıt 42", "file": "yerel/kaynak/oga_202_more/Keys, Locks, Door/Key_Lock_Door_42.wav", "author": "OwlishMedia", "license": "CC0", "link": "https://opengameart.org/content/202-more-sound-effects"},
-        {"id": "X47", "name": "Kayıt 47", "file": "yerel/kaynak/oga_202_more/Keys, Locks, Door/Key_Lock_Door_47.wav", "author": "OwlishMedia", "license": "CC0", "link": "https://opengameart.org/content/202-more-sound-effects"},
-        {"id": "X48", "name": "Kayıt 48", "file": "yerel/kaynak/oga_202_more/Keys, Locks, Door/Key_Lock_Door_48.wav", "author": "OwlishMedia", "license": "CC0", "link": "https://opengameart.org/content/202-more-sound-effects"}
+        {"id": "X03", "name": {"tr": "Kayıt 3", "en": "Recording 3"}, "file": "yerel/kaynak/oga_202_more/Keys, Locks, Door/Key_Lock_Door_03.wav", "author": "OwlishMedia", "license": "CC0", "link": "https://opengameart.org/content/202-more-sound-effects"},
+        {"id": "X26", "name": {"tr": "Kayıt 26", "en": "Recording 26"}, "file": "yerel/kaynak/oga_202_more/Keys, Locks, Door/Key_Lock_Door_26.wav", "author": "OwlishMedia", "license": "CC0", "link": "https://opengameart.org/content/202-more-sound-effects"},
+        {"id": "X28", "name": {"tr": "Kayıt 28", "en": "Recording 28"}, "file": "yerel/kaynak/oga_202_more/Keys, Locks, Door/Key_Lock_Door_28.wav", "author": "OwlishMedia", "license": "CC0", "link": "https://opengameart.org/content/202-more-sound-effects"},
+        {"id": "X42", "name": {"tr": "Kayıt 42", "en": "Recording 42"}, "file": "yerel/kaynak/oga_202_more/Keys, Locks, Door/Key_Lock_Door_42.wav", "author": "OwlishMedia", "license": "CC0", "link": "https://opengameart.org/content/202-more-sound-effects"},
+        {"id": "X47", "name": {"tr": "Kayıt 47", "en": "Recording 47"}, "file": "yerel/kaynak/oga_202_more/Keys, Locks, Door/Key_Lock_Door_47.wav", "author": "OwlishMedia", "license": "CC0", "link": "https://opengameart.org/content/202-more-sound-effects"},
+        {"id": "X48", "name": {"tr": "Kayıt 48", "en": "Recording 48"}, "file": "yerel/kaynak/oga_202_more/Keys, Locks, Door/Key_Lock_Door_48.wav", "author": "OwlishMedia", "license": "CC0", "link": "https://opengameart.org/content/202-more-sound-effects"}
       ]
     },
     {
-      "name": "Anahtar olabilecekler",
-      "question": "Aynı paketten, daha tiz olanlar. Anahtar gibi mi?",
+      "name": {"tr": "Anahtar olabilecekler", "en": "Could be a key"},
+      "question": {"tr": "Aynı paketten, daha tiz olanlar. Anahtar gibi mi?", "en": "From the same pack, the higher ones. Do they sound like a key?"},
       "loudness": -27,
       "items": [
-        {"id": "X01", "name": "Kayıt 1", "file": "yerel/kaynak/oga_202_more/Keys, Locks, Door/Key_Lock_Door_01.wav", "author": "OwlishMedia", "license": "CC0", "link": "https://opengameart.org/content/202-more-sound-effects"},
-        {"id": "X15", "name": "Kayıt 15", "file": "yerel/kaynak/oga_202_more/Keys, Locks, Door/Key_Lock_Door_15.wav", "author": "OwlishMedia", "license": "CC0", "link": "https://opengameart.org/content/202-more-sound-effects"},
-        {"id": "X38", "name": "Kayıt 38", "file": "yerel/kaynak/oga_202_more/Keys, Locks, Door/Key_Lock_Door_38.wav", "author": "OwlishMedia", "license": "CC0", "link": "https://opengameart.org/content/202-more-sound-effects"}
+        {"id": "X01", "name": {"tr": "Kayıt 1", "en": "Recording 1"}, "file": "yerel/kaynak/oga_202_more/Keys, Locks, Door/Key_Lock_Door_01.wav", "author": "OwlishMedia", "license": "CC0", "link": "https://opengameart.org/content/202-more-sound-effects"},
+        {"id": "X15", "name": {"tr": "Kayıt 15", "en": "Recording 15"}, "file": "yerel/kaynak/oga_202_more/Keys, Locks, Door/Key_Lock_Door_15.wav", "author": "OwlishMedia", "license": "CC0", "link": "https://opengameart.org/content/202-more-sound-effects"},
+        {"id": "X38", "name": {"tr": "Kayıt 38", "en": "Recording 38"}, "file": "yerel/kaynak/oga_202_more/Keys, Locks, Door/Key_Lock_Door_38.wav", "author": "OwlishMedia", "license": "CC0", "link": "https://opengameart.org/content/202-more-sound-effects"}
       ]
     }
   ]

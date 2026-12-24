@@ -1,5 +1,7 @@
 # Kaynaklar
 
+[English](SOURCES.md) | **Türkçe**
+
 Onaylanan seslerin yapıldığı kayıtlar. Hepsi [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) lisanslı:
 ticari oyunlarda da kullanılabilir, değiştirilebilir, dağıtılabilir. İsim yazmak zorunlu değildir,
 yapanlara teşekkür olarak yazıyoruz.

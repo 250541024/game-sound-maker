@@ -1,55 +1,55 @@
 {
-  "title": "3. parça, 5. tur: kapalı kapı, kapanış ve çay",
+  "title": {"tr": "3. parça, 5. tur: kapalı kapı, kapanış ve çay", "en": "Part 3, round 5: closed door, closing and tea"},
   "groups": [
     {
-      "name": "Kapalı kapıyı açma",
-      "question": "Önce kol ya da kilit, sonra beğendiğin gıcırtı (A2). Kapalı kapı açılıyor gibi mi?",
+      "name": {"tr": "Kapalı kapıyı açma", "en": "Opening a closed door"},
+      "question": {"tr": "Önce kol ya da kilit, sonra beğendiğin gıcırtı (A2). Kapalı kapı açılıyor gibi mi?", "en": "First the handle or the lock, then the creak you liked (A2). Does it sound like a closed door opening?"},
       "loudness": -27,
       "items": [
-        {"id": "O1", "name": "Metal kol, sonra gıcırtı", "parts": [{"file": "yerel/kaynak/freesound/344355.mp3", "start": 0.1, "end": 0.75, "fade_out": 0.1, "loudness": -29, "at": 0}, {"file": "yerel/kaynak/freesound/393800__howardv__short-creaks-creek-creaky-door-open-close.wav", "start": 4.76, "end": 6.0, "loudness": -25, "at": 0.5}], "author": "amholma ve HowardV", "license": "CC0", "link": "https://freesound.org/people/amholma/sounds/344355/ , parca2-tur1 A2"},
-        {"id": "O2", "name": "Kapı yerinden ayrılıyor, sonra gıcırtı", "parts": [{"file": "yerel/kaynak/freesound/400329.mp3", "start": 0.1, "end": 0.69, "fade_out": 0.1, "loudness": -26, "at": 0}, {"file": "yerel/kaynak/freesound/393800__howardv__short-creaks-creek-creaky-door-open-close.wav", "start": 4.76, "end": 6.0, "loudness": -25, "at": 0.45}], "author": "N-RAZM ve HowardV", "license": "CC0", "link": "https://freesound.org/people/N-RAZM/sounds/400329/ , parca2-tur1 A2"},
-        {"id": "O3", "name": "Gıcırtısız, sıradan kapı", "file": "yerel/kaynak/freesound/400329.mp3", "start": 0.1, "end": 0.69, "author": "N-RAZM", "license": "CC0", "link": "https://freesound.org/people/N-RAZM/sounds/400329/"},
-        {"id": "O4", "name": "Gıcırtısız, ağır tahta kapı", "file": "yerel/kaynak/freesound/104020.mp3", "start": 0.15, "end": 2.35, "author": "RutgerMuller", "license": "CC0", "link": "https://freesound.org/people/RutgerMuller/sounds/104020/"}
+        {"id": "O1", "name": {"tr": "Metal kol, sonra gıcırtı", "en": "Metal handle, then a creak"}, "parts": [{"file": "yerel/kaynak/freesound/344355.mp3", "start": 0.1, "end": 0.75, "fade_out": 0.1, "loudness": -29, "at": 0}, {"file": "yerel/kaynak/freesound/393800__howardv__short-creaks-creek-creaky-door-open-close.wav", "start": 4.76, "end": 6.0, "loudness": -25, "at": 0.5}], "author": "amholma, HowardV", "license": "CC0", "link": "https://freesound.org/people/amholma/sounds/344355/ , parca2-tur1 A2"},
+        {"id": "O2", "name": {"tr": "Kapı yerinden ayrılıyor, sonra gıcırtı", "en": "Door comes loose, then a creak"}, "parts": [{"file": "yerel/kaynak/freesound/400329.mp3", "start": 0.1, "end": 0.69, "fade_out": 0.1, "loudness": -26, "at": 0}, {"file": "yerel/kaynak/freesound/393800__howardv__short-creaks-creek-creaky-door-open-close.wav", "start": 4.76, "end": 6.0, "loudness": -25, "at": 0.45}], "author": "N-RAZM, HowardV", "license": "CC0", "link": "https://freesound.org/people/N-RAZM/sounds/400329/ , parca2-tur1 A2"},
+        {"id": "O3", "name": {"tr": "Gıcırtısız, sıradan kapı", "en": "Ordinary door, no creak"}, "file": "yerel/kaynak/freesound/400329.mp3", "start": 0.1, "end": 0.69, "author": "N-RAZM", "license": "CC0", "link": "https://freesound.org/people/N-RAZM/sounds/400329/"},
+        {"id": "O4", "name": {"tr": "Gıcırtısız, ağır tahta kapı", "en": "Heavy wooden door, no creak"}, "file": "yerel/kaynak/freesound/104020.mp3", "start": 0.15, "end": 2.35, "author": "RutgerMuller", "license": "CC0", "link": "https://freesound.org/people/RutgerMuller/sounds/104020/"}
       ]
     },
     {
-      "name": "Kapalı dükkân kapısı ve zil",
-      "question": "L5'in yeni hali: önce kapı açılıyor, sonra zil çalıyor. Hangisi iyi?",
+      "name": {"tr": "Kapalı dükkân kapısı ve zil", "en": "Closed shop door and bell"},
+      "question": {"tr": "L5'in yeni hali: önce kapı açılıyor, sonra zil çalıyor. Hangisi iyi?", "en": "New version of L5: first the door opens, then the bell rings. Which one is good?"},
       "loudness": -23,
       "items": [
-        {"id": "L6", "name": "Metal kol, gıcırtı, zil", "parts": [{"file": "yerel/kaynak/freesound/344355.mp3", "start": 0.1, "end": 0.75, "fade_out": 0.1, "loudness": -29, "at": 0}, {"file": "yerel/kaynak/freesound/393800__howardv__short-creaks-creek-creaky-door-open-close.wav", "start": 4.76, "end": 6.0, "loudness": -25, "at": 0.5}, {"file": "yerel/kaynak/freesound/494565.mp3", "start": 0.25, "end": 1.35, "loudness": -22, "at": 1.2}], "author": "amholma, HowardV ve 775noise", "license": "CC0", "link": "https://freesound.org/people/amholma/sounds/344355/ , parca2-tur1 A2 , parca3-tur1 L1"},
-        {"id": "L7", "name": "Kapı yerinden ayrılıyor, gıcırtı, zil", "parts": [{"file": "yerel/kaynak/freesound/400329.mp3", "start": 0.1, "end": 0.69, "fade_out": 0.1, "loudness": -26, "at": 0}, {"file": "yerel/kaynak/freesound/393800__howardv__short-creaks-creek-creaky-door-open-close.wav", "start": 4.76, "end": 6.0, "loudness": -25, "at": 0.45}, {"file": "yerel/kaynak/freesound/494565.mp3", "start": 0.25, "end": 1.35, "loudness": -22, "at": 1.15}], "author": "N-RAZM, HowardV ve 775noise", "license": "CC0", "link": "https://freesound.org/people/N-RAZM/sounds/400329/ , parca2-tur1 A2 , parca3-tur1 L1"}
+        {"id": "L6", "name": {"tr": "Metal kol, gıcırtı, zil", "en": "Metal handle, creak, bell"}, "parts": [{"file": "yerel/kaynak/freesound/344355.mp3", "start": 0.1, "end": 0.75, "fade_out": 0.1, "loudness": -29, "at": 0}, {"file": "yerel/kaynak/freesound/393800__howardv__short-creaks-creek-creaky-door-open-close.wav", "start": 4.76, "end": 6.0, "loudness": -25, "at": 0.5}, {"file": "yerel/kaynak/freesound/494565.mp3", "start": 0.25, "end": 1.35, "loudness": -22, "at": 1.2}], "author": "amholma, HowardV, 775noise", "license": "CC0", "link": "https://freesound.org/people/amholma/sounds/344355/ , parca2-tur1 A2 , parca3-tur1 L1"},
+        {"id": "L7", "name": {"tr": "Kapı yerinden ayrılıyor, gıcırtı, zil", "en": "Door comes loose, creak, bell"}, "parts": [{"file": "yerel/kaynak/freesound/400329.mp3", "start": 0.1, "end": 0.69, "fade_out": 0.1, "loudness": -26, "at": 0}, {"file": "yerel/kaynak/freesound/393800__howardv__short-creaks-creek-creaky-door-open-close.wav", "start": 4.76, "end": 6.0, "loudness": -25, "at": 0.45}, {"file": "yerel/kaynak/freesound/494565.mp3", "start": 0.25, "end": 1.35, "loudness": -22, "at": 1.15}], "author": "N-RAZM, HowardV, 775noise", "license": "CC0", "link": "https://freesound.org/people/N-RAZM/sounds/400329/ , parca2-tur1 A2 , parca3-tur1 L1"}
       ]
     },
     {
-      "name": "Gıcırtılı kapanış",
-      "question": "K8'in yerine başka kayıtlar. Hangisi en iyi kapanıyor?",
+      "name": {"tr": "Gıcırtılı kapanış", "en": "Closing with a creak"},
+      "question": {"tr": "K8'in yerine başka kayıtlar. Hangisi en iyi kapanıyor?", "en": "Other recordings instead of K8. Which one closes the best?"},
       "loudness": -23,
       "items": [
-        {"id": "K8", "name": "Önceki hali", "file": "yerel/kaynak/freesound/393800__howardv__short-creaks-creek-creaky-door-open-close.wav", "start": 3.28, "end": 4.65, "author": "HowardV", "license": "CC0", "link": "https://freesound.org/people/HowardV/sounds/393800/"},
-        {"id": "K9", "name": "Yavaş ve gıcırtılı kapanış", "file": "yerel/kaynak/freesound/590950.mp3", "start": 0, "end": 1.88, "author": "Rudmer_Rotteveel", "license": "CC0", "link": "https://freesound.org/people/Rudmer_Rotteveel/sounds/590950/"},
-        {"id": "K10", "name": "Hafif gıcırtı, sert kapanış", "file": "yerel/kaynak/freesound/216879.mp3", "start": 0, "end": 1.23, "author": "CastIronCarousel", "license": "CC0", "link": "https://freesound.org/people/CastIronCarousel/sounds/216879/"},
-        {"id": "K11", "name": "İnce gıcırtı, sonra kapanış", "file": "yerel/kaynak/freesound/400328.mp3", "start": 0.4, "end": 2.2, "fade_out": 0.15, "author": "N-RAZM", "license": "CC0", "link": "https://freesound.org/people/N-RAZM/sounds/400328/"},
-        {"id": "K12", "name": "Kısa gıcırtı, tok kapanış", "file": "yerel/kaynak/freesound/159729.mp3", "start": 3.5, "end": 4.4, "author": "lolamadeus", "license": "CC0", "link": "https://freesound.org/people/lolamadeus/sounds/159729/"}
+        {"id": "K8", "name": {"tr": "Önceki hali", "en": "Previous version"}, "file": "yerel/kaynak/freesound/393800__howardv__short-creaks-creek-creaky-door-open-close.wav", "start": 3.28, "end": 4.65, "author": "HowardV", "license": "CC0", "link": "https://freesound.org/people/HowardV/sounds/393800/"},
+        {"id": "K9", "name": {"tr": "Yavaş ve gıcırtılı kapanış", "en": "Slow closing with a creak"}, "file": "yerel/kaynak/freesound/590950.mp3", "start": 0, "end": 1.88, "author": "Rudmer_Rotteveel", "license": "CC0", "link": "https://freesound.org/people/Rudmer_Rotteveel/sounds/590950/"},
+        {"id": "K10", "name": {"tr": "Hafif gıcırtı, sert kapanış", "en": "Light creak, hard closing"}, "file": "yerel/kaynak/freesound/216879.mp3", "start": 0, "end": 1.23, "author": "CastIronCarousel", "license": "CC0", "link": "https://freesound.org/people/CastIronCarousel/sounds/216879/"},
+        {"id": "K11", "name": {"tr": "İnce gıcırtı, sonra kapanış", "en": "Thin creak, then closing"}, "file": "yerel/kaynak/freesound/400328.mp3", "start": 0.4, "end": 2.2, "fade_out": 0.15, "author": "N-RAZM", "license": "CC0", "link": "https://freesound.org/people/N-RAZM/sounds/400328/"},
+        {"id": "K12", "name": {"tr": "Kısa gıcırtı, tok kapanış", "en": "Short creak, dull closing"}, "file": "yerel/kaynak/freesound/159729.mp3", "start": 3.5, "end": 4.4, "author": "lolamadeus", "license": "CC0", "link": "https://freesound.org/people/lolamadeus/sounds/159729/"}
       ]
     },
     {
-      "name": "Çay karıştırma: daha belirgin",
-      "question": "C5'te sondaki iki sert vuruş karıştırmayı bastırıyordu. Şimdi yeterince duyuluyor mu?",
+      "name": {"tr": "Çay karıştırma: daha belirgin", "en": "Stirring tea: clearer"},
+      "question": {"tr": "C5'te sondaki iki sert vuruş karıştırmayı bastırıyordu. Şimdi yeterince duyuluyor mu?", "en": "In C5 the two hard hits at the end covered the stirring. Is the stirring loud enough now?"},
       "loudness": -28,
       "items": [
-        {"id": "C5", "name": "Önceki hali", "file": "yerel/kaynak/freesound/322393.mp3", "start": 2.15, "end": 5.8, "author": "Glitchedtones", "license": "CC0", "link": "https://freesound.org/people/Glitchedtones/sounds/322393/"},
-        {"id": "C5a", "name": "Aynı kayıt, sondaki vuruşlar yok", "file": "yerel/kaynak/freesound/322393.mp3", "start": 1.4, "end": 4.75, "author": "Glitchedtones", "license": "CC0", "link": "https://freesound.org/people/Glitchedtones/sounds/322393/"},
-        {"id": "C6", "name": "Başka kayıt: seramik kupa", "file": "yerel/kaynak/freesound/494083.mp3", "start": 0.1, "end": 2.2, "author": "sidequesting", "license": "CC0", "link": "https://freesound.org/people/sidequesting/sounds/494083/"},
-        {"id": "C7", "name": "Başka kayıt: hızlı karıştırma", "file": "yerel/kaynak/freesound/365505.mp3", "start": 2.25, "end": 5.45, "author": "Caitlin_100", "license": "CC0", "link": "https://freesound.org/people/Caitlin_100/sounds/365505/"}
+        {"id": "C5", "name": {"tr": "Önceki hali", "en": "Previous version"}, "file": "yerel/kaynak/freesound/322393.mp3", "start": 2.15, "end": 5.8, "author": "Glitchedtones", "license": "CC0", "link": "https://freesound.org/people/Glitchedtones/sounds/322393/"},
+        {"id": "C5a", "name": {"tr": "Aynı kayıt, sondaki vuruşlar yok", "en": "Same recording, without the hits at the end"}, "file": "yerel/kaynak/freesound/322393.mp3", "start": 1.4, "end": 4.75, "author": "Glitchedtones", "license": "CC0", "link": "https://freesound.org/people/Glitchedtones/sounds/322393/"},
+        {"id": "C6", "name": {"tr": "Başka kayıt: seramik kupa", "en": "Another recording: ceramic mug"}, "file": "yerel/kaynak/freesound/494083.mp3", "start": 0.1, "end": 2.2, "author": "sidequesting", "license": "CC0", "link": "https://freesound.org/people/sidequesting/sounds/494083/"},
+        {"id": "C7", "name": {"tr": "Başka kayıt: hızlı karıştırma", "en": "Another recording: fast stirring"}, "file": "yerel/kaynak/freesound/365505.mp3", "start": 2.25, "end": 5.45, "author": "Caitlin_100", "license": "CC0", "link": "https://freesound.org/people/Caitlin_100/sounds/365505/"}
       ]
     },
     {
-      "name": "Cam bardak: 4 hal",
-      "question": "Beğendiğin B7a ve B7c'den yaptım. Aynı bardak gibi ve doğal mı?",
+      "name": {"tr": "Cam bardak: 4 hal", "en": "Glass: 4 variants"},
+      "question": {"tr": "Beğendiğin B7a ve B7c'den yaptım. Aynı bardak gibi ve doğal mı?", "en": "Made from B7a and B7c, which you liked. Do they sound like the same glass, and natural?"},
       "loudness": -28,
       "items": [
-        {"id": "B7x4", "name": "Cam bardak masaya konuyor", "file": "yerel/kaynak/freesound/382668.mp3", "start": 6.69, "end": 7.15, "author": "bbrocer", "license": "CC0", "link": "https://freesound.org/people/bbrocer/sounds/382668/", "variants": [{"speed": 1.1}, {"start": 15.28, "end": 15.75}, {"speed": 1.15, "quieter": 1}, {"start": 15.28, "end": 15.75, "speed": 1.05, "quieter": 0.5}]}
+        {"id": "B7x4", "name": {"tr": "Cam bardak masaya konuyor", "en": "Glass put on a table"}, "file": "yerel/kaynak/freesound/382668.mp3", "start": 6.69, "end": 7.15, "author": "bbrocer", "license": "CC0", "link": "https://freesound.org/people/bbrocer/sounds/382668/", "variants": [{"speed": 1.1}, {"start": 15.28, "end": 15.75}, {"speed": 1.15, "quieter": 1}, {"start": 15.28, "end": 15.75, "speed": 1.05, "quieter": 0.5}]}
       ]
     }
   ]

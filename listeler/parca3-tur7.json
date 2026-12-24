@@ -1,53 +1,53 @@
 {
-  "title": "3. parça, 7. tur: kapı kolu, yankısız zil, hızlı karıştırma",
+  "title": {"tr": "3. parça, 7. tur: kapı kolu, yankısız zil, hızlı karıştırma", "en": "Part 3, round 7: door handle, bell without echo, fast stirring"},
   "groups": [
     {
-      "name": "Kapı kolu ve açılma",
-      "question": "A5'i beğendin, 4 hali burada. A4'ün kolu tek başına da işe yarar: kilitli kapıyı yoklamak gibi.",
+      "name": {"tr": "Kapı kolu ve açılma", "en": "Door handle and opening"},
+      "question": {"tr": "A5'i beğendin, 4 hali burada. A4'ün kolu tek başına da işe yarar: kilitli kapıyı yoklamak gibi.", "en": "You liked A5, here are its 4 variants. The handle in A4 is also useful alone: like trying a locked door."},
       "loudness": -27,
       "items": [
-        {"id": "A5x4", "name": "4 hal: kol, kilit, kapı açılıyor", "file": "yerel/kaynak/freesound/321086.mp3", "start": 0.05, "end": 1.76, "fade_out": 0.1, "author": "BenjaminNelan", "license": "CC0", "link": "https://freesound.org/people/BenjaminNelan/sounds/321086/", "variants": [{}, {"speed": 0.94, "quieter": 1}, {"speed": 1.06}, {"speed": 0.97, "quieter": 0.5}]},
-        {"id": "A4a", "name": "Sadece kapı kolu çevirme", "file": "yerel/kaynak/freesound/261465.mp3", "start": 1.3, "end": 1.9, "fade_out": 0.05, "author": "kd_jack", "license": "CC0", "link": "https://freesound.org/people/kd_jack/sounds/261465/"},
-        {"id": "A4b", "name": "A4, açılma kısmı daha duyulur", "parts": [{"at": 0, "file": "yerel/kaynak/freesound/261465.mp3", "start": 1.3, "end": 2.0, "fade_out": 0.01, "loudness": -27.0}, {"at": 0.69, "file": "yerel/kaynak/freesound/261465.mp3", "start": 1.99, "end": 3.55, "fade_out": 0.2, "loudness": -30.5}], "author": "kd_jack", "license": "CC0", "link": "https://freesound.org/people/kd_jack/sounds/261465/"}
+        {"id": "A5x4", "name": {"tr": "4 hal: kol, kilit, kapı açılıyor", "en": "4 variants: handle, lock, door opens"}, "file": "yerel/kaynak/freesound/321086.mp3", "start": 0.05, "end": 1.76, "fade_out": 0.1, "author": "BenjaminNelan", "license": "CC0", "link": "https://freesound.org/people/BenjaminNelan/sounds/321086/", "variants": [{}, {"speed": 0.94, "quieter": 1}, {"speed": 1.06}, {"speed": 0.97, "quieter": 0.5}]},
+        {"id": "A4a", "name": {"tr": "Sadece kapı kolu çevirme", "en": "Only turning the door handle"}, "file": "yerel/kaynak/freesound/261465.mp3", "start": 1.3, "end": 1.9, "fade_out": 0.05, "author": "kd_jack", "license": "CC0", "link": "https://freesound.org/people/kd_jack/sounds/261465/"},
+        {"id": "A4b", "name": {"tr": "A4, açılma kısmı daha duyulur", "en": "A4, the opening is easier to hear"}, "parts": [{"at": 0, "file": "yerel/kaynak/freesound/261465.mp3", "start": 1.3, "end": 2.0, "fade_out": 0.01, "loudness": -27.0}, {"at": 0.69, "file": "yerel/kaynak/freesound/261465.mp3", "start": 1.99, "end": 3.55, "fade_out": 0.2, "loudness": -30.5}], "author": "kd_jack", "license": "CC0", "link": "https://freesound.org/people/kd_jack/sounds/261465/"}
       ]
     },
     {
-      "name": "Menteşe gıcırtısı (A8)",
-      "question": "Ortasını beğenmemiştin. Şimdi nasıl?",
+      "name": {"tr": "Menteşe gıcırtısı (A8)", "en": "Hinge creak (A8)"},
+      "question": {"tr": "Ortasını beğenmemiştin. Şimdi nasıl?", "en": "You did not like the middle. How is it now?"},
       "loudness": -27,
       "items": [
-        {"id": "A8a", "name": "Aynı gıcırtı, ortası çıkarıldı", "parts": [{"at": 0, "file": "yerel/kaynak/freesound/218321.mp3", "start": 6.7, "end": 8.23, "fade_out": 0.01, "loudness": -27.0}, {"at": 1.52, "file": "yerel/kaynak/freesound/218321.mp3", "start": 8.86, "end": 9.75, "fade_out": 0.1, "loudness": -37.8}], "author": "SpliceSound", "license": "CC0", "link": "https://freesound.org/people/SpliceSound/sounds/218321/"},
-        {"id": "A8b", "name": "Aynı kapı, başka ve kısa bir gıcırtı", "file": "yerel/kaynak/freesound/218321.mp3", "start": 11.5, "end": 13.0, "fade_out": 0.1, "author": "SpliceSound", "license": "CC0", "link": "https://freesound.org/people/SpliceSound/sounds/218321/"}
+        {"id": "A8a", "name": {"tr": "Aynı gıcırtı, ortası çıkarıldı", "en": "Same creak, the middle is removed"}, "parts": [{"at": 0, "file": "yerel/kaynak/freesound/218321.mp3", "start": 6.7, "end": 8.23, "fade_out": 0.01, "loudness": -27.0}, {"at": 1.52, "file": "yerel/kaynak/freesound/218321.mp3", "start": 8.86, "end": 9.75, "fade_out": 0.1, "loudness": -37.8}], "author": "SpliceSound", "license": "CC0", "link": "https://freesound.org/people/SpliceSound/sounds/218321/"},
+        {"id": "A8b", "name": {"tr": "Aynı kapı, başka ve kısa bir gıcırtı", "en": "Same door, another short creak"}, "file": "yerel/kaynak/freesound/218321.mp3", "start": 11.5, "end": 13.0, "fade_out": 0.1, "author": "SpliceSound", "license": "CC0", "link": "https://freesound.org/people/SpliceSound/sounds/218321/"}
       ]
     },
     {
-      "name": "Yankısız dükkân kapısı",
-      "question": "Beğendiğin A5 açılması ve yankısız bir zil. Zil kapıya asılı ayrı bir eşya olduğu için birleştirdim.",
+      "name": {"tr": "Yankısız dükkân kapısı", "en": "Shop door without echo"},
+      "question": {"tr": "Beğendiğin A5 açılması ve yankısız bir zil. Zil kapıya asılı ayrı bir eşya olduğu için birleştirdim.", "en": "The A5 opening you liked and a bell without echo. I joined them because the bell is a separate object hanging on the door."},
       "loudness": -24,
       "items": [
-        {"id": "L9", "name": "Kapı açılıyor, L1 zili çalıyor", "parts": [{"at": 0, "file": "yerel/kaynak/freesound/321086.mp3", "start": 0.05, "end": 1.76, "fade_out": 0.1, "loudness": -24}, {"at": 0.9, "file": "yerel/kaynak/freesound/494565.mp3", "start": 0.25, "end": 1.35, "loudness": -22}], "author": "BenjaminNelan ve 775noise", "license": "CC0", "link": "https://freesound.org/people/BenjaminNelan/sounds/321086/ , https://freesound.org/people/775noise/sounds/494565/"},
-        {"id": "L10", "name": "Kapı açılıyor, küçük zil iki kez çalıyor", "parts": [{"at": 0, "file": "yerel/kaynak/freesound/321086.mp3", "start": 0.05, "end": 1.76, "fade_out": 0.1, "loudness": -24}, {"at": 0.9, "file": "yerel/kaynak/freesound/192761.mp3", "start": 0.03, "end": 0.7, "loudness": -22}], "author": "BenjaminNelan ve ryuuzan", "license": "CC0", "link": "https://freesound.org/people/BenjaminNelan/sounds/321086/ , https://freesound.org/people/ryuuzan/sounds/192761/"}
+        {"id": "L9", "name": {"tr": "Kapı açılıyor, L1 zili çalıyor", "en": "Door opens, the L1 bell rings"}, "parts": [{"at": 0, "file": "yerel/kaynak/freesound/321086.mp3", "start": 0.05, "end": 1.76, "fade_out": 0.1, "loudness": -24}, {"at": 0.9, "file": "yerel/kaynak/freesound/494565.mp3", "start": 0.25, "end": 1.35, "loudness": -22}], "author": "BenjaminNelan, 775noise", "license": "CC0", "link": "https://freesound.org/people/BenjaminNelan/sounds/321086/ , https://freesound.org/people/775noise/sounds/494565/"},
+        {"id": "L10", "name": {"tr": "Kapı açılıyor, küçük zil iki kez çalıyor", "en": "Door opens, a small bell rings twice"}, "parts": [{"at": 0, "file": "yerel/kaynak/freesound/321086.mp3", "start": 0.05, "end": 1.76, "fade_out": 0.1, "loudness": -24}, {"at": 0.9, "file": "yerel/kaynak/freesound/192761.mp3", "start": 0.03, "end": 0.7, "loudness": -22}], "author": "BenjaminNelan, ryuuzan", "license": "CC0", "link": "https://freesound.org/people/BenjaminNelan/sounds/321086/ , https://freesound.org/people/ryuuzan/sounds/192761/"}
       ]
     },
     {
-      "name": "Kapıyı kapatma",
-      "question": "K13'ün 4 hali ve K14 için iki yeni kol sesi. Hangi kol daha iyi?",
+      "name": {"tr": "Kapıyı kapatma", "en": "Closing a door"},
+      "question": {"tr": "K13'ün 4 hali ve K14 için iki yeni kol sesi. Hangi kol daha iyi?", "en": "4 variants of K13 and two new handle sounds for K14. Which handle is better?"},
       "loudness": -26,
       "items": [
-        {"id": "K13x4", "name": "4 hal: oda kapısı, tık diye oturuyor", "file": "yerel/kaynak/freesound/184307.mp3", "start": 0.4, "end": 1.5, "fade_out": 0.2, "author": "swiftoid", "license": "CC0", "link": "https://freesound.org/people/swiftoid/sounds/184307/", "variants": [{}, {"speed": 0.94, "quieter": 1}, {"speed": 1.06}, {"speed": 0.97, "quieter": 0.5}]},
-        {"id": "K14a", "name": "K14, kol sesi daha belirgin", "parts": [{"at": 0, "file": "yerel/kaynak/freesound/261465.mp3", "start": 4.15, "end": 4.72, "fade_out": 0.01, "loudness": -35.2}, {"at": 0.56, "file": "yerel/kaynak/freesound/261465.mp3", "start": 4.71, "end": 5.6, "fade_out": 0.3, "loudness": -27.0}], "author": "kd_jack", "license": "CC0", "link": "https://freesound.org/people/kd_jack/sounds/261465/"},
-        {"id": "K14b", "name": "K14, beğendiğin A4 koluyla (aynı kapı)", "parts": [{"at": 0, "file": "yerel/kaynak/freesound/261465.mp3", "start": 1.3, "end": 1.85, "fade_out": 0.05, "loudness": -31.8}, {"at": 0.56, "file": "yerel/kaynak/freesound/261465.mp3", "start": 4.71, "end": 5.6, "fade_out": 0.3, "loudness": -27.0}], "author": "kd_jack", "license": "CC0", "link": "https://freesound.org/people/kd_jack/sounds/261465/"}
+        {"id": "K13x4", "name": {"tr": "4 hal: oda kapısı, tık diye oturuyor", "en": "4 variants: bedroom door, clicks into place"}, "file": "yerel/kaynak/freesound/184307.mp3", "start": 0.4, "end": 1.5, "fade_out": 0.2, "author": "swiftoid", "license": "CC0", "link": "https://freesound.org/people/swiftoid/sounds/184307/", "variants": [{}, {"speed": 0.94, "quieter": 1}, {"speed": 1.06}, {"speed": 0.97, "quieter": 0.5}]},
+        {"id": "K14a", "name": {"tr": "K14, kol sesi daha belirgin", "en": "K14, the handle is clearer"}, "parts": [{"at": 0, "file": "yerel/kaynak/freesound/261465.mp3", "start": 4.15, "end": 4.72, "fade_out": 0.01, "loudness": -35.2}, {"at": 0.56, "file": "yerel/kaynak/freesound/261465.mp3", "start": 4.71, "end": 5.6, "fade_out": 0.3, "loudness": -27.0}], "author": "kd_jack", "license": "CC0", "link": "https://freesound.org/people/kd_jack/sounds/261465/"},
+        {"id": "K14b", "name": {"tr": "K14, beğendiğin A4 koluyla (aynı kapı)", "en": "K14 with the A4 handle you liked (same door)"}, "parts": [{"at": 0, "file": "yerel/kaynak/freesound/261465.mp3", "start": 1.3, "end": 1.85, "fade_out": 0.05, "loudness": -31.8}, {"at": 0.56, "file": "yerel/kaynak/freesound/261465.mp3", "start": 4.71, "end": 5.6, "fade_out": 0.3, "loudness": -27.0}], "author": "kd_jack", "license": "CC0", "link": "https://freesound.org/people/kd_jack/sounds/261465/"}
       ]
     },
     {
-      "name": "Çay ve kahve karıştırma",
-      "question": "İlk üçü gerçekten hızlı, saniyede 5-7 vuruş. Sonuncusu C5'in yerine sakin karıştırma. Bardak ne gibi duyuluyor?",
+      "name": {"tr": "Çay ve kahve karıştırma", "en": "Stirring tea and coffee"},
+      "question": {"tr": "İlk üçü gerçekten hızlı, saniyede 5-7 vuruş. Sonuncusu C5'in yerine sakin karıştırma. Bardak ne gibi duyuluyor?", "en": "The first three are really fast, 5-7 hits per second. The last one is calm stirring instead of C5. What does the cup sound like?"},
       "loudness": -28,
       "items": [
-        {"id": "C9", "name": "Hızlı karıştırma, kupa", "file": "yerel/kaynak/freesound/541606.mp3", "start": 0.18, "end": 2.4, "fade_out": 0.05, "author": "D4XX", "license": "CC0", "link": "https://freesound.org/people/D4XX/sounds/541606/"},
-        {"id": "C10", "name": "Hızlı karıştırma, kahve kupası", "file": "yerel/kaynak/freesound/587044.mp3", "start": 2.15, "end": 4.5, "fade_out": 0.1, "author": "AntoineRomo", "license": "CC0", "link": "https://freesound.org/people/AntoineRomo/sounds/587044/"},
-        {"id": "C11", "name": "Hızlı ve hafif karıştırma", "file": "yerel/kaynak/freesound/560226.mp3", "start": 0.6, "end": 3.75, "fade_out": 0.1, "author": "DanaGarcia", "license": "CC0", "link": "https://freesound.org/people/DanaGarcia/sounds/560226/"},
-        {"id": "C12", "name": "Sakin karıştırma, kahve", "file": "yerel/kaynak/freesound/181716.mp3", "start": 1.65, "end": 4.95, "fade_out": 0.05, "author": "keweldog", "license": "CC0", "link": "https://freesound.org/people/keweldog/sounds/181716/"}
+        {"id": "C9", "name": {"tr": "Hızlı karıştırma, kupa", "en": "Fast stirring, mug"}, "file": "yerel/kaynak/freesound/541606.mp3", "start": 0.18, "end": 2.4, "fade_out": 0.05, "author": "D4XX", "license": "CC0", "link": "https://freesound.org/people/D4XX/sounds/541606/"},
+        {"id": "C10", "name": {"tr": "Hızlı karıştırma, kahve kupası", "en": "Fast stirring, coffee mug"}, "file": "yerel/kaynak/freesound/587044.mp3", "start": 2.15, "end": 4.5, "fade_out": 0.1, "author": "AntoineRomo", "license": "CC0", "link": "https://freesound.org/people/AntoineRomo/sounds/587044/"},
+        {"id": "C11", "name": {"tr": "Hızlı ve hafif karıştırma", "en": "Fast and light stirring"}, "file": "yerel/kaynak/freesound/560226.mp3", "start": 0.6, "end": 3.75, "fade_out": 0.1, "author": "DanaGarcia", "license": "CC0", "link": "https://freesound.org/people/DanaGarcia/sounds/560226/"},
+        {"id": "C12", "name": {"tr": "Sakin karıştırma, kahve", "en": "Calm stirring, coffee"}, "file": "yerel/kaynak/freesound/181716.mp3", "start": 1.65, "end": 4.95, "fade_out": 0.05, "author": "keweldog", "license": "CC0", "link": "https://freesound.org/people/keweldog/sounds/181716/"}
       ]
     }
   ]

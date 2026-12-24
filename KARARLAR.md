@@ -10,6 +10,11 @@ Kaynak, yapan ve linkler ilgili liste dosyasında.
 | Düğme | D1, D2, D4, D5, D7 | Gerçek kayıt. Kodla üretim denendi, "çok alakasız" bulundu |
 | Tahta kapı, kapanma | K5a, K6, K8 | Gerçek kayıt. Yankı gerekiyorsa hafif: 1,5 sn, güç 0,35 |
 | Tahta kapı, açılma | A2, A3 | Gerçek kayıt |
+| Bardağı tabağa koyma | B1, B2 | Gerçek kayıt |
+| Tavlada zar | Z4 | Gerçek kayıt. Aynı pakette 29 atış var, haller oradan yapılabilir |
+| Bozuk para | P1, P2, P3 | Gerçek kayıt |
+| Kasa | R1, R2, R3 | Gerçek kayıt (R3 başka eşyalarla yapılmış) |
+| Dükkân kapısı zili | L1 | Gerçek kayıt |
 
 ## 2. parça, 1. tur ([liste](listeler/parca2-tur1.json))
 
@@ -48,6 +53,26 @@ Kaynak, yapan ve linkler ilgili liste dosyasında.
 | K9 Tahta çarpma 1 | beğenilmedi | |
 | K10 Tahta çarpma 2 | beğenilmedi | Tam beğenilmedi |
 | K11 Kapı kapanması | beğenilmedi | Tam beğenilmedi |
+
+## 3. parça, 1. tur ([liste](listeler/parca3-tur1.json))
+
+| Ses | Karar | Neden |
+|---|---|---|
+| C1 Çay bardağı ve metal kaşık | karar yok | Fena değil, geliştirilebilir |
+| C2 Sonunda kaşık bırakılıyor | karar yok | Sondaki kaşık bırakma güzel, geri kalanı geliştirilebilir |
+| C3 Cam bardak, yavaş | karar yok | Alakasız, ineklere takılan çana benziyor |
+| B1 Fincan ve tabak | beğenildi | |
+| B2 Küçük fincan | beğenildi | |
+| B3 Kısa ve tiz tıkırtı | karar yok | Kararsız |
+| Z1, Z2 Gerçek tavla | karar yok | Zardan çok bilye sesine benziyor |
+| Z3 Tahta zar | karar yok | Geliştirilmeli |
+| Z4 İki zar yuvarlanıyor | beğenildi | |
+| P1 Bozukları bırakma | beğenildi | "Çok iyi bu" |
+| P2, P3 Düşen paralar | beğenildi | |
+| R1, R2, R3 Kasa | beğenildi | |
+| L1 Kısa zil | beğenildi | |
+| L2 Uzun zil | karar yok | Değiştirilmeli |
+| L3 Kapı ve zil | karar yok | Kapı açılma sesi zayıf |
 
 ## Lisans yüzünden elenenler
 

@@ -48,6 +48,18 @@ class ClipTests(TempFolder):
         self.assertLess(late, early / 100)
         np.testing.assert_allclose(add_reverb(dry, 1, 0)[:len(dry)], dry, atol=1e-12)
 
+    def test_long_fade_out_gets_quiet_slowly(self):
+        clip = make_clip({**self.part(0.1, 0.9), "fade_out": 0.4}, -20)[0]
+        full, half = (np.max(np.abs(clip[int(t * RATE):int((t + 0.01) * RATE)])) for t in (0.3, 0.6))
+        self.assertAlmostEqual(half / full, 0.5, delta=0.03)
+
+    def test_parts_play_one_after_another(self):
+        part = {**self.part(0.2, 0.4), "loudness": -20}
+        clip = make_clip({"id": "L1", "parts": [{**part, "at": 0}, {**part, "at": 0.5}]}, -20)[0]
+        self.assertEqual(len(clip), int(0.5 * RATE) + int(0.2 * RATE))
+        self.assertEqual(np.max(np.abs(clip[int(0.21 * RATE):int(0.49 * RATE)])), 0)
+        self.assertGreater(np.max(np.abs(clip[int(0.55 * RATE):])), 0)
+
     def test_says_when_part_is_empty_or_file_is_missing(self):
         with self.assertRaises(ValueError):
             make_clip(self.part(5, 6), -20)

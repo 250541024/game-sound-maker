@@ -133,7 +133,8 @@ def build_page(sound_list, folder):
                 facts.append("diğerlerinden kısık: sınıra takıldı")
             facts += find_problems(samples)
             # 48 kHz'e çevirmek düz tepeleri bozup patlamayı gizler, o yüzden asıl kayda da bak.
-            if "file" in item and is_clipped(load_any(item["file"], item.get("channel") or 0, rate=None)):
+            if any("file" in part and is_clipped(load_any(part["file"], part.get("channel") or 0, rate=None))
+                   for part in item.get("parts", [item])):
                 facts.append("asıl kayıtta patlama var")
             facts.append(f"{item['author']}, {item['license']}")
             print(f"{item['id']} {item['name']}: {' | '.join(facts)}")

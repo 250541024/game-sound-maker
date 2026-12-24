@@ -49,18 +49,30 @@ def add_reverb(samples, seconds, amount):
     return result
 
 
+def combine(parts):
+    """Hazır sesleri sırayla birleştirir. at: kaçıncı saniyede başlasın, loudness: kendi düzeyi."""
+    clips = [(int(part["at"] * RATE), make_clip(part, part["loudness"])[0]) for part in parts]
+    result = np.zeros(max(start + len(clip) for start, clip in clips))
+    for start, clip in clips:
+        result[start:start + len(clip)] += clip
+    return result
+
+
 def make_clip(item, target):
     """Listedeki bir sesi ayarlarına göre hazırlar, (ses, hedef düzeye ulaşıldı mı) döndürür."""
     if "synth" in item:
         samples = button(**item["synth"])
+    elif "parts" in item:
+        samples = combine(item["parts"])
     else:
         samples = load_any(item["file"], item.get("channel"))
         end = item.get("end")
         samples = samples[int(item.get("start", 0) * RATE):None if end is None else int(end * RATE)].copy()
-    if len(samples) < FADE_IN + FADE_OUT:
-        raise ValueError(f"{item['id']}: istenen aralıkta yeterli ses yok")
+    fade_out = int(item["fade_out"] * RATE) if "fade_out" in item else FADE_OUT
+    if len(samples) < FADE_IN + fade_out:
+        raise ValueError(f"{item.get('file')}: istenen aralıkta yeterli ses yok")
     samples[:FADE_IN] *= np.linspace(0, 1, FADE_IN)
-    samples[-FADE_OUT:] *= np.linspace(1, 0, FADE_OUT)
+    samples[-fade_out:] *= np.linspace(1, 0, fade_out)
     if "reverb" in item:
         samples = add_reverb(samples, **item["reverb"])
     return match_loudness(samples, target)

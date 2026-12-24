@@ -32,6 +32,12 @@ def is_clipped(samples):
     return False
 
 
+def brightness(samples):
+    """Parlaklık (Hz): sesin ağırlık merkezi. Boğuk seste düşük, tiz seste yüksektir."""
+    power = np.abs(np.fft.rfft(samples)) ** 2
+    return np.sum(power * np.fft.rfftfreq(len(samples), 1 / RATE)) / np.sum(power)
+
+
 def find_problems(samples):
     """Bulunan sorunların listesini döndürür. Liste boşsa sorun bulunmadı."""
     peak = np.max(np.abs(samples), initial=0)

@@ -1,0 +1,44 @@
+{
+  "title": "2. parça, 1. tur: düğme ve tahta kapı",
+  "groups": [
+    {
+      "name": "Düğme",
+      "question": "Bir oyun menüsünde bu düğmeye yüzlerce kez basılacak. Hangisi kulağını yormaz?",
+      "loudness": -28,
+      "items": [
+        {"id": "D1", "name": "Işık anahtarı", "file": "yerel/kaynak/freesound/257958.mp3", "start": 2.08, "end": 2.35, "author": "FillSoko", "license": "CC0", "link": "https://freesound.org/people/FillSoko/sounds/257958/"},
+        {"id": "D2", "name": "Sigorta anahtarı", "file": "yerel/kaynak/freesound/448394.mp3", "start": 0.5, "end": 0.95, "author": "LordForklift", "license": "CC0", "link": "https://freesound.org/people/LordForklift/sounds/448394/"},
+        {"id": "D3", "name": "Tahta parçadan menü tıkı", "file": "yerel/kaynak/freesound/342200.mp3", "author": "Christopherderp", "license": "CC0", "link": "https://freesound.org/people/Christopherderp/sounds/342200/"},
+        {"id": "D4", "name": "Basmalı anahtar", "file": "yerel/kaynak/freesound/556632.mp3", "start": 0.15, "end": 1.4, "author": "cookies+policy", "license": "CC0", "link": "https://freesound.org/people/cookies+policy/sounds/556632/"},
+        {"id": "D5", "name": "Kenney anahtar 16", "file": "yerel/kaynak/oga_kenney_51/switch16.wav", "start": 0.12, "author": "Kenney", "license": "CC0", "link": "https://opengameart.org/content/51-ui-sound-effects-buttons-switches-and-clicks"},
+        {"id": "D6", "name": "Kısa tık", "file": "yerel/kaynak/oga_Click_Clips/click73.wav", "start": 0.03, "author": "OwlishMedia", "license": "CC0", "link": "https://opengameart.org/content/87-clickety-clips"},
+        {"id": "D7", "name": "Tok, boğuk tık", "file": "yerel/kaynak/oga_Click_Clips/click71.wav", "start": 0.01, "author": "OwlishMedia", "license": "CC0", "link": "https://opengameart.org/content/87-clickety-clips"},
+        {"id": "D8", "name": "Parlak tık", "file": "yerel/kaynak/oga_10_clicks_and_switches/10 Clicks and Switches/click.2.ogg", "start": 0.02, "author": "StarNinjas", "license": "CC0", "link": "https://opengameart.org/content/10-clicks-and-switches"}
+      ]
+    },
+    {
+      "name": "Tahta kapı: kapanma",
+      "question": "Gözünü kapat: gerçek bir tahta kapı mı duyuyorsun?",
+      "loudness": -20,
+      "items": [
+        {"id": "K1", "name": "Eski tahta kapı", "file": "yerel/kaynak/freesound/814857.mp3", "start": 8.95, "end": 9.95, "author": "MorenaLuz", "license": "CC0", "link": "https://freesound.org/people/MorenaLuz/sounds/814857/"},
+        {"id": "K2", "name": "Gıcırdayıp çarpan kapı", "file": "yerel/kaynak/freesound/393800.mp3", "start": 6.28, "end": 8.05, "author": "HowardV", "license": "CC0", "link": "https://freesound.org/people/HowardV/sounds/393800/"},
+        {"id": "K3", "name": "Sertçe çarpılan kapı", "file": "yerel/kaynak/freesound/440644.mp3", "start": 0.05, "end": 1.4, "author": "SeanSecret", "license": "CC0", "link": "https://freesound.org/people/SeanSecret/sounds/440644/"},
+        {"id": "K4", "name": "Kısa ve tok kapı", "file": "yerel/kaynak/oga_kenney_50/OGG/doorClose_4.ogg", "author": "Kenney", "license": "CC0", "link": "https://opengameart.org/content/50-rpg-sound-effects"},
+        {"id": "K5", "name": "Yankılı kilise kapısı", "file": "yerel/kaynak/freesound/214307.mp3", "start": 7.65, "end": 9.75, "author": "lazymonk", "license": "CC0", "link": "https://freesound.org/people/lazymonk/sounds/214307/"},
+        {"id": "K6", "name": "Ev kapısı", "file": "yerel/kaynak/oga_door/door/door-07.flac", "author": "qubodup", "license": "CC0", "link": "https://opengameart.org/content/door-open-door-close"}
+      ]
+    },
+    {
+      "name": "Tahta kapı: açılma",
+      "question": "Gıcırtı doğal mı, yoksa rahatsız edici mi?",
+      "loudness": -25,
+      "items": [
+        {"id": "A1", "name": "Eski kapı, uzun gıcırtı", "file": "yerel/kaynak/freesound/814857.mp3", "start": 3.78, "end": 5.65, "author": "MorenaLuz", "license": "CC0", "link": "https://freesound.org/people/MorenaLuz/sounds/814857/"},
+        {"id": "A2", "name": "Kuru, tırtıklı gıcırtı", "file": "yerel/kaynak/freesound/393800.mp3", "start": 4.76, "end": 6.0, "author": "HowardV", "license": "CC0", "link": "https://freesound.org/people/HowardV/sounds/393800/"},
+        {"id": "A3", "name": "Kenney kapı açılma", "file": "yerel/kaynak/oga_kenney_50/OGG/doorOpen_1.ogg", "author": "Kenney", "license": "CC0", "link": "https://opengameart.org/content/50-rpg-sound-effects"},
+        {"id": "A4", "name": "Ev kapısı açılma", "file": "yerel/kaynak/oga_qubodup-DoorSet/qubodup-DoorSet/flac/qubodup-DoorOpen01.flac", "author": "qubodup", "license": "CC0", "link": "https://opengameart.org/content/door-open-door-close-set"}
+      ]
+    }
+  ]
+}

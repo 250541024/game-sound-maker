@@ -1,13 +1,14 @@
 import base64
 import re
 import unittest
+import wave
 
 import numpy as np
 
 from test_basics import TempFolder, beep
 
 from check import brightness, find_problems
-from clip import make_clip
+from clip import load_any, make_clip
 from loudness import loudness
 from page import build_page
 from wav import RATE, read_wav, write_wav
@@ -35,6 +36,17 @@ class ClipTests(TempFolder):
         with self.assertRaises(ValueError):
             make_clip(self.path.with_name("yok.wav"), -20)
 
+    def test_can_use_only_one_channel(self):
+        left = np.full(RATE, 8192, dtype="<i2")
+        with wave.open(str(self.path), "wb") as f:
+            f.setnchannels(2)
+            f.setsampwidth(2)
+            f.setframerate(RATE)
+            f.writeframes(np.column_stack([left, -left]).tobytes())  # sağ, solun tersi
+        self.assertEqual(np.max(np.abs(load_any(self.path))), 0)  # ortalama: birbirini siler
+        np.testing.assert_array_equal(load_any(self.path, channel=0), 0.25)
+        np.testing.assert_array_equal(load_any(self.path, channel=1), -0.25)
+
 
 class PageTests(TempFolder):
     def test_page_holds_the_same_audio_and_safe_text(self):
@@ -48,6 +60,14 @@ class PageTests(TempFolder):
         self.assertEqual(audio, (folder / "D1.wav").read_bytes())
         self.assertAlmostEqual(loudness(read_wav(folder / "D1.wav")[0]), -20, places=1)
         self.assertNotIn("<b>Tık", html)
+        self.assertNotIn("patlama", html)
+
+    def test_page_warns_about_clipped_recording(self):
+        write_wav(self.path, np.clip(beep(level=2), -1, 1))
+        item = {"id": "D1", "name": "Tık", "file": str(self.path), "author": "Ben", "license": "CC0"}
+        html = build_page({"title": "Deneme", "groups": [
+            {"name": "Düğme", "question": "?", "loudness": -20, "items": [item]}]}, self.path.parent / "sayfa")
+        self.assertIn("asıl kayıtta patlama var", html)
 
 
 class BrightnessTests(unittest.TestCase):

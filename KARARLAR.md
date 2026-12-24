@@ -23,6 +23,7 @@ başka kayıtla değiştirilir. Yankı sadece istenirse eklenir.
 | Düğme | D1, D2, D4, D5, D7 | Gerçek kayıt. Kodla üretim denendi, "çok alakasız" bulundu |
 | Tahta kapı, kapanma | K5a, K6, K11, K13 | Gerçek kayıt. Yankı gerekiyorsa hafif: 1,5 sn, güç 0,35 |
 | Kapalı kapıyı açma | A5 | Tek seferde kaydedilmiş gerçek kapı: kol, kilit, açılma |
+| Anahtar çevirme | S4 | Gerçek kayıt |
 | Aralık duran kapıyı açma | A2 | Gerçek kayıt. Kapalı kapı için uygun değil |
 | Bardağı tabağa veya masaya koyma | B1, B2, B7a, B7c | Gerçek kayıt |
 | Tavlada zar | Z4 | Gerçek kayıt. Aynı pakette 29 atış var, haller oradan yapılabilir |
@@ -30,7 +31,7 @@ başka kayıtla değiştirilir. Yankı sadece istenirse eklenir.
 | Kasa | R1, R2, R3 | Gerçek kayıt (R3 başka eşyalarla yapılmış) |
 | Dükkân kapısı zili | L1, L2a | Gerçek kayıt |
 | Dükkân kapısı ve zil | L4 (A3 + L1), L9 (A5 + L1) | İki kayıt arka arkaya. A3 tek başına beğenilmedi, zille birlikte beğenildi |
-| Çay karıştırma | C2, C2a, C2b (cam çay bardağı), C6 (seramik kupa, yavaş), C9, C10, C11 (hızlı) | Gerçek kayıt |
+| Çay karıştırma | C2, C2a, C2b (cam çay bardağı), C6 (seramik kupa, yavaş), C9, C10, C11, C13 (hızlı) | Gerçek kayıt |
 
 ## 4 farklı hal: onaylanan yöntem
 
@@ -196,6 +197,23 @@ başka kayıtla değiştirilir. Yankı sadece istenirse eklenir.
 | L9a | karar yok | Kol belli oluyor, kapının açılması duyulmuyor |
 | C9x4 Kupa | karar yok | Biraz daha geliştirilebilir |
 | C10x4, C11x4 | karar yok | Kaynakta kahve kupası ve kahve fincanı yazıyor, cam bardak gibi duyuluyor |
+
+## 3. parça, 9. tur ([liste](listeler/parca3-tur9.json))
+
+| Ses | Karar | Neden |
+|---|---|---|
+| M1, M2, M3 Zilli dükkân kapısı | karar yok | Zil sesi beğenilmedi (L1 zili beğenilmişti) |
+| M4 Camlı kapı | karar yok | Yüksek güvenlikli bir yere giriyormuş hissi veriyor |
+| N1 Kol | karar yok | Yeterince gerçekçi değil |
+| N2 Hafif oda kapısı | beğenilmedi | |
+| T4 Metal topuz | karar yok | Fena değil |
+| T5, T6 Topuz | karar yok | Çok beğenilmedi |
+| E1 Eski kapı | karar yok | Açılma sesi beğenilmedi |
+| E2 Eski kapı, belirgin gıcırtı | karar yok | |
+| S3, S5 Anahtar ve kapı | karar yok | Kapının açıldığı anlaşılmıyor |
+| S4 Anahtar bir kez dönüyor | beğenildi | |
+| C9b Kupa | karar yok | Fazla tok |
+| C13 Kahve fincanı | beğenildi | |
 
 ## Lisans yüzünden elenenler
 

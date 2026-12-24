@@ -8,10 +8,13 @@ import numpy as np
 from test_basics import TempFolder, beep
 
 from check import brightness, find_problems
-from clip import load_any, make_clip
+from clip import add_reverb, load_any, make_clip
 from loudness import loudness
 from page import build_page
 from wav import RATE, read_wav, write_wav
+
+
+BUTTON = {"tones": [[400, 1, 15]], "noise": 0.3, "noise_ms": 2}
 
 
 class ClipTests(TempFolder):
@@ -19,22 +22,37 @@ class ClipTests(TempFolder):
         super().setUp()
         write_wav(self.path, beep(seconds=1))
 
+    def part(self, start, end):
+        return {"id": "D1", "file": str(self.path), "start": start, "end": end}
+
     def test_cuts_the_asked_part_cleanly(self):
-        clip, reached = make_clip(self.path, -20, 0.2, 0.5)
+        clip, reached = make_clip(self.part(0.2, 0.5), -20)
         self.assertEqual(len(clip), int(0.3 * RATE))
         self.assertEqual(find_problems(clip), [])
         self.assertTrue(reached)
         self.assertAlmostEqual(loudness(clip), -20, places=3)
 
     def test_same_settings_give_same_sound(self):
-        first, second = (make_clip(self.path, -20, 0.2, 0.5)[0] for _ in range(2))
-        np.testing.assert_array_equal(first, second)
+        reverb = {"seconds": 0.5, "amount": 0.5}
+        for item in ({**self.part(0.2, 0.5), "reverb": reverb}, {"id": "S1", "synth": BUTTON}):
+            first, second = (make_clip(item, -20)[0] for _ in range(2))
+            np.testing.assert_array_equal(first, second)
+            self.assertEqual(find_problems(first), [])
+
+    def test_reverb_continues_after_the_sound_and_fades(self):
+        dry = make_clip(self.part(0.2, 0.5), -20)[0]
+        wet = add_reverb(dry, 1, 0.5)
+        tail = wet[len(dry):]
+        early, late = (np.sqrt(np.mean(part**2)) for part in (tail[:4800], tail[-4800:]))
+        self.assertGreater(early, 0)
+        self.assertLess(late, early / 100)
+        np.testing.assert_allclose(add_reverb(dry, 1, 0)[:len(dry)], dry, atol=1e-12)
 
     def test_says_when_part_is_empty_or_file_is_missing(self):
         with self.assertRaises(ValueError):
-            make_clip(self.path, -20, 5, 6)
+            make_clip(self.part(5, 6), -20)
         with self.assertRaises(ValueError):
-            make_clip(self.path.with_name("yok.wav"), -20)
+            make_clip({"id": "D1", "file": "yok.wav"}, -20)
 
     def test_can_use_only_one_channel(self):
         left = np.full(RATE, 8192, dtype="<i2")

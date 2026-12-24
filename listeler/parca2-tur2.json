@@ -1,0 +1,45 @@
+{
+  "title": "2. parça, 2. tur: düğme ve tahta kapı",
+  "groups": [
+    {
+      "name": "Düğme: kayıt mı, kod mu?",
+      "question": "D7 ve D5'i beğenmiştin. Kodla yapılanlar onların yanında iyi duruyor mu?",
+      "loudness": -28,
+      "items": [
+        {"id": "D7", "name": "Beğendiğin tok düğme (hedef)", "file": "yerel/kaynak/oga_Click_Clips/click71.wav", "start": 0.01, "author": "OwlishMedia", "license": "CC0", "link": "https://opengameart.org/content/87-clickety-clips"},
+        {"id": "S1", "name": "Tok düğme, kodla yapıldı", "synth": {"tones": [[170, 0.7, 18], [420, 1, 14], [950, 0.6, 8]], "noise": 0.6, "noise_ms": 1.5}, "author": "GameSoundMaker", "license": "kodla üretildi"},
+        {"id": "D5", "name": "Beğendiğin parlak düğme (hedef)", "file": "yerel/kaynak/oga_kenney_51/switch16.wav", "start": 0.12, "author": "Kenney", "license": "CC0", "link": "https://opengameart.org/content/51-ui-sound-effects-buttons-switches-and-clicks"},
+        {"id": "S2", "name": "Parlak düğme, kodla yapıldı", "synth": {"tones": [[500, 0.5, 15], [1400, 0.3, 9], [3100, 0.6, 6], [5200, 0.7, 5], [8000, 0.4, 4]], "noise": 1.2, "noise_ms": 2}, "author": "GameSoundMaker", "license": "kodla üretildi"}
+      ]
+    },
+    {
+      "name": "Kilise kapısı: ne kadar yankı?",
+      "question": "K5 için 'biraz daha yankılı olabilir' demiştin. Hangisi en doğalı?",
+      "loudness": -20,
+      "items": [
+        {"id": "K5", "name": "Önceki hali", "file": "yerel/kaynak/freesound/214307__lazymonk__opening-and-closing-a-big-old-door.wav", "start": 7.65, "end": 9.75, "author": "lazymonk", "license": "CC0", "link": "https://freesound.org/people/lazymonk/sounds/214307/"},
+        {"id": "K5a", "name": "Biraz daha yankılı", "file": "yerel/kaynak/freesound/214307__lazymonk__opening-and-closing-a-big-old-door.wav", "start": 7.65, "end": 9.75, "reverb": {"seconds": 1.5, "amount": 0.35}, "author": "lazymonk", "license": "CC0", "link": "https://freesound.org/people/lazymonk/sounds/214307/"},
+        {"id": "K5b", "name": "Çok daha yankılı", "file": "yerel/kaynak/freesound/214307__lazymonk__opening-and-closing-a-big-old-door.wav", "start": 7.65, "end": 9.75, "reverb": {"seconds": 2.5, "amount": 0.7}, "author": "lazymonk", "license": "CC0", "link": "https://freesound.org/people/lazymonk/sounds/214307/"}
+      ]
+    },
+    {
+      "name": "Gıcırdayan kapı: daha yumuşak kapanış",
+      "question": "K2'nin gıcırtısı iyiydi, çarpması kötüydü. Aynı kapının daha hafif kapandığı iki an:",
+      "loudness": -20,
+      "items": [
+        {"id": "K7", "name": "Gıcırtısız, hafif kapanış", "file": "yerel/kaynak/freesound/393800__howardv__short-creaks-creek-creaky-door-open-close.wav", "start": 2.08, "end": 3.05, "author": "HowardV", "license": "CC0", "link": "https://freesound.org/people/HowardV/sounds/393800/"},
+        {"id": "K8", "name": "Gıcırtılı, hafif kapanış", "file": "yerel/kaynak/freesound/393800__howardv__short-creaks-creek-creaky-door-open-close.wav", "start": 3.28, "end": 4.65, "author": "HowardV", "license": "CC0", "link": "https://freesound.org/people/HowardV/sounds/393800/"}
+      ]
+    },
+    {
+      "name": "Sert çarpma: K3'ün yerine",
+      "question": "K3'ün kaydı bozuktu. Sinirle çarpılan bir tahta kapı gibi mi?",
+      "loudness": -23.5,
+      "items": [
+        {"id": "K9", "name": "Tahta çarpma 1", "file": "yerel/kaynak/oga_100-CC0-wood-metal-SFX/wood_slam_02.ogg", "author": "rubberduck", "license": "CC0", "link": "https://opengameart.org/content/100-cc0-metal-and-wood-sfx"},
+        {"id": "K10", "name": "Tahta çarpma 2, daha tok", "file": "yerel/kaynak/oga_100-CC0-wood-metal-SFX/wood_slam_04.ogg", "author": "rubberduck", "license": "CC0", "link": "https://opengameart.org/content/100-cc0-metal-and-wood-sfx"},
+        {"id": "K11", "name": "Kapı kapanması", "file": "yerel/kaynak/oga_qubodup-DoorSet/qubodup-DoorSet/flac/qubodup-DoorClose01.flac", "end": 0.8, "author": "qubodup", "license": "CC0", "link": "https://opengameart.org/content/door-open-door-close-set"}
+      ]
+    }
+  ]
+}

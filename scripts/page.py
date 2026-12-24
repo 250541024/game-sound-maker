@@ -123,8 +123,7 @@ def build_page(sound_list, folder):
     for group in sound_list["groups"]:
         parts = [f"<h2>{escape(group['name'])}</h2>\n<p>{escape(group['question'])}</p>"]
         for item in group["items"]:
-            samples, reached = make_clip(item["file"], group["loudness"], item.get("start", 0),
-                                         item.get("end"), item.get("channel"))
+            samples, reached = make_clip(item, group["loudness"])
             path = folder / f"{item['id']}.wav"
             write_wav(path, samples)
 
@@ -134,7 +133,7 @@ def build_page(sound_list, folder):
                 facts.append("diğerlerinden kısık: sınıra takıldı")
             facts += find_problems(samples)
             # 48 kHz'e çevirmek düz tepeleri bozup patlamayı gizler, o yüzden asıl kayda da bak.
-            if is_clipped(load_any(item["file"], item.get("channel") or 0, rate=None)):
+            if "file" in item and is_clipped(load_any(item["file"], item.get("channel") or 0, rate=None)):
                 facts.append("asıl kayıtta patlama var")
             facts.append(f"{item['author']}, {item['license']}")
             print(f"{item['id']} {item['name']}: {' | '.join(facts)}")

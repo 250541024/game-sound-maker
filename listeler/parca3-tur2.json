@@ -4,7 +4,7 @@
     {
       "name": "Tavlada zar",
       "question": "Zarlar bilye gibi gelmişti. Bunlar gerçek zar gibi mi?",
-      "loudness": -29,
+      "loudness": -29.5,
       "items": [
         {"id": "T1", "name": "Tahtaya tek zar atma", "file": "yerel/kaynak/freesound/558204.mp3", "start": 0.26, "end": 1.34, "author": "jakubp.jp", "license": "CC0", "link": "https://freesound.org/people/jakubp.jp/sounds/558204/"},
         {"id": "T2", "name": "Tahta masada yuvarlanan zar", "file": "yerel/kaynak/freesound/485950.mp3", "start": 0.38, "end": 2.5, "author": "aunrea", "license": "CC0", "link": "https://freesound.org/people/aunrea/sounds/485950/"},

@@ -13,6 +13,8 @@ başka kayıtla değiştirilir. Yankı sadece istenirse eklenir.
 - İki farklı kapının kaydı birleştirilmez, aynı kapıdan gelmediği anlaşılıyor.
 - Açılma sesi tok bir "pat" ile başlamaz ve bitmez, yoksa kapanma gibi duyuluyor.
 - Önce kol ya da kilit, sonra menteşe duyulur. Hepsi tek seferde kaydedilmiş olmalı.
+- Kapı çeşitleri ayrı seslerdir: çekme kolu (dükkân, kilit ve kol sesi yok, itme ve zil var), kol (oda),
+  topuz (eski ev), anahtar (kilitli kapı). Kaynakta kolun çeşidi yazmıyorsa ad uydurulmaz.
 
 ## Onaylanan sesler
 

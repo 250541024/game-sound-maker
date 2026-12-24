@@ -1,0 +1,63 @@
+{
+  "title": "3. parça, 9. tur: dört çeşit kapı",
+  "groups": [
+    {
+      "name": "Çekme kollu dükkân kapısı",
+      "question": "İtip giriyorsun: kol ve tık yok. Kapı ve zil aynı kayıtta. Dükkâna giriyor gibi mi?",
+      "loudness": -28,
+      "items": [
+        {"id": "M1", "name": "Kapı açılıyor, zil çalıyor", "file": "yerel/kaynak/freesound/506817.mp3", "start": 0.2, "end": 1.95, "fade_out": 0.1, "author": "BPlayers", "license": "CC0", "link": "https://freesound.org/people/BPlayers/sounds/506817/"},
+        {"id": "M2", "name": "Aynı kapı kapanıyor, zil çalıyor", "file": "yerel/kaynak/freesound/506817.mp3", "start": 3.95, "end": 5.3, "fade_out": 0.1, "author": "BPlayers", "license": "CC0", "link": "https://freesound.org/people/BPlayers/sounds/506817/"},
+        {"id": "M3", "name": "İpte asılı zil, kapı sallandıkça çalıyor", "file": "yerel/kaynak/freesound/325191.mp3", "start": 3.17, "end": 4.2, "fade_out": 0.2, "author": "EpicWizard", "license": "CC0", "link": "https://freesound.org/people/EpicWizard/sounds/325191/"},
+        {"id": "M4", "name": "Zilsiz, camlı kapı açılıyor", "file": "yerel/kaynak/freesound/125529.mp3", "start": 0.2, "end": 2.8, "fade_out": 0.2, "author": "krissyeliot", "license": "CC0", "link": "https://freesound.org/people/krissyeliot/sounds/125529/"}
+      ]
+    },
+    {
+      "name": "Kollu kapı (oda kapısı)",
+      "question": "Aşağı bastırılan kol. Kapı kolu gibi duyuluyor mu, açıldığı anlaşılıyor mu?",
+      "loudness": -27,
+      "items": [
+        {"id": "N1", "name": "Sadece kol: bastırıp bırakma", "file": "yerel/kaynak/freesound/445802.mp3", "start": 0.03, "end": 1.05, "fade_out": 0.05, "author": "Sudd", "license": "CC0", "link": "https://freesound.org/people/Sudd/sounds/445802/"},
+        {"id": "N2", "name": "Hafif oda kapısı açılıyor (kaynakta kol çeşidi yazmıyor)", "file": "yerel/kaynak/freesound/153558.mp3", "start": 0, "end": 1.75, "fade_out": 0.2, "author": "SpliceSound", "license": "CC0", "link": "https://freesound.org/people/SpliceSound/sounds/153558/"}
+      ]
+    },
+    {
+      "name": "Topuzlu kapı",
+      "question": "Elle çevrilen yuvarlak topuz. Topuz dönüp kapı açılıyor gibi mi?",
+      "loudness": -26,
+      "items": [
+        {"id": "T4", "name": "Büyük kapı, metal topuz", "file": "yerel/kaynak/freesound/15419.mp3", "start": 0.4, "end": 1.5, "fade_out": 0.1, "author": "pagancow", "license": "CC0", "link": "https://freesound.org/people/pagancow/sounds/15419/"},
+        {"id": "T5", "name": "Dolap kapısı topuzu", "file": "yerel/kaynak/freesound/251990.mp3", "start": 0.07, "end": 1.2, "fade_out": 0.1, "author": "beansqueso31", "license": "CC0", "link": "https://freesound.org/people/beansqueso31/sounds/251990/"},
+        {"id": "T6", "name": "Ev kapısı topuzu", "file": "yerel/kaynak/freesound/451139.mp3", "start": 0.08, "end": 1.35, "fade_out": 0.15, "author": "kyles", "license": "CC0", "link": "https://freesound.org/people/kyles/sounds/451139/"}
+      ]
+    },
+    {
+      "name": "Eski, gıcırtılı kapı",
+      "question": "Kapının ayrılması ve gıcırtısı tek kayıtta. Kapının açıldığı anlaşılıyor mu?",
+      "loudness": -27,
+      "items": [
+        {"id": "E1", "name": "Olduğu gibi", "file": "yerel/kaynak/freesound/216881.mp3", "start": 0.35, "end": 2.3, "fade_out": 0.2, "author": "CastIronCarousel", "license": "CC0", "link": "https://freesound.org/people/CastIronCarousel/sounds/216881/"},
+        {"id": "E2", "name": "Aynı kapı, gıcırtı daha belirgin", "author": "CastIronCarousel", "license": "CC0", "link": "https://freesound.org/people/CastIronCarousel/sounds/216881/", "parts": [{"at": 0, "file": "yerel/kaynak/freesound/216881.mp3", "start": 0.35, "end": 0.83, "fade_out": 0.01, "loudness": -27}, {"at": 0.47, "file": "yerel/kaynak/freesound/216881.mp3", "start": 0.82, "end": 2.3, "fade_out": 0.2, "loudness": -28.7}]}
+      ]
+    },
+    {
+      "name": "Anahtarla kilit açma",
+      "question": "S1'in yerine üç yeni kayıt. Hangisi en iyisi?",
+      "loudness": -27,
+      "items": [
+        {"id": "S3", "name": "Kapı anahtarla açılıyor", "file": "yerel/kaynak/freesound/147347.mp3", "start": 0, "end": 2.3, "fade_out": 0.05, "author": "fuzzpapi", "license": "CC0", "link": "https://freesound.org/people/fuzzpapi/sounds/147347/"},
+        {"id": "S4", "name": "Anahtar bir kez dönüyor, kısa", "file": "yerel/kaynak/freesound/418846.mp3", "start": 0.2, "end": 0.62, "fade_out": 0.05, "author": "KieranKeegan", "license": "CC0", "link": "https://freesound.org/people/KieranKeegan/sounds/418846/"},
+        {"id": "S5", "name": "Daire kapısı, anahtarlık şıngırtısıyla", "file": "yerel/kaynak/freesound/208805.mp3", "start": 0.25, "end": 2.0, "fade_out": 0.1, "author": "Buldfot", "license": "CC0", "link": "https://freesound.org/people/Buldfot/sounds/208805/"}
+      ]
+    },
+    {
+      "name": "Hızlı karıştırma, kupa",
+      "question": "C9 biraz daha iyi olabilir demiştin. Hangisi daha iyi?",
+      "loudness": -28,
+      "items": [
+        {"id": "C9b", "name": "C9 ile aynı kupa, başka yeri", "file": "yerel/kaynak/freesound/541606.mp3", "start": 2.95, "end": 5.1, "fade_out": 0.05, "author": "D4XX", "license": "CC0", "link": "https://freesound.org/people/D4XX/sounds/541606/"},
+        {"id": "C13", "name": "Başka kayıt: kahve fincanı", "file": "yerel/kaynak/freesound/239006.mp3", "start": 0.35, "end": 1.78, "fade_out": 0.1, "author": "squashy555", "license": "CC0", "link": "https://freesound.org/people/squashy555/sounds/239006/"}
+      ]
+    }
+  ]
+}

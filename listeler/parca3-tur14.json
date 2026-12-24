@@ -1,0 +1,61 @@
+{
+  "title": {"tr": "3. parça, 14. tur: kapı ve kilitlerin son seçimi", "en": "Part 3, round 14: final choice of doors and locks"},
+  "groups": [
+    {
+      "name": {"tr": "Dükkân kapısı: daha kısa gıcırtı", "en": "Shop door: shorter creak"},
+      "question": {"tr": "L13'ün gıcırtısı kısaldı ve çok az toklaştı. Seçtiğini zilsiz oda kapısında da kullanacağım. Hangisi?", "en": "The L13 creak is shorter and very slightly deeper. I will also use the one you choose for the interior door, without the bell. Which one?"},
+      "loudness": -28,
+      "items": [
+        {"id": "L14", "name": {"tr": "Kısa gıcırtı", "en": "Short creak"}, "parts": [{"at": 0, "file": "yerel/kaynak/freesound/557198.mp3", "start": 30.6, "end": 31.35, "fade_out": 0.25, "loudness": -26, "fade_in": 0.1, "speed": 0.96}, {"at": 0.4, "file": "yerel/kaynak/freesound/494565.mp3", "start": 0.25, "end": 1.35, "loudness": -22}], "author": "ValentinPetiteau, 775noise", "license": "CC0", "link": "https://freesound.org/people/ValentinPetiteau/sounds/557198/ , https://freesound.org/people/775noise/sounds/494565/"},
+        {"id": "L15", "name": {"tr": "Orta uzunlukta gıcırtı", "en": "Medium creak"}, "parts": [{"at": 0, "file": "yerel/kaynak/freesound/557198.mp3", "start": 30.6, "end": 31.7, "fade_out": 0.3, "loudness": -26, "fade_in": 0.1, "speed": 0.96}, {"at": 0.5, "file": "yerel/kaynak/freesound/494565.mp3", "start": 0.25, "end": 1.35, "loudness": -22}], "author": "ValentinPetiteau, 775noise", "license": "CC0", "link": "https://freesound.org/people/ValentinPetiteau/sounds/557198/ , https://freesound.org/people/775noise/sounds/494565/"}
+      ]
+    },
+    {
+      "name": {"tr": "Aşağı bastırılan kol: son seçim", "en": "Lever handle: final choice"},
+      "question": {"tr": "N5'i 'baya beğenmiştin', N7 için 'fena değil' dedin. Hangisi pakete girsin?", "en": "You liked N5 a lot and said N7 was not bad. Which one should go into the pack?"},
+      "loudness": -27,
+      "items": [
+        {"id": "N5", "name": {"tr": "Eski oda kapısı: kol, tık, hafif gıcırtı", "en": "Old interior door: handle, click, light creak"}, "file": "yerel/kaynak/freesound/717884.mp3", "start": 0.85, "end": 2.95, "fade_out": 0.15, "author": "TRP", "license": "CC0", "link": "https://freesound.org/people/TRP/sounds/717884/"},
+        {"id": "N7", "name": {"tr": "Bas ve bırak, birinci", "en": "Press and release, first"}, "file": "yerel/kaynak/freesound/717884.mp3", "start": 37.25, "end": 38.3, "fade_out": 0.1, "author": "TRP", "license": "CC0", "link": "https://freesound.org/people/TRP/sounds/717884/"}
+      ]
+    },
+    {
+      "name": {"tr": "Topuz: yeni kayıt", "en": "Knob: new recording"},
+      "question": {"tr": "Yankısız, yeni bir kayıt. Kaynağında topuz yazıyor. Topuz çevriliyor gibi mi?", "en": "A new recording without echo. The source says doorknob. Does it sound like a knob being turned?"},
+      "loudness": -27,
+      "items": [
+        {"id": "T10", "name": {"tr": "Topuz hızlıca çevriliyor", "en": "Knob turned quickly"}, "file": "yerel/kaynak/freesound/451858.mp3", "start": 7.88, "end": 8.85, "fade_out": 0.1, "author": "kyles", "license": "CC0", "link": "https://freesound.org/people/kyles/sounds/451858/"},
+        {"id": "T11", "name": {"tr": "Topuz çevriliyor, sonra bırakılıyor", "en": "Knob turned, then released"}, "file": "yerel/kaynak/freesound/451858.mp3", "start": 2.55, "end": 3.85, "fade_out": 0.1, "author": "kyles", "license": "CC0", "link": "https://freesound.org/people/kyles/sounds/451858/"}
+      ]
+    },
+    {
+      "name": {"tr": "Sürgülü kilit: yeni kayıtlar", "en": "Deadbolt: new recordings"},
+      "question": {"tr": "S10'un kaydında uğultu vardı, ikisi de başka kayıt. Hangisi daha iyi?", "en": "The S10 recording had a low hum, these are two other recordings. Which one is better?"},
+      "loudness": -27,
+      "items": [
+        {"id": "S11", "name": {"tr": "Ahşap kapıda metal sürgü", "en": "Metal deadbolt on a wooden door"}, "file": "yerel/kaynak/freesound/537740.mp3", "start": 4.0, "end": 4.52, "fade_out": 0.05, "author": "steeltowngaming", "license": "CC0", "link": "https://freesound.org/people/steeltowngaming/sounds/537740/"},
+        {"id": "S12", "name": {"tr": "Hafif metal sürgü açılıyor", "en": "Light metal deadbolt opens"}, "file": "yerel/kaynak/freesound/873133.mp3", "start": 0.72, "end": 1.2, "fade_out": 0.05, "author": "loganzsound", "license": "CC0", "link": "https://freesound.org/people/loganzsound/sounds/873133/"}
+      ]
+    },
+    {
+      "name": {"tr": "Kilitli kapı", "en": "Locked door"},
+      "question": {"tr": "Beğendiğin iki sesin 4 hali ve aynı paketten kilitleme sesi. Bozuk ya da yapay duran var mı?", "en": "4 variants of the two sounds you liked, and a locking sound from the same pack. Does any of them sound broken or artificial?"},
+      "loudness": -27,
+      "items": [
+        {"id": "Y1x4", "name": {"tr": "4 hal: kilit açılıyor", "en": "4 variants: lock opens"}, "file": "yerel/kaynak/oga_door_lock/DoorLockSounds/UnlockDoor.wav", "variants": [{}, {"speed": 0.94, "quieter": 1}, {"speed": 1.06}, {"speed": 0.97, "quieter": 0.5}], "author": "Cough-E", "license": "CC0", "link": "https://opengameart.org/content/door-lock-sounds"},
+        {"id": "Y3x4", "name": {"tr": "4 hal: kilitli kapının kolunu zorlama", "en": "4 variants: trying the handle of a locked door"}, "file": "yerel/kaynak/oga_door_lock/DoorLockSounds/LockedDoorHandleJiggle.wav", "variants": [{}, {"speed": 0.94, "quieter": 1}, {"speed": 1.06}, {"speed": 0.97, "quieter": 0.5}], "author": "Cough-E", "license": "CC0", "link": "https://opengameart.org/content/door-lock-sounds"},
+        {"id": "Y4", "name": {"tr": "Kapı kilitleniyor", "en": "Door gets locked"}, "file": "yerel/kaynak/oga_door_lock/DoorLockSounds/DoorLock.wav", "author": "Cough-E", "license": "CC0", "link": "https://opengameart.org/content/door-lock-sounds"}
+      ]
+    },
+    {
+      "name": {"tr": "Yeni adlarıyla", "en": "With their new names"},
+      "question": {"tr": "Bunları senin duyduğun gibi adlandırdım. Bu adla oyuna koyar mısın?", "en": "I named these after what you heard. Would you put them in a game with these names?"},
+      "loudness": -27,
+      "items": [
+        {"id": "X15a", "name": {"tr": "Anahtar şıngırtısı", "en": "Keys jingling"}, "file": "yerel/kaynak/oga_202_more/Keys, Locks, Door/Key_Lock_Door_15.wav", "author": "OwlishMedia", "license": "CC0", "link": "https://opengameart.org/content/202-more-sound-effects"},
+        {"id": "X38a", "name": {"tr": "Anahtarı masaya bırakma", "en": "Putting keys down on a table"}, "file": "yerel/kaynak/oga_202_more/Keys, Locks, Door/Key_Lock_Door_38.wav", "author": "OwlishMedia", "license": "CC0", "link": "https://opengameart.org/content/202-more-sound-effects"},
+        {"id": "X48a", "name": {"tr": "Çelik kapı kapanıyor", "en": "Steel door closing"}, "file": "yerel/kaynak/oga_202_more/Keys, Locks, Door/Key_Lock_Door_48.wav", "author": "OwlishMedia", "license": "CC0", "link": "https://opengameart.org/content/202-more-sound-effects"}
+      ]
+    }
+  ]
+}

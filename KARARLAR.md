@@ -35,6 +35,8 @@ başka kayıtla değiştirilir. Yankı sadece istenirse eklenir.
 | Tahta kapı, kapanma | K5a, K6, K11, K13 | Gerçek kayıt. Yankı gerekiyorsa hafif: 1,5 sn, güç 0,35 |
 | Kapalı kapıyı açma | A5 | Tek seferde kaydedilmiş gerçek kapı: kol, kilit, açılma |
 | Anahtar çevirme | S4 | Gerçek kayıt |
+| Kilit açma | Y1 | Gerçek kayıt |
+| Kilitli kapının kolunu zorlama | Y3 | Gerçek kayıt |
 | Aralık duran kapıyı açma | A2 | Gerçek kayıt. Kapalı kapı için uygun değil |
 | Bardağı tabağa veya masaya koyma | B1, B2, B7a, B7c | Gerçek kayıt |
 | Tavlada zar | Z4 | Gerçek kayıt. Aynı pakette 29 atış var, haller oradan yapılabilir |
@@ -251,6 +253,36 @@ başka kayıtla değiştirilir. Yankı sadece istenirse eklenir.
 | N6a Aralık oda kapısı | karar yok | Gıcırtının başı iyileştirilmeli |
 | S7 Anahtar giriyor ve dönüyor | karar yok | İki sesi de beğenilmedi |
 | S8 Ağır kilit | karar yok | Daha iyi ama geliştirilmeli |
+
+## 3. parça, 12. tur ([liste](listeler/parca3-tur12.json))
+
+| Ses | Karar | Neden |
+|---|---|---|
+| L11a, L12 Dükkân kapısı | karar yok | Not yazılmadı |
+| L13, N6c Daha dolgun gıcırtı | karar yok | Bu gıcırtı daha güzel. Biraz uzun, çok az da tok olmalı |
+| N6b Başı yumuşak giren gıcırtı | karar yok | Not yazılmadı |
+| N7 Bas ve bırak, birinci | karar yok | Fena değil |
+| N8 Bas ve bırak, ikinci | karar yok | Not yazılmadı |
+| T7 Topuz çevriliyor | karar yok | Yankılı bir yerde çevriliyor gibi |
+| T8 Topuz, çok kısa | karar yok | O kadar kısa ki anlaşılmıyor |
+| T9 Eski topuz, yaylı | karar yok | Çok kötü değil, daha gerçekçi olmalı |
+| S9 Anahtarla kilit açma | karar yok | Anahtar sesine hiç benzemiyor |
+| S10 Sürgülü kilit | karar yok | Biraz daha iyi olmalı |
+
+## 3. parça, 13. tur ([liste](listeler/parca3-tur13.json))
+
+| Ses | Karar | Neden |
+|---|---|---|
+| Y1 Kilit açılıyor | beğenildi | |
+| Y2 Kapı açılıyor, kısa | beğenilmedi | Kilit açma sesi gibi |
+| Y3 Kilitli kapının kolunu zorlama | beğenildi | |
+| X03 | karar yok | Topuz sesi mi, belli değil |
+| X26, X42, X47 | karar yok | Ne sesi olduğu anlaşılmıyor |
+| X28 | karar yok | Anahtarlı bir ses, ne olduğu tam anlaşılmıyor |
+| X48 | karar yok | Çelik kapının kapanmasına benziyor |
+| X01 | karar yok | Çevirme sesi fena değil, anahtarın takıldığı anlaşılmıyor |
+| X15 | karar yok | Kapı sesi yok, sadece anahtar sesi |
+| X38 | karar yok | Anahtarı masaya bırakma gibi |
 
 ## Lisans yüzünden elenenler
 

@@ -35,6 +35,8 @@ decorated with effects, it is replaced with another recording. Echo is added onl
 | Wooden door, closing | K5a, K6, K11, K13 | Real recording. If echo is needed, keep it light: 1.5 s, amount 0.35 |
 | Opening a closed door | A5 | A real door recorded in one take: handle, lock, opening |
 | Turning a key | S4 | Real recording |
+| Unlocking | Y1 | Real recording |
+| Trying the handle of a locked door | Y3 | Real recording |
 | Opening a door left ajar | A2 | Real recording. Not suitable for a closed door |
 | Putting a glass on a saucer or table | B1, B2, B7a, B7c | Real recording |
 | Dice in backgammon | Z4 | Real recording. The same pack has 29 rolls, variants can come from there |
@@ -251,6 +253,36 @@ decorated with effects, it is replaced with another recording. Echo is added onl
 | N6a Interior door left ajar | no decision | The start of the creak needs improvement |
 | S7 Key goes in and turns | no decision | Neither of its two sounds was liked |
 | S8 Heavy lock | no decision | Better, but needs improvement |
+
+## Part 3, round 12 ([list](listeler/parca3-tur12.json))
+
+| Sound | Decision | Reason |
+|---|---|---|
+| L11a, L12 Shop door | no decision | No note was written |
+| L13, N6c Fuller creak | no decision | This creak is nicer. It is a bit long and should be very slightly deeper |
+| N6b Creak with a soft start | no decision | No note was written |
+| N7 Press and release, first | no decision | Not bad |
+| N8 Press and release, second | no decision | No note was written |
+| T7 Knob turns | no decision | Sounds like it is turned in a place with echo |
+| T8 Knob, very short | no decision | So short that it is not clear |
+| T9 Old knob, with a spring | no decision | Not very bad, should be more realistic |
+| S9 Unlocking with a key | no decision | Does not sound like a key at all |
+| S10 Deadbolt | no decision | Should be a bit better |
+
+## Part 3, round 13 ([list](listeler/parca3-tur13.json))
+
+| Sound | Decision | Reason |
+|---|---|---|
+| Y1 Lock opens | liked | |
+| Y2 Door opens, short | disliked | Sounds like unlocking |
+| Y3 Trying the handle of a locked door | liked | |
+| X03 | no decision | Maybe a knob, not clear |
+| X26, X42, X47 | no decision | Could not tell what sound it is |
+| X28 | no decision | Something with keys, not fully clear what it is |
+| X48 | no decision | Sounds like a steel door closing |
+| X01 | no decision | The turning is not bad, cannot tell that the key goes in |
+| X15 | no decision | No door sound, only keys |
+| X38 | no decision | Sounds like keys put down on a table |
 
 ## Rejected because of the license
 

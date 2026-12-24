@@ -6,7 +6,7 @@ The recordings that the approved sounds are made from. All of them are [CC0 1.0]
 you can use them in commercial games, change them and share them. Giving credit is not required,
 we name the authors to thank them.
 
-The licenses were checked on the recordings' own pages on 24 December 2026.
+The licenses were checked on the recordings' own pages on 24-25 December 2026.
 The recordings were cut, their loudness was adjusted and some were joined.
 
 ## Buttons
@@ -30,6 +30,8 @@ The recordings were cut, their loudness was adjusted and some were joined.
 | A5, L9 | Opening a closed door | [Open Door #1](https://freesound.org/people/BenjaminNelan/sounds/321086/) | BenjaminNelan |
 | A2 | Opening a door left ajar | [short creaks creek creaky door open close.wav](https://freesound.org/people/HowardV/sounds/393800/) | HowardV |
 | S4 | Key turning | [Key Twist in lock](https://freesound.org/people/KieranKeegan/sounds/418846/) | KieranKeegan |
+| Y1 | Unlocking | [Door Lock Sounds](https://opengameart.org/content/door-lock-sounds) | Cough-E |
+| Y3 | Trying the handle of a locked door | [Door Lock Sounds](https://opengameart.org/content/door-lock-sounds) | Cough-E |
 | L4 | Opening a shop door | [50 RPG sound effects](https://opengameart.org/content/50-rpg-sound-effects) | Kenney |
 | L11a | Opening a shop door with a pull handle | [Squeaky interior wooden door 1.WAV](https://freesound.org/people/ValentinPetiteau/sounds/557198/) | ValentinPetiteau |
 | L1, L4, L9, L11a | Shop door bell | [Shop door bell.wav](https://freesound.org/people/775noise/sounds/494565/) | 775noise |

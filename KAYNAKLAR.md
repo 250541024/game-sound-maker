@@ -6,7 +6,7 @@ Onaylanan seslerin yapıldığı kayıtlar. Hepsi [CC0 1.0](https://creativecomm
 ticari oyunlarda da kullanılabilir, değiştirilebilir, dağıtılabilir. İsim yazmak zorunlu değildir,
 yapanlara teşekkür olarak yazıyoruz.
 
-Lisanslar 24 Aralık 2026'da kayıtların kendi sayfalarında kontrol edildi.
+Lisanslar 24-25 Aralık 2026'da kayıtların kendi sayfalarında kontrol edildi.
 Kayıtlar kesildi, ses düzeyleri ayarlandı, bazıları birleştirildi.
 
 ## Düğme
@@ -30,6 +30,8 @@ Kayıtlar kesildi, ses düzeyleri ayarlandı, bazıları birleştirildi.
 | A5, L9 | Kapalı kapı açılıyor | [Open Door #1](https://freesound.org/people/BenjaminNelan/sounds/321086/) | BenjaminNelan |
 | A2 | Aralık kapı açılıyor | [short creaks creek creaky door open close.wav](https://freesound.org/people/HowardV/sounds/393800/) | HowardV |
 | S4 | Anahtar dönüyor | [Key Twist in lock](https://freesound.org/people/KieranKeegan/sounds/418846/) | KieranKeegan |
+| Y1 | Kilit açılıyor | [Door Lock Sounds](https://opengameart.org/content/door-lock-sounds) | Cough-E |
+| Y3 | Kilitli kapının kolu zorlanıyor | [Door Lock Sounds](https://opengameart.org/content/door-lock-sounds) | Cough-E |
 | L4 | Dükkân kapısı açılıyor | [50 RPG sound effects](https://opengameart.org/content/50-rpg-sound-effects) | Kenney |
 | L11a | Çekme kollu dükkân kapısı açılıyor | [Squeaky interior wooden door 1.WAV](https://freesound.org/people/ValentinPetiteau/sounds/557198/) | ValentinPetiteau |
 | L1, L4, L9, L11a | Dükkân kapısının zili | [Shop door bell.wav](https://freesound.org/people/775noise/sounds/494565/) | 775noise |

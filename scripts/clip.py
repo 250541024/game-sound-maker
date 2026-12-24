@@ -74,10 +74,11 @@ def make_clip(item, target):
         samples = load_any(item["file"], item.get("channel"))
         end = item.get("end")
         samples = samples[int(item.get("start", 0) * RATE):None if end is None else int(end * RATE)].copy()
+    fade_in = int(item["fade_in"] * RATE) if "fade_in" in item else FADE_IN
     fade_out = int(item["fade_out"] * RATE) if "fade_out" in item else FADE_OUT
-    if len(samples) < FADE_IN + fade_out:
+    if len(samples) < fade_in + fade_out:
         raise ValueError(f"{item.get('file')}: istenen aralıkta yeterli ses yok")
-    samples[:FADE_IN] *= np.linspace(0, 1, FADE_IN)
+    samples[:fade_in] *= np.linspace(0, 1, fade_in)
     samples[-fade_out:] *= np.linspace(1, 0, fade_out)
     if "speed" in item:
         samples = change_speed(samples, item["speed"])

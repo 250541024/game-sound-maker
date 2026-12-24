@@ -53,6 +53,11 @@ class ClipTests(TempFolder):
         full, half = (np.max(np.abs(clip[int(t * RATE):int((t + 0.01) * RATE)])) for t in (0.3, 0.6))
         self.assertAlmostEqual(half / full, 0.5, delta=0.03)
 
+    def test_long_fade_in_starts_slowly(self):
+        clip = make_clip({**self.part(0.1, 0.9), "fade_in": 0.4}, -20)[0]
+        half, full = (np.max(np.abs(clip[int(t * RATE):int((t + 0.01) * RATE)])) for t in (0.2, 0.5))
+        self.assertAlmostEqual(half / full, 0.5, delta=0.03)
+
     def test_speed_changes_length_and_pitch_together(self):
         normal, fast = (make_clip({**self.part(0.2, 0.7), "speed": s}, -20)[0] for s in (1, 1.05))
         self.assertAlmostEqual(len(normal) / len(fast), 1.05, places=3)

@@ -11,6 +11,7 @@ başka kayıtla değiştirilir. Yankı sadece istenirse eklenir.
 ## Kural: kapı sesleri
 
 - İki farklı kapının kaydı birleştirilmez, aynı kapıdan gelmediği anlaşılıyor.
+- Kolun basışı ve bırakışı aynı hareketten alınır. Aynı kapının iki denemesi bile uyumsuz duyuluyor.
 - Açılma sesi tok bir "pat" ile başlamaz ve bitmez, yoksa kapanma gibi duyuluyor.
 - Önce kol ya da kilit, sonra menteşe duyulur. Hepsi tek seferde kaydedilmiş olmalı.
 - Kapı çeşitleri ayrı seslerdir: çekme kolu (dükkân, kilit ve kol sesi yok, itme ve zil var), kol (oda),
@@ -31,7 +32,7 @@ başka kayıtla değiştirilir. Yankı sadece istenirse eklenir.
 | Bozuk para | P1, P2, P3 | Gerçek kayıt |
 | Kasa | R1, R2, R3 | Gerçek kayıt (R3 başka eşyalarla yapılmış) |
 | Dükkân kapısı zili | L1, L2a | Gerçek kayıt |
-| Dükkân kapısı ve zil | L4 (A3 + L1), L9 (A5 + L1) | İki kayıt arka arkaya. A3 tek başına beğenilmedi, zille birlikte beğenildi |
+| Dükkân kapısı ve zil | L11a (çekme kollu, uzun gıcırtı + L1), L4 (A3 + L1), L9 (A5 + L1) | İki kayıt arka arkaya. A3 tek başına beğenilmedi, zille birlikte beğenildi |
 | Çay karıştırma | C2, C2a, C2b (cam çay bardağı), C6 (seramik kupa, yavaş), C9, C10, C11, C13 (hızlı) | Gerçek kayıt |
 
 ## 4 farklı hal: onaylanan yöntem
@@ -228,9 +229,24 @@ başka kayıtla değiştirilir. Yankı sadece istenirse eklenir.
 | T4x4 Metal topuz | karar yok | Aşağı bastırılan kola benziyor |
 | S6 Anahtar ve A5 kapısı | karar yok | A5 aşağı bastırılan kola benziyor, anahtar daha gerçekçi olmalı |
 
+## 3. parça, 11. tur ([liste](listeler/parca3-tur11.json))
+
+| Ses | Karar | Neden |
+|---|---|---|
+| N5 | karar yok | Not yazılmadı |
+| N5a, N5b Değiştirilmiş basış | karar yok | Basış ve bırakış uyumsuz |
+| N5c Başka açılış | karar yok | Ne sesi olduğu anlaşılmıyor |
+| T4x4 Kollu büyük kapı | karar yok | Not yazılmadı |
+| N4 Topuz çevirme | karar yok | Daha gerçekçi olmalı |
+| L11a Dükkân kapısı | beğenildi | Gıcırtının başı biraz iyileştirilebilir |
+| N6a Aralık oda kapısı | karar yok | Gıcırtının başı iyileştirilmeli |
+| S7 Anahtar giriyor ve dönüyor | karar yok | İki sesi de beğenilmedi |
+| S8 Ağır kilit | karar yok | Daha iyi ama geliştirilmeli |
+
 ## Lisans yüzünden elenenler
 
 | Kayıt | Neden |
 |---|---|
 | [Cash Register Purchase](https://freesound.org/people/Zott820/sounds/209578/) | CC0 işaretli, ama içinde Attribution 4.0 lisanslı başka bir kayıt var |
 | [cash register.wav](https://freesound.org/people/sidequesting/sounds/542568/) | Birkaç kaydın birleşimi, kaynakları yazmıyor |
+| [Key Locking and Unlocking Door](https://freesound.org/people/qubodup/sounds/192057/) | CC0 işaretli, ama açıklamasında "atıf zorunlu, CC-BY 3.0" yazıyor |

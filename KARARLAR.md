@@ -3,6 +3,14 @@
 Kulakla verilen kararlar. "Karar yok" olan ses de skill'e girmez.
 Kaynak, yapan ve linkler ilgili liste dosyasında.
 
+## Onaylanan sesler
+
+| Tür | Sesler | Kazanan yöntem |
+|---|---|---|
+| Düğme | D1, D2, D4, D5, D7 | Gerçek kayıt. Kodla üretim denendi, "çok alakasız" bulundu |
+| Tahta kapı, kapanma | K5a, K6, K8 | Gerçek kayıt. Yankı gerekiyorsa hafif: 1,5 sn, güç 0,35 |
+| Tahta kapı, açılma | A2, A3 | Gerçek kayıt |
+
 ## 2. parça, 1. tur ([liste](listeler/parca2-tur1.json))
 
 | Ses | Karar | Neden |
@@ -25,3 +33,18 @@ Kaynak, yapan ve linkler ilgili liste dosyasında.
 | A2 Kuru, tırtıklı gıcırtı | beğenildi | |
 | A3 Kenney kapı açılma | beğenildi | |
 | A4 Ev kapısı açılma | beğenilmedi | |
+
+## 2. parça, 2. tur ([liste](listeler/parca2-tur2.json))
+
+| Ses | Karar | Neden |
+|---|---|---|
+| S1 Tok düğme, kodla | beğenilmedi | Çok alakasız. Uzunluğu ve parlaklığı hedefe yakındı, yetmedi |
+| S2 Parlak düğme, kodla | beğenilmedi | Çok alakasız |
+| K5 Kilise kapısı, önceki hali | karar yok | Yerine K5a seçildi |
+| K5a Biraz daha yankılı | beğenildi | |
+| K5b Çok daha yankılı | karar yok | Yerine K5a seçildi |
+| K7 Gıcırtısız, hafif kapanış | beğenilmedi | Tam beğenilmedi |
+| K8 Gıcırtılı, hafif kapanış | beğenildi | |
+| K9 Tahta çarpma 1 | beğenilmedi | |
+| K10 Tahta çarpma 2 | beğenilmedi | Tam beğenilmedi |
+| K11 Kapı kapanması | beğenilmedi | Tam beğenilmedi |

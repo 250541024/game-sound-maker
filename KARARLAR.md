@@ -3,6 +3,11 @@
 Kulakla verilen kararlar. "Karar yok" olan ses de skill'e girmez.
 Kaynak, yapan ve linkler ilgili liste dosyasında.
 
+## Kural: ses beğenilmezse
+
+"Tam beğenemedim" ya da "kararsızım" sesin temelinde sorun var demektir. Efektle süslenmez,
+başka kayıtla değiştirilir. Yankı sadece istenirse eklenir.
+
 ## Onaylanan sesler
 
 | Tür | Sesler | Kazanan yöntem |
@@ -14,7 +19,9 @@ Kaynak, yapan ve linkler ilgili liste dosyasında.
 | Tavlada zar | Z4 | Gerçek kayıt. Aynı pakette 29 atış var, haller oradan yapılabilir |
 | Bozuk para | P1, P2, P3 | Gerçek kayıt |
 | Kasa | R1, R2, R3 | Gerçek kayıt (R3 başka eşyalarla yapılmış) |
-| Dükkân kapısı zili | L1 | Gerçek kayıt |
+| Dükkân kapısı zili | L1, L2a | Gerçek kayıt |
+| Dükkân kapısı ve zil | L4 (A3 + L1), L5 (A2 + L1) | Onaylı iki kayıt arka arkaya |
+| Çay karıştırma | C2, C2a, C2b, C5 | Gerçek kayıt |
 
 ## 2. parça, 1. tur ([liste](listeler/parca2-tur1.json))
 
@@ -73,6 +80,20 @@ Kaynak, yapan ve linkler ilgili liste dosyasında.
 | L1 Kısa zil | beğenildi | |
 | L2 Uzun zil | karar yok | Değiştirilmeli |
 | L3 Kapı ve zil | karar yok | Kapı açılma sesi zayıf |
+
+## 3. parça, 2. tur ([liste](listeler/parca3-tur2.json))
+
+| Ses | Karar | Neden |
+|---|---|---|
+| T1 Tahtaya tek zar | karar yok | Fena değil, geliştirilebilir |
+| T2 Tahta masada zar | beğenilmedi | Düşme sesi paraya benziyor |
+| T3 Karton üstünde zar | beğenilmedi | Tam beğenilmedi |
+| C2, C2a, C2b Çay ve kaşık | beğenildi | |
+| C4 Karıştır, iki kez tıklat | karar yok | Ne olduğu anlaşılmadı |
+| C5 Sakin karıştırma | beğenildi | |
+| B3, B3a Kısa tıkırtı | karar yok | Yankı istenmemişti. Sesin kendisi değişmeli |
+| L2a Kısaltılmış zil | beğenildi | |
+| L4, L5 Kapı ve zil | beğenildi | |
 
 ## Lisans yüzünden elenenler
 

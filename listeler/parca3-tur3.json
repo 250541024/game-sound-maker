@@ -1,0 +1,38 @@
+{
+  "title": "3. parça, 3. tur: bardak ve 4 farklı hal",
+  "groups": [
+    {
+      "name": "Bardak: B3'ün yerine yeni kayıtlar",
+      "question": "Efekt yok, hepsi başka kayıt. Garson çayı bırakıyor gibi mi?",
+      "loudness": -26,
+      "items": [
+        {"id": "B4", "name": "Fincan tabağa konuyor", "file": "yerel/kaynak/freesound/391497.mp3", "start": 1.04, "end": 1.5, "author": "megashroom", "license": "CC0", "link": "https://freesound.org/people/megashroom/sounds/391497/"},
+        {"id": "B5", "name": "Aynı fincan, başka bir koyuş", "file": "yerel/kaynak/freesound/391497.mp3", "start": 11.38, "end": 12.0, "author": "megashroom", "license": "CC0", "link": "https://freesound.org/people/megashroom/sounds/391497/"},
+        {"id": "B6", "name": "Tabak masaya konuyor", "file": "yerel/kaynak/freesound/138345.mp3", "start": 0.05, "end": 0.6, "author": "LansProductions", "license": "CC0", "link": "https://freesound.org/people/LansProductions/sounds/138345/"},
+        {"id": "B7", "name": "Cam bardak masaya konuyor", "file": "yerel/kaynak/freesound/382668.mp3", "start": 6.69, "end": 7.15, "author": "bbrocer", "license": "CC0", "link": "https://freesound.org/people/bbrocer/sounds/382668/"}
+      ]
+    },
+    {
+      "name": "4 hal: gerçek tekrarlar",
+      "question": "Her düğme 4 hali arka arkaya çalar. Aynı eşya gibi ve doğal mı?",
+      "loudness": -28,
+      "items": [
+        {"id": "H1", "name": "Işık anahtarı (D1): aç, kapa, aç, kapa", "parts": [{"at": 0.0, "loudness": -28, "file": "yerel/kaynak/freesound/257958__fillsoko__light-switch-on-off.wav", "start": 2.08, "end": 2.35, "channel": 0}, {"at": 0.7, "loudness": -28, "file": "yerel/kaynak/freesound/257958__fillsoko__light-switch-on-off.wav", "start": 4.06, "end": 4.33, "channel": 0}, {"at": 1.4, "loudness": -28, "file": "yerel/kaynak/freesound/257958__fillsoko__light-switch-on-off.wav", "start": 6.93, "end": 7.25, "channel": 0}, {"at": 2.1, "loudness": -28, "file": "yerel/kaynak/freesound/257958__fillsoko__light-switch-on-off.wav", "start": 9.58, "end": 9.85, "channel": 0}], "author": "FillSoko", "license": "CC0", "link": "https://freesound.org/people/FillSoko/sounds/257958/"},
+        {"id": "H2", "name": "Zar (Z4), 4 gerçek atış", "parts": [{"at": 0.0, "loudness": -28, "file": "yerel/kaynak/oga_2-dice-roll-29-throws/dice-2.wav"}, {"at": 1.7, "loudness": -28, "file": "yerel/kaynak/oga_2-dice-roll-29-throws/dice-7.wav"}, {"at": 3.4, "loudness": -28, "file": "yerel/kaynak/oga_2-dice-roll-29-throws/dice-9.wav"}, {"at": 5.1, "loudness": -28, "file": "yerel/kaynak/oga_2-dice-roll-29-throws/dice-28.wav"}], "author": "rpg", "license": "CC0", "link": "https://opengameart.org/content/2-dice-roll-29-throws"},
+        {"id": "H3", "name": "Düşen paralar (P3), 4 gerçek düşüş", "parts": [{"at": 0.0, "loudness": -28, "file": "yerel/kaynak/freesound/561359.mp3", "start": 0.35, "end": 1.1}, {"at": 1.2, "loudness": -28, "file": "yerel/kaynak/freesound/561359.mp3", "start": 1.55, "end": 2.2}, {"at": 2.4, "loudness": -28, "file": "yerel/kaynak/freesound/561359.mp3", "start": 3.53, "end": 4.15}, {"at": 3.6, "loudness": -28, "file": "yerel/kaynak/freesound/561359.mp3", "start": 4.6, "end": 5.2}], "author": "moogleoftheages", "license": "CC0", "link": "https://freesound.org/people/moogleoftheages/sounds/561359/"},
+        {"id": "H4", "name": "Kapı zili (L1), 4 gerçek çalış", "parts": [{"at": 0.0, "loudness": -28, "file": "yerel/kaynak/freesound/494565.mp3", "start": 0.25, "end": 1.35}, {"at": 1.6, "loudness": -28, "file": "yerel/kaynak/freesound/494565.mp3", "start": 2.37, "end": 3.4}, {"at": 3.2, "loudness": -28, "file": "yerel/kaynak/freesound/494565.mp3", "start": 4.43, "end": 5.4}, {"at": 4.8, "loudness": -28, "file": "yerel/kaynak/freesound/494565.mp3", "start": 6.7, "end": 7.4}], "author": "775noise", "license": "CC0", "link": "https://freesound.org/people/775noise/sounds/494565/"}
+      ]
+    },
+    {
+      "name": "4 hal: tek kayıttan küçük farklarla",
+      "question": "Bu ikisinin tek kaydı var. Az fark mı daha iyi, çok fark mı?",
+      "loudness": -25,
+      "items": [
+        {"id": "H5", "name": "Tok düğme (D7), az fark (en çok %2)", "parts": [{"at": 0.0, "loudness": -28, "file": "yerel/kaynak/oga_Click_Clips/click71.wav", "start": 0.01, "speed": 1}, {"at": 0.6, "loudness": -29, "file": "yerel/kaynak/oga_Click_Clips/click71.wav", "start": 0.01, "speed": 0.98}, {"at": 1.2, "loudness": -28, "file": "yerel/kaynak/oga_Click_Clips/click71.wav", "start": 0.01, "speed": 1.02}, {"at": 1.8, "loudness": -28.5, "file": "yerel/kaynak/oga_Click_Clips/click71.wav", "start": 0.01, "speed": 0.99}], "author": "OwlishMedia", "license": "CC0", "link": "https://opengameart.org/content/87-clickety-clips"},
+        {"id": "H6", "name": "Tok düğme (D7), çok fark (en çok %6)", "parts": [{"at": 0.0, "loudness": -28, "file": "yerel/kaynak/oga_Click_Clips/click71.wav", "start": 0.01, "speed": 1}, {"at": 0.6, "loudness": -29, "file": "yerel/kaynak/oga_Click_Clips/click71.wav", "start": 0.01, "speed": 0.94}, {"at": 1.2, "loudness": -28, "file": "yerel/kaynak/oga_Click_Clips/click71.wav", "start": 0.01, "speed": 1.06}, {"at": 1.8, "loudness": -28.5, "file": "yerel/kaynak/oga_Click_Clips/click71.wav", "start": 0.01, "speed": 0.97}], "author": "OwlishMedia", "license": "CC0", "link": "https://opengameart.org/content/87-clickety-clips"},
+        {"id": "H7", "name": "Ev kapısı (K6), az fark (en çok %2)", "parts": [{"at": 0.0, "loudness": -24, "file": "yerel/kaynak/oga_door/door/door-07.flac", "speed": 1}, {"at": 1.3, "loudness": -25, "file": "yerel/kaynak/oga_door/door/door-07.flac", "speed": 0.98}, {"at": 2.6, "loudness": -24, "file": "yerel/kaynak/oga_door/door/door-07.flac", "speed": 1.02}, {"at": 3.9, "loudness": -24.5, "file": "yerel/kaynak/oga_door/door/door-07.flac", "speed": 0.99}], "author": "qubodup", "license": "CC0", "link": "https://opengameart.org/content/door-open-door-close"},
+        {"id": "H8", "name": "Ev kapısı (K6), çok fark (en çok %6)", "parts": [{"at": 0.0, "loudness": -24, "file": "yerel/kaynak/oga_door/door/door-07.flac", "speed": 1}, {"at": 1.3, "loudness": -25, "file": "yerel/kaynak/oga_door/door/door-07.flac", "speed": 0.94}, {"at": 2.6, "loudness": -24, "file": "yerel/kaynak/oga_door/door/door-07.flac", "speed": 1.06}, {"at": 3.9, "loudness": -24.5, "file": "yerel/kaynak/oga_door/door/door-07.flac", "speed": 0.97}], "author": "qubodup", "license": "CC0", "link": "https://opengameart.org/content/door-open-door-close"}
+      ]
+    }
+  ]
+}

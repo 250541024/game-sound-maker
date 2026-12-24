@@ -49,6 +49,12 @@ def add_reverb(samples, seconds, amount):
     return result
 
 
+def change_speed(samples, speed):
+    """Plağı hızlı ya da yavaş çevirmek gibi: 1.02 = %2 daha kısa ve %2 daha ince."""
+    size = round(len(samples) / speed)
+    return np.fft.irfft(np.fft.rfft(samples), size) * size / len(samples)
+
+
 def combine(parts):
     """Hazır sesleri sırayla birleştirir. at: kaçıncı saniyede başlasın, loudness: kendi düzeyi."""
     clips = [(int(part["at"] * RATE), make_clip(part, part["loudness"])[0]) for part in parts]
@@ -73,6 +79,8 @@ def make_clip(item, target):
         raise ValueError(f"{item.get('file')}: istenen aralıkta yeterli ses yok")
     samples[:FADE_IN] *= np.linspace(0, 1, FADE_IN)
     samples[-fade_out:] *= np.linspace(1, 0, fade_out)
+    if "speed" in item:
+        samples = change_speed(samples, item["speed"])
     if "reverb" in item:
         samples = add_reverb(samples, **item["reverb"])
     return match_loudness(samples, target)

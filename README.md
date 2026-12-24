@@ -3,7 +3,7 @@
 Oyun yapanlar için gerçekçi ses efekti hazırlayan bir Claude Code skill'i.
 Sonuç, oyuna hemen konabilecek WAV dosyalarıdır (48 kHz, 16 bit, mono).
 
-**Durum:** Yapım aşamasında. Henüz kullanılabilir bir ses yok.
+**Durum:** Yapım aşamasında. Onaylanan 10 ses var, skill henüz hazır değil.
 
 ## Kurallar
 
@@ -11,16 +11,26 @@ Sonuç, oyuna hemen konabilecek WAV dosyalarıdır (48 kHz, 16 bit, mono).
 - Gerçekçi seslerde ana malzeme CC0 (serbest) kayıtlardır.
 - Aynı ayar her zaman aynı sesi verir.
 
+## Setler
+
+- **Gerçekçi:** zindan, korku, macera ve simülasyon oyunları
+- **Stilize:** bloklu, sevimli oyunlar. Sesler daha kısa, sade ve yumuşak
+
+Bir oyunda iki setin sesleri karıştırılmaz.
+
 ## Sıra
 
-1. Temel: WAV okuma/yazma, ses düzeyi, hata kontrolü, dinleme sayfası
-2. Kalite sınavı: düğme ve tahta kapı
-3. Altın ve kılıç, her sesten 4 farklı hal
+1. Temel: WAV okuma/yazma, ses düzeyi, hata kontrolü, dinleme sayfası (bitti)
+2. Kalite sınavı: düğme ve tahta kapı (bitti)
+3. Dükkân ve kıraathane: çay, tavla, bozuk para, kasa, kapı zili. Her sesten 4 farklı hal
 4. Oyun paketi
 5. Unity
-6. Kalan sesler: adım, vuruş, lazer, patlama, güçlenme, hata
-7. SKILL.md ve 3 farklı oyun türüyle deneme
-8. İsteğe bağlı: ağızla taklit
+6. Kalan sesler: altın ve kılıç, adım, vuruş, lazer, patlama, güçlenme, hata, motor gibi kesintisiz dönen sesler
+7. Stilize set
+8. SKILL.md ve 3 farklı oyunla deneme: zindan, bloklu, simülasyon
+9. İsteğe bağlı: ağızla taklit
+
+Kararlar ve nedenleri [KARARLAR.md](KARARLAR.md) dosyasında.
 
 ## Testler
 

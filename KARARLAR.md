@@ -48,3 +48,10 @@ Kaynak, yapan ve linkler ilgili liste dosyasında.
 | K9 Tahta çarpma 1 | beğenilmedi | |
 | K10 Tahta çarpma 2 | beğenilmedi | Tam beğenilmedi |
 | K11 Kapı kapanması | beğenilmedi | Tam beğenilmedi |
+
+## Lisans yüzünden elenenler
+
+| Kayıt | Neden |
+|---|---|
+| [Cash Register Purchase](https://freesound.org/people/Zott820/sounds/209578/) | CC0 işaretli, ama içinde Attribution 4.0 lisanslı başka bir kayıt var |
+| [cash register.wav](https://freesound.org/people/sidequesting/sounds/542568/) | Birkaç kaydın birleşimi, kaynakları yazmıyor |

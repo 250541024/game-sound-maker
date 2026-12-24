@@ -27,8 +27,8 @@ başka kayıtla değiştirilir. Yankı sadece istenirse eklenir.
 | Bozuk para | P1, P2, P3 | Gerçek kayıt |
 | Kasa | R1, R2, R3 | Gerçek kayıt (R3 başka eşyalarla yapılmış) |
 | Dükkân kapısı zili | L1, L2a | Gerçek kayıt |
-| Dükkân kapısı ve zil | L4 (A3 + L1) | İki kayıt arka arkaya. A3 tek başına beğenilmedi, zille birlikte beğenildi |
-| Çay karıştırma | C2, C2a, C2b (cam çay bardağı), C6 (seramik kupa, yavaş) | Gerçek kayıt |
+| Dükkân kapısı ve zil | L4 (A3 + L1), L9 (A5 + L1) | İki kayıt arka arkaya. A3 tek başına beğenilmedi, zille birlikte beğenildi |
+| Çay karıştırma | C2, C2a, C2b (cam çay bardağı), C6 (seramik kupa, yavaş), C9, C10, C11 (hızlı) | Gerçek kayıt |
 
 ## 4 farklı hal: onaylanan yöntem
 
@@ -168,6 +168,20 @@ başka kayıtla değiştirilir. Yankı sadece istenirse eklenir.
 | C6x4 | beğenildi | |
 | C7a En hızlı yeri | karar yok | Sonu anlaşılmıyor |
 | C8 Düzenli karıştırma | karar yok | Hızlı değil, yavaş |
+
+## 3. parça, 7. tur ([liste](listeler/parca3-tur7.json))
+
+| Ses | Karar | Neden |
+|---|---|---|
+| A5x4 | karar yok | Not yazılmadı |
+| A4a, A4b | karar yok | Kol değil anahtar sesi. Kaynağın başlığı da öyle diyor. Anahtar olarak fena değil |
+| A8a, A8b Menteşe gıcırtısı | karar yok | Gıcırtı beğenilmedi, 3 denemeden sonra bırakıldı |
+| L9 Kapı ve L1 zili | beğenildi | Açılma biraz geliştirilebilir |
+| L10 Kapı ve küçük zil | karar yok | Fena değil |
+| K13x4 | beğenildi | |
+| K14a, K14b | karar yok | Kol sesi saçma, açılma mı kapanma mı anlaşılmıyor. Bırakıldı |
+| C9, C10, C11 Hızlı karıştırma | beğenildi | |
+| C12 Sakin karıştırma | karar yok | Tam beğenilmedi, C2 ve C6 yeterli |
 
 ## Lisans yüzünden elenenler
 

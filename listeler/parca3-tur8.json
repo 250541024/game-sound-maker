@@ -1,0 +1,43 @@
+{
+  "title": "3. parça, 8. tur: son küçük dinleme",
+  "groups": [
+    {
+      "name": "Kapalı kapı: kolla açma",
+      "question": "A5x4'e karar vermemiştin. İki halini yan yana koydum, hangisi daha doğal?",
+      "loudness": -27,
+      "items": [
+        {"id": "A5x4", "name": "4 hal, çok fark (en çok %6)", "file": "yerel/kaynak/freesound/321086.mp3", "start": 0.05, "end": 1.76, "fade_out": 0.1, "author": "BenjaminNelan", "license": "CC0", "link": "https://freesound.org/people/BenjaminNelan/sounds/321086/", "variants": [{}, {"speed": 0.94, "quieter": 1}, {"speed": 1.06}, {"speed": 0.97, "quieter": 0.5}]},
+        {"id": "A5x4b", "name": "4 hal, az fark (en çok %2)", "file": "yerel/kaynak/freesound/321086.mp3", "start": 0.05, "end": 1.76, "fade_out": 0.1, "author": "BenjaminNelan", "license": "CC0", "link": "https://freesound.org/people/BenjaminNelan/sounds/321086/", "variants": [{}, {"speed": 0.98, "quieter": 1}, {"speed": 1.02}, {"speed": 0.99, "quieter": 0.5}]}
+      ]
+    },
+    {
+      "name": "Kapalı kapı: anahtarla açma",
+      "question": "Haklıydın, A4 anahtar sesiymiş. Anahtar olarak düşünürsen iyi mi? Her biri 4 hal.",
+      "loudness": -27,
+      "items": [
+        {"id": "S1x4", "name": "Anahtar kilitte dönüyor", "file": "yerel/kaynak/freesound/261465.mp3", "start": 1.3, "end": 1.9, "fade_out": 0.05, "author": "kd_jack", "license": "CC0", "link": "https://freesound.org/people/kd_jack/sounds/261465/", "variants": [{}, {"speed": 0.94, "quieter": 1}, {"speed": 1.06}, {"speed": 0.97, "quieter": 0.5}]},
+        {"id": "S2x4", "name": "Anahtar dönüyor, kapı açılıyor", "parts": [{"at": 0, "file": "yerel/kaynak/freesound/261465.mp3", "start": 1.3, "end": 2.0, "fade_out": 0.01, "loudness": -27.0}, {"at": 0.69, "file": "yerel/kaynak/freesound/261465.mp3", "start": 1.99, "end": 3.55, "fade_out": 0.2, "loudness": -30.5}], "author": "kd_jack", "license": "CC0", "link": "https://freesound.org/people/kd_jack/sounds/261465/", "variants": [{}, {"speed": 0.94, "quieter": 1}, {"speed": 1.06}, {"speed": 0.97, "quieter": 0.5}]}
+      ]
+    },
+    {
+      "name": "Dükkân kapısı (L9): açılma geliştirildi",
+      "question": "Kapı kaydı ve zil aynı, sadece denge değişti. Hangisi en iyi?",
+      "loudness": -24,
+      "items": [
+        {"id": "L9", "name": "Önceki hali", "parts": [{"at": 0, "file": "yerel/kaynak/freesound/321086.mp3", "start": 0.05, "end": 1.76, "fade_out": 0.1, "loudness": -24}, {"at": 0.9, "file": "yerel/kaynak/freesound/494565.mp3", "start": 0.25, "end": 1.35, "loudness": -22}], "author": "BenjaminNelan ve 775noise", "license": "CC0", "link": "https://freesound.org/people/BenjaminNelan/sounds/321086/ , https://freesound.org/people/775noise/sounds/494565/"},
+        {"id": "L9a", "name": "Açılma daha belirgin", "parts": [{"at": 0, "file": "yerel/kaynak/freesound/321086.mp3", "start": 0.05, "end": 1.76, "fade_out": 0.1, "loudness": -21}, {"at": 0.9, "file": "yerel/kaynak/freesound/494565.mp3", "start": 0.25, "end": 1.35, "loudness": -22}], "author": "BenjaminNelan ve 775noise", "license": "CC0", "link": "https://freesound.org/people/BenjaminNelan/sounds/321086/ , https://freesound.org/people/775noise/sounds/494565/"},
+        {"id": "L9b", "name": "Açılma kısa, zil hemen ardından", "parts": [{"at": 0, "file": "yerel/kaynak/freesound/321086.mp3", "start": 0.05, "end": 1.05, "fade_out": 0.15, "loudness": -22}, {"at": 0.72, "file": "yerel/kaynak/freesound/494565.mp3", "start": 0.25, "end": 1.35, "loudness": -22}], "author": "BenjaminNelan ve 775noise", "license": "CC0", "link": "https://freesound.org/people/BenjaminNelan/sounds/321086/ , https://freesound.org/people/775noise/sounds/494565/"}
+      ]
+    },
+    {
+      "name": "Hızlı karıştırma: 4 hal",
+      "question": "Üçünü de beğendin. Bozuk ya da yapay duran var mı?",
+      "loudness": -28,
+      "items": [
+        {"id": "C9x4", "name": "Hızlı karıştırma, kupa", "file": "yerel/kaynak/freesound/541606.mp3", "start": 0.18, "end": 2.4, "fade_out": 0.05, "author": "D4XX", "license": "CC0", "link": "https://freesound.org/people/D4XX/sounds/541606/", "variants": [{}, {"speed": 0.94, "quieter": 1}, {"speed": 1.06}, {"speed": 0.97, "quieter": 0.5}]},
+        {"id": "C10x4", "name": "Hızlı karıştırma, kahve kupası", "file": "yerel/kaynak/freesound/587044.mp3", "start": 2.15, "end": 4.5, "fade_out": 0.1, "author": "AntoineRomo", "license": "CC0", "link": "https://freesound.org/people/AntoineRomo/sounds/587044/", "variants": [{}, {"speed": 0.94, "quieter": 1}, {"speed": 1.06}, {"speed": 0.97, "quieter": 0.5}]},
+        {"id": "C11x4", "name": "Hızlı ve hafif karıştırma", "file": "yerel/kaynak/freesound/560226.mp3", "start": 0.6, "end": 3.75, "fade_out": 0.1, "author": "DanaGarcia", "license": "CC0", "link": "https://freesound.org/people/DanaGarcia/sounds/560226/", "variants": [{}, {"speed": 0.94, "quieter": 1}, {"speed": 1.06}, {"speed": 0.97, "quieter": 0.5}]}
+      ]
+    }
+  ]
+}

@@ -18,6 +18,12 @@ başka kayıtla değiştirilir. Yankı sadece istenirse eklenir.
   topuz (eski ev), anahtar (kilitli kapı). Kaynakta kolun çeşidi yazmıyorsa ad uydurulmaz.
 - Kaynakta başka şey yazsa da oyuncuya ne gibi geliyorsa öyle adlandırılır.
 
+## Kaynaklar
+
+- **Kullanılıyor:** Freesound, OpenGameArt, Kenney. Sadece CC0 olanlar.
+- **BigSoundBank:** CC0. Yapay zeka araçlarının ses indirmesini istemiyor ([kural](https://bigsoundbank.com/ai.txt)).
+  Sesler sayfasından seçilir, kullanıcı ücretsiz hesapla favorilerini tek zip olarak indirir.
+
 ## Onaylanan sesler
 
 | Tür | Sesler | Kazanan yöntem |

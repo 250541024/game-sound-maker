@@ -1,0 +1,46 @@
+{
+  "title": "3. parça, 6. tur: açılan kapı, dükkân girişi ve çay",
+  "groups": [
+    {
+      "name": "Kapalı kapıyı açma",
+      "question": "Hiçbirinde birleştirme yok: her biri aynı kapının tek seferde kaydı. Açılıyor gibi mi?",
+      "loudness": -27,
+      "items": [
+        {"id": "A4", "name": "Kol çevriliyor, kapı yavaşça açılıyor", "file": "yerel/kaynak/freesound/261465.mp3", "start": 1.3, "end": 3.55, "fade_out": 0.2, "author": "kd_jack", "license": "CC0", "link": "https://freesound.org/people/kd_jack/sounds/261465/"},
+        {"id": "A5", "name": "Kol, kilit, sonra kapı açılıyor", "file": "yerel/kaynak/freesound/321086.mp3", "start": 0.05, "end": 1.76, "fade_out": 0.1, "author": "BenjaminNelan", "license": "CC0", "link": "https://freesound.org/people/BenjaminNelan/sounds/321086/"},
+        {"id": "A6", "name": "Ağır tahta kapı hızlı açılıyor, gıcırtılı", "file": "yerel/kaynak/freesound/402465.mp3", "start": 0, "end": 1.3, "fade_out": 0.2, "author": "LampEight", "license": "CC0", "link": "https://freesound.org/people/LampEight/sounds/402465/"},
+        {"id": "A7", "name": "Eski kapı, yüksek ve tiz gıcırtı", "file": "yerel/kaynak/freesound/125957.mp3", "start": 0.15, "end": 2.1, "fade_out": 0.1, "author": "Ryding", "license": "CC0", "link": "https://freesound.org/people/Ryding/sounds/125957/"},
+        {"id": "A8", "name": "Kısa takılma, sonra uzun menteşe gıcırtısı", "file": "yerel/kaynak/freesound/218321.mp3", "start": 6.7, "end": 9.7, "fade_out": 0.4, "author": "SpliceSound", "license": "CC0", "link": "https://freesound.org/people/SpliceSound/sounds/218321/"}
+      ]
+    },
+    {
+      "name": "Dükkâna müşteri giriyor",
+      "question": "Gerçek bir dükkân kapısı: zil ve kapı gıcırtısı aynı kayıtta. Nasıl?",
+      "loudness": -23,
+      "items": [
+        {"id": "L8", "name": "Zil çalıyor, kapı gıcırdayarak açılıyor", "file": "yerel/kaynak/freesound/57742.mp3", "start": 0.03, "end": 4.0, "fade_out": 1.0, "author": "3bagbrew", "license": "CC0", "link": "https://freesound.org/people/3bagbrew/sounds/57742/"}
+      ]
+    },
+    {
+      "name": "Kapıyı kapatma, pat demeden",
+      "question": "K11'i beğendin, 4 hali burada. Diğer ikisi daha yumuşak kapanan başka kapılar.",
+      "loudness": -26,
+      "items": [
+        {"id": "K11x4", "name": "4 hal: ince gıcırtı, sonra kapanış", "file": "yerel/kaynak/freesound/400328.mp3", "start": 0.4, "end": 2.2, "fade_out": 0.15, "author": "N-RAZM", "license": "CC0", "link": "https://freesound.org/people/N-RAZM/sounds/400328/", "variants": [{}, {"speed": 0.94, "quieter": 1}, {"speed": 1.06}, {"speed": 0.97, "quieter": 0.5}]},
+        {"id": "K13", "name": "Oda kapısı, kilit dili tık diye oturuyor", "file": "yerel/kaynak/freesound/184307.mp3", "start": 0.4, "end": 1.5, "fade_out": 0.2, "author": "swiftoid", "license": "CC0", "link": "https://freesound.org/people/swiftoid/sounds/184307/"},
+        {"id": "K14", "name": "Kol çevriliyor, kapı yavaşça kapanıyor", "file": "yerel/kaynak/freesound/261465.mp3", "start": 4.2, "end": 5.6, "fade_out": 0.3, "author": "kd_jack", "license": "CC0", "link": "https://freesound.org/people/kd_jack/sounds/261465/"}
+      ]
+    },
+    {
+      "name": "Çay karıştırma",
+      "question": "İlk ikisi beğendiklerinin 4 hali. C7'nin yerine iki yeni deneme var, hızlı karıştırıyor gibi mi?",
+      "loudness": -28,
+      "items": [
+        {"id": "C5ax4", "name": "4 hal: sakin karıştırma", "file": "yerel/kaynak/freesound/322393.mp3", "start": 1.4, "end": 4.75, "author": "Glitchedtones", "license": "CC0", "link": "https://freesound.org/people/Glitchedtones/sounds/322393/", "variants": [{}, {"speed": 0.94, "quieter": 1}, {"speed": 1.06}, {"speed": 0.97, "quieter": 0.5}]},
+        {"id": "C6x4", "name": "4 hal: yavaş karıştırma, seramik kupa", "file": "yerel/kaynak/freesound/494083.mp3", "start": 0.1, "end": 2.2, "author": "sidequesting", "license": "CC0", "link": "https://freesound.org/people/sidequesting/sounds/494083/", "variants": [{}, {"speed": 0.94, "quieter": 1}, {"speed": 1.06}, {"speed": 0.97, "quieter": 0.5}]},
+        {"id": "C7a", "name": "C7 ile aynı kayıt, en hızlı yeri", "file": "yerel/kaynak/freesound/365505.mp3", "start": 3.35, "end": 5.5, "author": "Caitlin_100", "license": "CC0", "link": "https://freesound.org/people/Caitlin_100/sounds/365505/"},
+        {"id": "C8", "name": "Başka kayıt: düzenli, orta hızda", "file": "yerel/kaynak/freesound/384393.mp3", "start": 0.28, "end": 3.3, "author": "vgraham1", "license": "CC0", "link": "https://freesound.org/people/vgraham1/sounds/384393/"}
+      ]
+    }
+  ]
+}

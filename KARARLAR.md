@@ -8,12 +8,18 @@ Kaynak, yapan ve linkler ilgili liste dosyasında.
 "Tam beğenemedim" ya da "kararsızım" sesin temelinde sorun var demektir. Efektle süslenmez,
 başka kayıtla değiştirilir. Yankı sadece istenirse eklenir.
 
+## Kural: kapı sesleri
+
+- İki farklı kapının kaydı birleştirilmez, aynı kapıdan gelmediği anlaşılıyor.
+- Açılma sesi tok bir "pat" ile başlamaz ve bitmez, yoksa kapanma gibi duyuluyor.
+- Önce kol ya da kilit, sonra menteşe duyulur. Hepsi tek seferde kaydedilmiş olmalı.
+
 ## Onaylanan sesler
 
 | Tür | Sesler | Kazanan yöntem |
 |---|---|---|
 | Düğme | D1, D2, D4, D5, D7 | Gerçek kayıt. Kodla üretim denendi, "çok alakasız" bulundu |
-| Tahta kapı, kapanma | K5a, K6 | Gerçek kayıt. Yankı gerekiyorsa hafif: 1,5 sn, güç 0,35 |
+| Tahta kapı, kapanma | K5a, K6, K11 | Gerçek kayıt. Yankı gerekiyorsa hafif: 1,5 sn, güç 0,35 |
 | Aralık duran kapıyı açma | A2 | Gerçek kayıt. Kapalı kapı için uygun değil |
 | Bardağı tabağa veya masaya koyma | B1, B2, B7a, B7c | Gerçek kayıt |
 | Tavlada zar | Z4 | Gerçek kayıt. Aynı pakette 29 atış var, haller oradan yapılabilir |
@@ -21,7 +27,7 @@ başka kayıtla değiştirilir. Yankı sadece istenirse eklenir.
 | Kasa | R1, R2, R3 | Gerçek kayıt (R3 başka eşyalarla yapılmış) |
 | Dükkân kapısı zili | L1, L2a | Gerçek kayıt |
 | Dükkân kapısı ve zil | L4 (A3 + L1) | İki kayıt arka arkaya. A3 tek başına beğenilmedi, zille birlikte beğenildi |
-| Çay karıştırma | C2, C2a, C2b | Gerçek kayıt |
+| Çay karıştırma | C2, C2a, C2b, C5a (sakin), C6 (yavaş) | Gerçek kayıt |
 
 ## 4 farklı hal: onaylanan yöntem
 
@@ -125,6 +131,24 @@ başka kayıtla değiştirilir. Yankı sadece istenirse eklenir.
 | K8 halleri | karar yok | Kapanış daha iyi olmalı |
 | C5 halleri | karar yok | Karıştırma daha belirgin olmalı |
 | L5 halleri | karar yok | A2 gibi, kapalı kapı açılıyor gibi değil |
+
+## 3. parça, 5. tur ([liste](listeler/parca3-tur5.json))
+
+| Ses | Karar | Neden |
+|---|---|---|
+| O1 Metal kol ve gıcırtı | karar yok | Sesler aynı kapıdan gelmiyor gibi |
+| O2 Kapı ayrılıyor ve gıcırtı | karar yok | Kapatma sesine benziyor |
+| O3 Sıradan kapı | karar yok | Kapanma olarak iyi, açılma olarak kötü |
+| O4 Ağır tahta kapı | karar yok | Tam beğenilmedi |
+| L6, L7 Kapı, gıcırtı, zil | karar yok | O1 ve O2 ile aynı sorun |
+| K8, K9 | karar yok | Pat diye kapanıyor |
+| K10 Hafif gıcırtı, sert kapanış | karar yok | Kapanması fena değil |
+| K11 İnce gıcırtı, sonra kapanış | beğenildi | |
+| K12 Kısa gıcırtı, tok kapanış | karar yok | Ne sesi olduğu anlaşılmıyor |
+| C5a Sakin karıştırma | beğenildi | |
+| C6 Seramik kupa | beğenildi | Yavaş karıştırma olarak iyi |
+| C7 Hızlı karıştırma | karar yok | Geliştirilmeli |
+| B7x4 Cam bardak halleri | beğenildi | |
 
 ## Lisans yüzünden elenenler
 
